@@ -1,0 +1,64 @@
+{
+  "slug": "night-market-first-bite",
+  "date": "2026-11-29",
+  "cover": "/dualcam/media/night-market-first-bite/blog-cover.jpg",
+  "poster": "/dualcam/media/night-market-first-bite/short-poster.jpg",
+  "output": "/dualcam/media/night-market-first-bite/native-result.jpg",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "她咬下夜市那一串时，我在镜头后憋笑",
+      "searchTitle": "iPhone 前后摄像头怎么一起录像？夜市里拍下朋友和我的反应",
+      "description": "朋友试了一口刚烤好的辣豆腐。我用 DualCam 的后摄拍她，前摄小窗也留下我憋不住笑的那一秒。",
+      "paragraphs": [
+        "烤炉旁的灯泡把红柜台照得发亮。朋友从摊主手里接过一串豆腐，酱还滴在竹签上。她转过来，先看了我一眼，才把那一口送到嘴边。我赶紧举起手机。",
+        "我用 DualCam 的前后摄同录。后摄对着她和那根竹签，前摄小窗里留着我自己。我在她咬下去之前就开始录。她嚼了一下，眉毛抬了起来。我本来想忍住，看到她看我，自己也笑了。",
+        "回看时，她注意到自己挑眉有多快。我看到的却是左上角那个已经先笑出来的我。两个人谁也没挡住谁，刚刚好都在同一条视频里。"
+      ],
+      "video": "播放中文短片",
+      "result": "后摄拍下朋友尝第一口，前摄小窗拍下我在笑。",
+      "cta": "在 App Store 下载 DualCam",
+      "note": "夜市场景为 AI 情境演绎。取景界面和双摄合成来自 DualCam 原生模拟器演示，输入为场景素材。前后摄同录需兼容的 iPhone。",
+      "videoLanguage": "播放中文短片",
+      "videoNote": ""
+    },
+    "en-US": {
+      "title": "I filmed her first bite. The front camera caught me laughing.",
+      "searchTitle": "Record with the Front and Back iPhone Cameras at the Same Time | DualCam Night Market",
+      "description": "I filmed my friend trying spicy grilled tofu at the night market. DualCam kept her reaction and my grin in the same video.",
+      "paragraphs": [
+        "The bulbs over the grill lit up the red counter. My friend took a skewer of grilled tofu, still dripping sauce, and looked at me before taking a bite. I lifted my phone as soon as I saw that look.",
+        "I recorded with both cameras in DualCam. The rear camera framed her and the skewer, and I kept myself in the small front-camera window. I hit record just before she took a bite. Her eyebrows went up. I’d been trying to keep a straight face, but when she looked at me, I cracked.",
+        "When we watched it back, she noticed how quickly her eyebrows went up. I saw that I was already smiling in the upper-left corner. That’s the bit I’d never have thought to film on its own."
+      ],
+      "video": "Play the English Short",
+      "result": "The rear camera caught my friend’s first bite. The front camera caught me laughing in the corner.",
+      "cta": "Download DualCam on the App Store",
+      "note": "The night-market scene is AI-generated. The camera interface and two-camera output are from a native DualCam simulator demo using scene footage. Simultaneous capture requires a compatible iPhone.",
+      "videoLanguage": "Play the English Short",
+      "videoNote": ""
+    },
+    "th": {
+      "title": "ฉันถ่ายเพื่อนชิมคำแรก แล้วกล้องหน้าก็จับตอนฉันหลุดขำ",
+      "searchTitle": "ถ่ายวิดีโอด้วยกล้องหน้าและกล้องหลังพร้อมกันบน iPhone | DualCam ที่ตลาดกลางคืน",
+      "description": "ฉันถ่ายเพื่อนชิมเต้าหู้ย่างรสเผ็ดที่ตลาดกลางคืน แล้วใช้ DualCam เก็บทั้งสีหน้าของเธอและรอยยิ้มของฉันไว้ในคลิปเดียวกัน",
+      "paragraphs": [
+        "ไฟเหนือเตาย่างส่องเคาน์เตอร์สีแดงจนเป็นเงา เพื่อนรับไม้เสียบเต้าหู้ย่างมา ซอสยังหยดอยู่เลย ก่อนจะกัดเธอหันมามองฉันแวบหนึ่ง เห็นแบบนั้นฉันก็รีบยกโทรศัพท์ขึ้น",
+        "ฉันใช้ DualCam อัดวิดีโอด้วยสองกล้องพร้อมกัน ให้กล้องหลังจับภาพเพื่อนกับไม้เสียบ ส่วนตัวฉันอยู่ในช่องเล็กจากกล้องหน้า ฉันกดอัดก่อนเธอกัดคำแรก พอเธอเคี้ยว คิ้วก็เลิกขึ้น ฉันพยายามกลั้นยิ้ม แต่พอเธอมองมา ฉันก็หลุดขำ",
+        "ตอนเปิดคลิปดูด้วยกัน เธอเพิ่งเห็นว่าตัวเองเลิกคิ้วเร็วแค่ไหน ส่วนฉันเห็นตัวเองยิ้มอยู่ตรงมุมซ้ายบน เป็นจังหวะที่ฉันคงไม่คิดจะแยกถ่ายไว้เลย"
+      ],
+      "video": "เล่นคลิปภาษาไทย",
+      "result": "กล้องหลังจับภาพเพื่อนชิมคำแรก ส่วนกล้องหน้าจับตอนฉันหัวเราะในช่องเล็ก",
+      "cta": "ดาวน์โหลด DualCam บน App Store",
+      "note": "ฉากตลาดกลางคืนสร้างด้วย AI ส่วนหน้าจอกล้องและวิดีโอจากสองกล้องมาจากการสาธิต DualCam บนเครื่องจำลองโดยใช้ภาพประกอบฉาก การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "videoLanguage": "เล่นคลิปภาษาไทย",
+      "videoNote": ""
+    }
+  },
+  "shorts": {
+    "zh-Hans": "gEKjQESMxUQ",
+    "en-US": "vvkpkq5lcVA",
+    "th": "OzlxDO9akzM"
+  }
+}
