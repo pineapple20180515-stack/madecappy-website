@@ -1,3 +1,4 @@
+import pottery from '../data/dualcam-pottery-story.json';
 import market from '../data/dualcam-night-market-story.json';
 import summit from '../data/dualcam-summit-story.json';
 import marathon from '../data/dualcam-marathon-story.json';
@@ -5,6 +6,6 @@ import { catStory, liveStory } from '../data/dualcam-cats-and-live.mjs';
 import wedding from '../data/dualcam-wedding-story.json';
 import { dualcamBlogPath } from './dualcam-blog.mjs';
 
-export const sceneArticles = [market, summit, marathon, catStory, liveStory, wedding];
+export const sceneArticles = [pottery, market, summit, marathon, catStory, liveStory, wedding];
 export const scenePath = (locale, slug) => dualcamBlogPath(locale) + slug + '/';
 export const sceneLocale = (article, locale) => Object.hasOwn(article.translations, locale) ? locale : 'en-US';

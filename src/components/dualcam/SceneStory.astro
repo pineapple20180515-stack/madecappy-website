@@ -14,6 +14,7 @@ const short = article.shorts?.[videoLocale];
 const videoVersions = Object.entries(article.mp4 ?? {}) as [string, string][];
 const mp4 = article.mp4?.[locale] ?? article.mp4?.['en-US'];
 const download = 'https://apps.apple.com/app/id6774681432';
+const useHosted = Boolean(article.preferHosted && mp4);
 const shortUrl = short ? 'https://www.youtube.com/shorts/' + short : undefined;
 const embedUrl = short ? 'https://www.youtube-nocookie.com/embed/' + short + '?autoplay=1&playsinline=1&rel=0' : undefined;
 const playLabel = copy.video;
@@ -67,7 +68,7 @@ const schema = {
         <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
         <h1>{copy.title}</h1>
       </header>
-      {short && <figure class="short">
+      {short && !useHosted && <figure class="short">
         <div class="short-player">
           <button type="button" class="short-play" data-scene-play aria-label={playLabel}>
             <img src={article.poster} width="480" height="854" alt="" />
@@ -81,10 +82,10 @@ const schema = {
       </figure>}
       {mp4 && <figure class="short hosted" data-hosted-scene>
         <video controls playsinline preload="metadata" src={mp4} poster={article.poster} aria-label={copy.video} />
-        <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
+        {(!useHosted || videoVersions.length > 1) && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
-        </div>
-        <figcaption>{copy.videoNote}</figcaption>
+        </div>}
+        <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>
       </figure>}
       <div class="story-copy">
         {copy.paragraphs.map(paragraph => <p>{paragraph}</p>)}
