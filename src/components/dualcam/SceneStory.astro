@@ -82,7 +82,7 @@ const schema = {
       </figure>}
       {mp4 && <figure class="short hosted" data-hosted-scene>
         <video controls playsinline preload="metadata" src={mp4} poster={article.poster} aria-label={copy.video} />
-        {(!useHosted || videoVersions.length > 1) && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
+        {!useHosted && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
         </div>}
         <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>

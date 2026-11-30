@@ -16,12 +16,12 @@
         "我把手机竖起来，对准陶轮，在 DualCam 的录像模式选了上下分屏。上半是后摄，画面里留住她沾着泥的两只手和慢慢变圆的碗口。下半是前摄，我刚好能看见自己的表情。开录前我把手机往上抬了一点，让脸和双手都留在各自的半幅里。",
         "她松开手的时候，我还以为那只碗会再歪一下。它安安稳稳转了一圈，我也终于笑出来。后来回看，我把进度停在她松手的那一刻。碗在上半幅转，我在下半幅笑。原来我比她还紧张。"
       ],
-      "video": "播放英文短片",
+      "video": "播放中文短片",
       "result": "上半是后摄下旋转的陶碗，下半是前摄拍到的我的笑脸。",
       "cta": "在 App Store 下载 DualCam",
       "note": "陶艺课是 AI 情境演绎。取景界面和分屏录像为 DualCam 原生模拟器演示，输入为场景素材。前后摄同时录像需兼容的 iPhone，部分布局选项需要 Pro。",
-      "videoLanguage": "播放英文短片",
-      "videoNote": "英文短片"
+      "videoLanguage": "播放中文短片",
+      "videoNote": "中文字幕"
     },
     "en-US": {
       "title": "The bowl finally held its shape. I was grinning before I knew it.",
@@ -32,11 +32,11 @@
         "I held the phone upright, opened Video in DualCam and picked the top-and-bottom split. The rear camera kept the bowl and both clay-covered hands in the top half. The front camera held my face in the bottom half. I raised the phone a little before I started recording, just enough to keep both halves framed.",
         "I thought the bowl might wobble again when she took her hands away. It made one steady turn, and that’s when I finally grinned. When I watched the clip back, I stopped at the moment she let go. The bowl was still spinning up top, and there I was underneath it, looking more relieved than she did."
       ],
-      "video": "Play the short",
+      "video": "Play the English short",
       "result": "The rear camera is on the bowl up top, with my front-camera reaction below.",
       "cta": "Download DualCam on the App Store",
       "note": "The pottery class is an AI-generated scene. The camera interface and split-screen video are from a native DualCam simulator demo using scene footage. Simultaneous capture requires a compatible iPhone. Some layouts require Pro.",
-      "videoLanguage": "Play the short",
+      "videoLanguage": "Play the English short",
       "videoNote": "English short"
     },
     "th": {
@@ -48,19 +48,23 @@
         "ฉันถือมือถือแนวตั้ง เปิดโหมดวิดีโอใน DualCam แล้วเลือกแบ่งจอบนล่าง ครึ่งบนเป็นภาพจากกล้องหลัง เห็นถ้วยกับมือทั้งสองข้างที่เปื้อนดิน ครึ่งล่างเป็นภาพหน้าฉันจากกล้องหน้า ก่อนกดอัด ฉันยกมือถือขึ้นอีกนิด ให้ทั้งมือและใบหน้าอยู่ในกรอบพอดี",
         "ตอนเธอปล่อยมือ ฉันนึกว่าถ้วยจะเอียงอีก แต่กลับหมุนได้เต็มรอบอย่างนิ่ง ๆ ฉันเลยยิ้มออกมา พอย้อนดูคลิป ฉันหยุดตรงจังหวะนั้นพอดี ด้านบนถ้วยยังหมุนอยู่ ด้านล่างฉันยิ้มเหมือนเป็นคนปั้นเองเลย"
       ],
-      "video": "เล่นคลิปภาษาอังกฤษ",
+      "video": "เล่นคลิปภาษาไทย",
       "result": "ครึ่งบนคือถ้วยจากกล้องหลัง ครึ่งล่างคือสีหน้าของฉันจากกล้องหน้า",
       "cta": "ดาวน์โหลด DualCam บน App Store",
       "note": "ฉากเรียนปั้นดินสร้างด้วย AI ส่วนหน้าจอกล้องและวิดีโอแบบแบ่งจอเป็นการสาธิต DualCam บนเครื่องจำลองโดยใช้ภาพประกอบฉาก การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ บางรูปแบบต้องใช้ Pro",
-      "videoLanguage": "เล่นคลิปภาษาอังกฤษ",
-      "videoNote": "คลิปภาษาอังกฤษ"
+      "videoLanguage": "เล่นคลิปภาษาไทย",
+      "videoNote": "คลิปภาษาไทย"
     }
   },
   "preferHosted": true,
   "mp4": {
-    "en-US": "/dualcam/media/first-pottery-bowl/short-en.mp4"
+    "en-US": "/dualcam/media/first-pottery-bowl/short-en.mp4",
+    "zh-Hans": "/dualcam/media/first-pottery-bowl/short-zh.mp4",
+    "th": "/dualcam/media/first-pottery-bowl/short-th.mp4"
   },
   "shorts": {
-    "en-US": "61bRmFZAkYg"
+    "en-US": "61bRmFZAkYg",
+    "zh-Hans": "qNXKWltivio",
+    "th": "CqqVWeI2mAU"
   }
 }
