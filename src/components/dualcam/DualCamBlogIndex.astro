@@ -1,4 +1,6 @@
 ---
+import indexCopy from '../../data/dualcam-blog-index.json';
+import { release24Path } from '../../lib/dualcam-release-24.mjs';
 import stories from '../../data/dualcam-christmas-story.json';
 import { sceneArticles, sceneLocale, scenePath } from '../../lib/dualcam-scenes.mjs';
 import { blogLabels, dualcamBlogPath } from '../../lib/dualcam-blog.mjs';
@@ -10,20 +12,59 @@ import '../../styles/dualcam-marketing.css';
 interface Props { locale: keyof typeof stories; }
 const { locale } = Astro.props;
 const language = locales[locale];
-const heading = 'DualCam · ' + blogLabels[locale];
-const story = stories[locale];
+const copy = indexCopy[locale === 'en-GB' ? 'en-US' : locale];
+const title = `${copy.heading} | DualCam · ${blogLabels[locale]}`;
 const languageLabel = release24Editorial[locale].language;
 const absoluteBlogPath = (code: string) => new URL(dualcamBlogPath(code), Astro.site).href;
 const formatDate = new Intl.DateTimeFormat(language.format, { dateStyle: 'medium', timeZone: 'UTC' });
-const date = formatDate.format(new Date(christmasStoryDate));
+
+const techniques = {
+  'fathers-day-wat-arun': copy.pip,
+  'first-pottery-bowl': copy.split,
+  'night-market-first-bite': copy.pip,
+  'summit-clouds-and-selfie': copy.sequential,
+  'marathon-finish-line-reaction': copy.pip,
+  'dualcam-cat-giveaway': copy.pip,
+  'dual-camera-live-photo': copy.live,
+  'wedding-aisle-reaction': copy.sequential,
+};
+
+const cards = sceneArticles.flatMap(entry => {
+  const code = sceneLocale(entry, locale);
+  const content = entry.translations[code];
+  if (!content) return [];
+  return [{
+    code, title: content.title, description: content.description, date: entry.date,
+    cover: entry.cover, href: scenePath(code, entry.slug), technique: techniques[entry.slug],
+    preserveFrame: Boolean(entry.mp4),
+  }];
+});
+cards.push({
+  code: locale, title: stories[locale].title, description: stories[locale].description,
+  date: christmasStoryDate, cover: christmasStoryCover, href: christmasStoryPath(locale),
+  technique: copy.sequential, preserveFrame: false,
+});
+cards.sort((a, b) => b.date.localeCompare(a.date));
+const [latest, ...archive] = cards;
+const guideLanguage = language.legacy;
+const guideLocale = { en: 'en-US', zh: 'zh-Hans', th: 'th' }[guideLanguage];
+const liveArticle = sceneArticles.find(entry => entry.slug === 'dual-camera-live-photo');
+const liveLocale = sceneLocale(liveArticle, locale);
+const links = [
+  { label: copy.record, href: `/dualcam/${guideLanguage}/guides/record-front-back/`, code: guideLocale },
+  { label: copy.layouts, href: `/dualcam/${guideLanguage}/guides/choose-a-layout/`, code: guideLocale },
+  { label: copy.sequential, href: release24Path(locale) + '#demo', code: locale },
+  { label: copy.live, href: scenePath(liveLocale, liveArticle.slug), code: liveLocale },
+];
+const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' && code === 'en-US');
 ---
 <!doctype html>
 <html lang={locale} dir={language.dir || 'ltr'}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{heading}</title>
-  <meta name="description" content={story.description} />
+  <title>{title}</title>
+  <meta name="description" content={copy.intro} />
   <link rel="canonical" href={absoluteBlogPath(locale)} />
   {Object.keys(locales).map(code => <link rel="alternate" hreflang={code} href={absoluteBlogPath(code)}/>)}
   <link rel="alternate" hreflang="x-default" href={absoluteBlogPath(defaultLocale)} />
@@ -44,53 +85,79 @@ const date = formatDate.format(new Date(christmasStoryDate));
     </div>
   </header>
   <main class="wrap index">
-    <h1>{heading}</h1>
-    {sceneArticles.map(entry => {
-      const code = sceneLocale(entry, locale);
-      const content = entry.translations[code];
-      if (!content) return null;
-      return <article class="latest">
-        <a class="story-card" href={scenePath(code, entry.slug)} hreflang={code}>
-          <img class:list={{ portrait: Boolean(entry.mp4 || entry.samples), "sample-cover": Boolean(entry.samples) }} src={entry.cover} width="1200" height="900" alt="" />
-          <div lang={code} dir={locales[code].dir || 'ltr'}>
-            <time datetime={entry.date}>{formatDate.format(new Date(entry.date))}</time>
-            <h2>{content.title}</h2>
-            <p>{content.description}</p>
-          </div>
-        </a>
-      </article>;
-    })}
-    <article>
-      <a class="story-card" href={christmasStoryPath(locale)}>
-        <img src={christmasStoryCover} width="1200" height="900" alt="" />
-        <div>
-          <time datetime={christmasStoryDate}>{date}</time>
-          <h2>{story.title}</h2>
-          <p>{story.description}</p>
+    <h1>{copy.heading}</h1>
+    <p class="intro-copy">{copy.intro}</p>
+    <nav class="techniques" aria-labelledby="choose">
+      <h2 id="choose">{copy.choose}</h2>
+      <ul>{links.map(link => <li><a href={link.href} hreflang={link.code}>
+        {link.label}{showLanguage(link.code) && <small lang={link.code}>{locales[link.code].name}</small>}
+      </a></li>)}</ul>
+    </nav>
+    <article class="feature">
+      <a href={latest.href} hreflang={latest.code}>
+        <img src={latest.cover} width="720" height="540" alt="" class:list={{ contain: latest.preserveFrame }} fetchpriority="high" />
+        <div class="feature-copy">
+          <p class="meta"><time datetime={latest.date}>{formatDate.format(new Date(latest.date))}</time>{latest.technique && <span>{latest.technique}</span>}{showLanguage(latest.code) && <small lang={latest.code}>{locales[latest.code].name}</small>}</p>
+          <h2 lang={latest.code} dir={locales[latest.code].dir || 'ltr'}>{latest.title}</h2>
+          <p class="summary" lang={latest.code} dir={locales[latest.code].dir || 'ltr'}>{latest.description}</p>
         </div>
       </a>
     </article>
+    <section class="archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">{copy.more}</h2>
+      <div class="grid">{archive.map(card => <article>
+        <a href={card.href} hreflang={card.code}>
+          <img src={card.cover} width="160" height="120" alt="" class:list={{ contain: card.preserveFrame }} loading="lazy" decoding="async" />
+          <div>
+            <p class="meta"><time datetime={card.date}>{formatDate.format(new Date(card.date))}</time>{card.technique && <span>{card.technique}</span>}{showLanguage(card.code) && <small lang={card.code}>{locales[card.code].name}</small>}</p>
+            <h3 lang={card.code} dir={locales[card.code].dir || 'ltr'}>{card.title}</h3>
+            <p class="summary" lang={card.code} dir={locales[card.code].dir || 'ltr'}>{card.description}</p>
+          </div>
+        </a>
+      </article>)}</div>
+    </section>
   </main>
 </body>
 </html>
 <style>
-  .index { max-width: 930px; padding-block: clamp(35px, 8vw, 76px); }
-  h1 { font-size: clamp(2.1rem, 6vw, 3.5rem); margin: 0 0 30px; }
-  .latest { margin-block-end: 24px; }
-  .story-card { display: grid; grid-template-columns: minmax(180px, .7fr) minmax(0, 1fr); align-items: center; border: 1px solid #39443b; border-radius: 14px; overflow: hidden; color: inherit; background: #171d19; }
-  .story-card:hover h2 { text-decoration: underline; text-underline-offset: .18em; }
-  .story-card img { display: block; width: 100%; height: auto; }
-  .story-card img.portrait { aspect-ratio: 4/3; object-fit: contain; background: #202428; }
-  .story-card img.sample-cover { object-fit: cover; object-position: 50% 28%; }
-  .story-card div { padding: clamp(18px, 4vw, 30px); }
-  time { color: #c0cbbb; font-size: .88rem; }
-  h2 { font-size: clamp(1.25rem, 2.8vw, 1.9rem); line-height: 1.36; margin-block: 9px; text-wrap: balance; }
-  p { color: #c8cec4; line-height: 1.65; margin: 0; }
+  .index { max-width: 1060px; padding-block: clamp(30px,5vw,64px) 72px; }
+  h1 { max-width: 22em; font-size: clamp(2rem,4.6vw,3.45rem); line-height: 1.2; margin-bottom: 14px; }
+  .intro-copy { max-width: 74ch; font-size: 1.06rem; line-height: 1.7; color: #c2c5bd; }
+  .techniques { margin: 26px 0; }
+  .techniques h2 { font-size: 1.02rem; letter-spacing: 0; margin-bottom: 9px; }
+  .techniques ul { display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:0; list-style:none; }
+  .techniques a { display:inline-flex; align-items:center; flex-wrap:wrap; gap:6px; padding:8px 13px; min-height:44px; background:#181c17; border:1px solid #42483b; border-radius:8px; color:#dce5cc; }
+  .techniques a:hover { background:#283124; }
+  small { font-size:.76rem; color:#c6cbbe; }
+  article a { display:grid; align-items:center; }
+  article a:hover :is(h2,h3) { text-decoration:underline; text-underline-offset:.17em; }
+  article img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; background:#171c18; }
+  article img.contain { object-fit:contain; }
+  .feature { background:#171d19; border:1px solid #39443b; border-radius:16px; overflow:hidden; }
+  .feature a { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
+  .feature-copy { padding:clamp(20px,3vw,36px); }
+  .feature h2 { font-size:clamp(1.65rem,3vw,2.4rem); line-height:1.28; margin-block:10px 12px; }
+  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:.83rem; line-height:1.45; color:#bdc3b6; }
+  .meta span { border-inline-start:1px solid #505a49; padding-inline-start:10px; color:#d5e3bc; }
+  .summary { color:#c1c7bd; line-height:1.65; }
+  .archive { margin-top:36px; }
+  .archive > h2 { font-size:1.45rem; margin-bottom:14px; }
+  .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px; }
+  .grid article { border-top:1px solid #343b32; }
+  .grid a { grid-template-columns:clamp(92px,10vw,134px) minmax(0,1fr); gap:16px; padding-block:18px; }
+  .grid img { border-radius:7px; }
+  .grid h3 { font-size:1.16rem; line-height:1.4; margin:5px 0; }
+  .grid .summary { font-size:.92rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .language-menu { position: relative; z-index: 10; }
   .language-menu summary { cursor: pointer; padding: 8px 10px; min-height: 40px; }
   .language-menu .languages { position: absolute; inset-inline-end: 0; inset-block-start: 100%; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: min(84vw,298px); gap: 4px; padding: 9px; background: #202622; border: 1px solid #424b45; border-radius: 12px; }
   .language-menu .languages a { font-size: .85rem; padding: 6px; overflow-wrap: anywhere; }
+  @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
   @media (max-width: 580px) {
-    .story-card { grid-template-columns: 1fr; }
+    .feature a { grid-template-columns: 1fr; }
+    .feature-copy { padding:18px; }
+    .techniques { margin:20px 0; }
+    .grid a { gap:12px; }
+    .intro-copy { font-size:1rem; }
   }
 </style>
