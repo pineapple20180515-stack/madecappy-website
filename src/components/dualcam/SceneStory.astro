@@ -8,6 +8,11 @@ import '../../styles/dualcam-marketing.css';
 const { article, locale } = Astro.props;
 const copy = article.translations[locale];
 const variants = Object.keys(article.translations);
+const richStories = import.meta.glob('../../data/dualcam-stories/*/*.mdx');
+const richModule = article.richBody
+  ? await richStories[`../../data/dualcam-stories/${article.slug}/${locale}.mdx`]()
+  : undefined;
+const RichBody = richModule?.Content;
 const canonical = new URL(scenePath(locale, article.slug), Astro.site).href;
 const videoLocale = article.shorts?.[locale] ? locale : 'en-US';
 const short = article.shorts?.[videoLocale];
@@ -40,7 +45,7 @@ const schema = {
   <meta name="description" content={copy.description} />
   <link rel="canonical" href={canonical} />
   {variants.map(code => <link rel="alternate" hreflang={code} href={new URL(scenePath(code, article.slug), Astro.site).href} />)}
-  <link rel="alternate" hreflang="x-default" href={new URL(scenePath('en-US', article.slug), Astro.site).href} />
+  <link rel="alternate" hreflang="x-default" href={new URL(scenePath(variants.includes('en-US') ? 'en-US' : variants.includes('th') ? 'th' : variants[0], article.slug), Astro.site).href} />
   <link rel="icon" href="/dualcam/icon.png" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content={copy.title} />
@@ -63,7 +68,13 @@ const schema = {
     </div>
   </header>
   <main class="wrap scene">
-    <article class:list={{'has-short': Boolean(short || mp4), 'has-samples': Boolean(article.samples)}}>
+    {RichBody ? <article class="rich-story">
+      <header class="story-heading">
+        <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
+        <h1>{copy.title}</h1>
+      </header>
+      <RichBody />
+    </article> : <article class:list={{'has-short': Boolean(short || mp4), 'has-samples': Boolean(article.samples)}}>
       <header class="story-heading">
         <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
         <h1>{copy.title}</h1>
@@ -112,7 +123,7 @@ const schema = {
         </section>}
         {article.relatedSlug && <p class="related"><a class="back" href={scenePath(locale, article.relatedSlug)}>{copy.related} <span aria-hidden="true">→</span></a></p>}
       </div>
-    </article>
+    </article>}
   </main>
   <Attribution />
   <script>
@@ -188,5 +199,21 @@ const schema = {
   @media (max-width: 700px) {
     article.has-short { grid-template-columns: minmax(0,1fr); grid-template-areas: "title" "player" "copy"; }
     .short { width: min(100%,310px); margin-block-end: 24px; }
+  }
+  article.rich-story { max-width: none; }
+  .rich-story :global(p), .rich-story :global(li) { font-size: 1.08rem; line-height: 1.85; margin-block: .8rem; }
+  .rich-story :global(h2) { clear: both; font-size: clamp(1.5rem,3vw,2rem); margin-block: 2.2rem .9rem; }
+  .rich-story :global(h3) { margin-block: 1.6rem .45rem; }
+  .rich-story :global(p a), .rich-story :global(li a) { color: #ebce86; text-decoration: underline; text-underline-offset: .18em; }
+  .rich-story :global(.story-lead) { display: grid; grid-template-columns: minmax(0,1fr) minmax(220px,32%); gap: 5%; align-items: start; }
+  .rich-story :global(.story-lead video) { grid-column: 2; grid-row: 1; width: 100%; border-radius: 14px; aspect-ratio: 9/16; }
+  .rich-story :global(.story-lead > div) { grid-column: 1; grid-row: 1; }
+  .rich-story :global(.story-frame) { float: right; width: min(27%,180px); margin: 0 0 1.5rem 1.5rem; }
+  .rich-story :global(.story-frame img) { border-radius: 10px; }
+  .rich-story :global(figcaption) { font-size: .82rem; }
+  .rich-story :global(.story-lead ~ p), .rich-story :global(ol) { max-width: 78ch; }
+  @media (max-width: 700px) {
+    .rich-story :global(.story-lead) { display: flex; flex-direction: column; }
+    .rich-story :global(.story-lead video) { align-self: center; width: min(100%,330px,35vh); }
   }
 </style>

@@ -48,6 +48,7 @@ const date = formatDate.format(new Date(christmasStoryDate));
     {sceneArticles.map(entry => {
       const code = sceneLocale(entry, locale);
       const content = entry.translations[code];
+      if (!content) return null;
       return <article class="latest">
         <a class="story-card" href={scenePath(code, entry.slug)} hreflang={code}>
           <img class:list={{ portrait: Boolean(entry.mp4 || entry.samples), "sample-cover": Boolean(entry.samples) }} src={entry.cover} width="1200" height="900" alt="" />
