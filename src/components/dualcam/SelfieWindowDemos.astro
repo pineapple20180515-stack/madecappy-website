@@ -1,0 +1,29 @@
+---
+import { scenePath } from '../../lib/dualcam-scenes.mjs';
+const { locale } = Astro.props;
+const labels = {
+  'zh-Hans': ['小猫扒窗', '自拍彩框跟着穿搭换色', '看视频和拍法'],
+  'zh-Hant': ['小貓趴窗', '自拍彩框跟著穿搭換色', '看影片與拍法（簡體中文）'],
+  th: ['แมวเกาะขอบช่องเซลฟี', 'ขอบเซลฟีเปลี่ยนสีตามชุด', 'ดูคลิปและวิธีถ่าย'],
+  'en-US': ['A kitten on your selfie window', 'A selfie border that picks up your outfit', 'Watch the demo and see how'],
+};
+const language = locale in labels ? locale : 'en-US';
+const words = labels[language];
+const articleLocale = language === 'zh-Hant' ? 'zh-Hans' : language;
+const path = scenePath(articleLocale,'selfie-window-kittens-and-colors');
+---
+<div class="window-demos" lang={language}>
+  {['kitten', 'color'].map((key, index) =>
+    <a href={path + '#' + key} hreflang={articleLocale}>
+      <img src={'/dualcam/media/selfie-window-25/' + key + '.webp'} width="96" height="120" alt="" loading="lazy" />
+      <div><strong>{words[index]}</strong><span>{words[2]} <b aria-hidden="true">↗</b></span></div>
+    </a>)}
+</div>
+<style>
+.window-demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.window-demos a{display:flex;align-items:center;gap:20px;padding:12px;border:1px solid #78787855;border-radius:20px;color:inherit;text-decoration:none}
+.window-demos a:hover,.window-demos a:focus-visible{border-color:currentColor}
+.window-demos img{width:84px;height:108px;object-fit:cover;object-position:50% 30%;border-radius:12px;flex:none}
+.window-demos strong,.window-demos span{display:block}.window-demos strong{font-size:1.14rem;line-height:1.35}.window-demos span{margin-top:.5em;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){.window-demos{grid-template-columns:1fr;gap:10px}.window-demos img{width:72px;height:90px}.window-demos a{gap:15px}}
+</style>

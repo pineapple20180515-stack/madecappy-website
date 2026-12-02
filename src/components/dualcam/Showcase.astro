@@ -5,6 +5,7 @@ import { actualCnyCents, goalCnyCents } from '../../lib/dualcam-showcase/cash-va
 import { salesSnapshot } from '../../lib/dualcam-showcase/revenue-data.js';
 import '../../lib/dualcam-showcase/showcase.css';
 import Attribution from './Attribution.astro';
+import SelfieWindowDemos from './SelfieWindowDemos.astro';
 import FeedbackCampaign from './FeedbackCampaign.astro';
 import release24Copy from '../../data/dualcam-version-24.json';
 import christmasStories from '../../data/dualcam-christmas-story.json';
@@ -128,6 +129,7 @@ const structured={
   <section class="features frame" id="features" aria-labelledby="features-heading">
     <div class="section-intro"><div><p class="section-index" data-editorial="navFeatures">{copy.editorial.navFeatures}</p><h2 id="features-heading" data-editorial="featuresTitle">{copy.editorial.featuresTitle}</h2></div>
       <a class="text-link" href="https://www.madecappy.com/dualcam/media/layout-demo.mp4" target="_blank" rel="noreferrer" data-editorial="layoutsVideo">{copy.editorial.layoutsVideo}</a></div>
+    <SelfieWindowDemos locale={locale} />
     <div class="feature-grid">
       <article class="feature"><div><h3 data-editorial="photo">{copy.editorial.photo}</h3><p data-editorial="photoBody">{copy.editorial.photoBody}</p></div><img src={`/dualcam/media/ui29-${media}-photo.webp`} data-feature-media="photo" alt="" width="520" height="680" loading="lazy"></article>
       <article class="feature"><div><h3 data-editorial="layouts">{copy.editorial.layouts}</h3><p data-editorial="layoutsBody">{copy.editorial.layoutsBody}</p></div><img src={`/dualcam/media/ui29-${media}-layouts.webp`} data-feature-media="layouts" alt="" width="520" height="680" loading="lazy"></article>

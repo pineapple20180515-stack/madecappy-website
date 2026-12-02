@@ -1,0 +1,23 @@
+{
+  "slug": "selfie-window-kittens-and-colors",
+  "date": "2026-12-02",
+  "cover": "/dualcam/media/selfie-window-25/color.webp",
+  "richBody": true,
+  "translations": {
+    "zh-Hans": {
+      "title": "我的自拍小窗，怎么多了一双猫爪？",
+      "searchTitle": "DualCam 2.5 功能介绍：小猫扒窗和彩色自拍边框怎么拍",
+      "description": "两条短片看懂 DualCam 的画中画。让小猫趴在自拍小窗边上，再看彩色边框怎样从衣服和配饰里取色。"
+    },
+    "en-US": {
+      "title": "A kitten on the edge of my selfie",
+      "searchTitle": "How to use DualCam kitten windows and color-matched selfie borders",
+      "description": "Two short videos show how to perch a kitten on your selfie window and match its outline to your outfit in DualCam 2.5."
+    },
+    "th": {
+      "title": "เมื่อเจ้าเหมียวโผล่มาเกาะขอบช่องเซลฟี",
+      "searchTitle": "วิธีใช้กรอบแมวและขอบเซลฟีที่เปลี่ยนสีตามเสื้อผ้าใน DualCam 2.5",
+      "description": "ดูคลิปสั้นสองคลิป แล้วลองให้แมวเกาะขอบช่องเซลฟี หรือให้สีเสื้อผ้ากลายเป็นสีขอบภาพ"
+    }
+  }
+}
