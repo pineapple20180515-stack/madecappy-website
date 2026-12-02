@@ -13,6 +13,7 @@ interface Props { locale: keyof typeof stories; }
 const { locale } = Astro.props;
 const language = locales[locale];
 const copy = indexCopy[locale === 'en-GB' ? 'en-US' : locale];
+const faq = 'faq' in copy ? copy.faq : undefined;
 const title = `${copy.heading} | DualCam · ${blogLabels[locale]}`;
 const languageLabel = release24Editorial[locale].language;
 const absoluteBlogPath = (code: string) => new URL(dualcamBlogPath(code), Astro.site).href;
@@ -103,6 +104,10 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         </div>
       </a>
     </article>
+    {faq && <nav class="questions" aria-labelledby="questions-heading">
+      <h2 id="questions-heading">{faq.heading}</h2>
+      <ul>{faq.items.map(item => <li><a href={scenePath(locale, 'fathers-day-wat-arun') + '#' + item.id}>{item.label}</a></li>)}</ul>
+    </nav>}
     <section class="archive" aria-labelledby="archive-title">
       <h2 id="archive-title">{copy.more}</h2>
       <div class="grid">{archive.map(card => <article>
@@ -140,6 +145,11 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:.83rem; line-height:1.45; color:#bdc3b6; }
   .meta span { border-inline-start:1px solid #505a49; padding-inline-start:10px; color:#d5e3bc; }
   .summary { color:#c1c7bd; line-height:1.65; }
+  .questions { margin-top: 30px; }
+  .questions h2 { font-size: 1.35rem; }
+  .questions ul { list-style: none; padding: 0; margin: 8px 0 0; }
+  .questions li { border-bottom: 1px solid #343b32; }
+  .questions a { display: block; padding-block: 12px; color: #ebce86; text-decoration: underline; text-underline-offset: .2em; }
   .archive { margin-top:36px; }
   .archive > h2 { font-size:1.45rem; margin-bottom:14px; }
   .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px; }

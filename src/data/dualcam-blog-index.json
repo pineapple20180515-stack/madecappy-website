@@ -9,7 +9,24 @@
     "live": "双摄实况照片",
     "pip": "画中画录像",
     "split": "上下分屏",
-    "more": "更多拍摄故事"
+    "more": "更多拍摄故事",
+    "faq": {
+      "heading": "关于 iPhone 双摄，大家常问",
+      "items": [
+        {
+          "id": "compatible-iphone",
+          "label": "我的 iPhone 能同时开前后摄像头吗？"
+        },
+        {
+          "id": "iphone-dual-capture",
+          "label": "iPhone 18 Pro 已经能双摄，什么时候用 DualCam？"
+        },
+        {
+          "id": "edit-two-shots",
+          "label": "先后拍的视频，保存后还能剪短或重新构图吗？"
+        }
+      ]
+    }
   },
   "zh-Hant": {
     "heading": "iPhone 前後雙攝拍攝指南與情境故事",
@@ -45,7 +62,24 @@
     "live": "Live Photo จากกล้องคู่",
     "pip": "วิดีโอภาพซ้อนภาพ",
     "split": "แบ่งจอบนล่าง",
-    "more": "เรื่องราวการถ่ายทำเพิ่มเติม"
+    "more": "เรื่องราวการถ่ายทำเพิ่มเติม",
+    "faq": {
+      "heading": "คำถามเรื่องกล้องคู่บน iPhone",
+      "items": [
+        {
+          "id": "compatible-iphone",
+          "label": "iPhone ของฉันเปิดกล้องหน้าและกล้องหลังพร้อมกันได้ไหม?"
+        },
+        {
+          "id": "iphone-dual-capture",
+          "label": "ถ้า iPhone 18 Pro ถ่ายสองกล้องได้อยู่แล้ว ควรใช้ DualCam ตอนไหน?"
+        },
+        {
+          "id": "edit-two-shots",
+          "label": "ถ่ายทีละช็อตแล้ว จะตัดคลิปหรือจัดเฟรมใหม่หลังบันทึกได้ไหม?"
+        }
+      ]
+    }
   },
   "ja": {
     "heading": "iPhoneの前後カメラ撮影ガイドと作例",
