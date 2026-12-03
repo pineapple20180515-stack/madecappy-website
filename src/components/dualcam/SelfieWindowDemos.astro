@@ -15,7 +15,7 @@ const path = scenePath(articleLocale,'selfie-window-kittens-and-colors');
 <div class="window-demos" lang={language}>
   {['kitten', 'color'].map((key, index) =>
     <a href={path + '#' + key} hreflang={articleLocale}>
-      <img src={'/dualcam/media/selfie-window-25/' + key + '.webp'} width="96" height="120" alt="" loading="lazy" />
+      <img src={'/dualcam/media/selfie-window-25/' + key + (locale === 'th' ? '-th' : '') + '.webp'} width="96" height="120" alt="" loading="lazy" />
       <div><strong>{words[index]}</strong><span>{words[2]} <b aria-hidden="true">↗</b></span></div>
     </a>)}
 </div>
