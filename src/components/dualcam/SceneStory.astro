@@ -7,6 +7,9 @@ import '../../styles/dualcam-marketing.css';
 
 const { article, locale } = Astro.props;
 const copy = article.translations[locale];
+const cover = copy.cover ?? article.cover;
+const poster = copy.poster ?? article.poster;
+const output = copy.output ?? article.output;
 const variants = Object.keys(article.translations);
 const richStories = import.meta.glob('../../data/dualcam-stories/*/*.mdx');
 const richModule = article.richBody
@@ -32,7 +35,7 @@ const schema = {
   datePublished: article.date,
   inLanguage: locale,
   mainEntityOfPage: canonical,
-  image: new URL(article.cover, Astro.site).href,
+  image: new URL(cover, Astro.site).href,
   author: { '@type': 'Organization', name: 'DualCam', url: new URL('/dualcam/', Astro.site).href },
 };
 ---
@@ -50,7 +53,7 @@ const schema = {
   <meta property="og:type" content="article" />
   <meta property="og:title" content={copy.title} />
   <meta property="og:description" content={copy.description} />
-  <meta property="og:image" content={new URL(article.cover, Astro.site).href} />
+  <meta property="og:image" content={new URL(cover, Astro.site).href} />
   <meta property="og:url" content={canonical} />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\u003c')} />
@@ -82,7 +85,7 @@ const schema = {
       {short && !useHosted && <figure class="short">
         <div class="short-player">
           <button type="button" class="short-play" data-scene-play aria-label={playLabel}>
-            <img src={article.poster} width="480" height="854" alt="" />
+            <img src={poster} width="480" height="854" alt="" />
             <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path fill="currentColor" d="M8 4.8v14.4L19 12z" /></svg></span>
           </button>
           <template>
@@ -92,7 +95,7 @@ const schema = {
         <figcaption><a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a></figcaption>
       </figure>}
       {mp4 && <figure class="short hosted" data-hosted-scene>
-        <video controls playsinline preload="metadata" src={mp4} poster={article.poster} aria-label={copy.video} />
+        <video controls playsinline preload="metadata" src={mp4} poster={poster} aria-label={copy.video} />
         {!useHosted && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
         </div>}
@@ -100,8 +103,8 @@ const schema = {
       </figure>}
       <div class="story-copy">
         {copy.paragraphs.map(paragraph => <p>{paragraph}</p>)}
-        {article.output && <figure class="result">
-          <img src={article.output} width={article.outputWidth ?? 720} height={article.outputHeight ?? 960} alt={copy.result} loading="lazy" decoding="async" />
+        {output && <figure class="result">
+          <img src={output} width={article.outputWidth ?? 720} height={article.outputHeight ?? 960} alt={copy.result} loading="lazy" decoding="async" />
           <figcaption>{copy.result}</figcaption>
         </figure>}
         {article.samples && <div class="sample-grid">

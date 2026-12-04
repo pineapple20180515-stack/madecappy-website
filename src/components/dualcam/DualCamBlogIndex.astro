@@ -20,6 +20,7 @@ const absoluteBlogPath = (code: string) => new URL(dualcamBlogPath(code), Astro.
 const formatDate = new Intl.DateTimeFormat(language.format, { dateStyle: 'medium', timeZone: 'UTC' });
 
 const techniques = {
+  'first-skate-off-the-rail': copy.pip,
   'selfie-window-kittens-and-colors': copy.pip,
   'fathers-day-wat-arun': copy.pip,
   'first-pottery-bowl': copy.split,
@@ -37,7 +38,7 @@ const cards = sceneArticles.flatMap(entry => {
   if (!content) return [];
   return [{
     code, title: content.title, description: content.description, date: entry.date,
-    cover: entry.cover, href: scenePath(code, entry.slug), technique: techniques[entry.slug],
+    cover: content.cover ?? entry.cover, href: scenePath(code, entry.slug), technique: techniques[entry.slug],
     preserveFrame: Boolean(entry.mp4),
   }];
 });

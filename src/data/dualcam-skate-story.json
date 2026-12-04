@@ -1,0 +1,83 @@
+{
+  "slug": "first-skate-off-the-rail",
+  "date": "2026-12-04",
+  "cover": "/dualcam/media/first-skate-off-the-rail/zh-cover.jpg",
+  "poster": "/dualcam/media/first-skate-off-the-rail/zh-poster.jpg",
+  "output": "/dualcam/media/first-skate-off-the-rail/zh-preview.jpg",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "妹妹松开冰场扶手的那一秒，我才敢笑",
+      "searchTitle": "第一次滑冰怎么拍？用 iPhone 前后双摄录下松手和场边反应",
+      "description": "我站在冰场外，想给妈妈拍一段妹妹自己滑的视频。回放时才看见，她刚一松手，右上角的我终于笑出了声。",
+      "paragraphs": [
+        "妹妹一直说自己能滑了。可我每次把手机举起来，她的手套都还搭在蓝色扶手上。她说：「刚才那次不算，你等一下。」我就把胳膊支在围栏外头，听她脚底的冰刀来来回回蹭。 ",
+        "妈妈在家等视频。我想让她看清楚妹妹究竟有没有松手，特意往旁边挪了一步，把手套、栏杆和两只冰鞋都留在画面里。妹妹忽然朝我看了一眼。我知道她在等我点头。",
+        "我在 DualCam 里选了视频和同时拍，把前摄小窗放在右上角。那块刚好是空的。她还扶着的时候，我就按了录像，点了点头。",
+        "她滑出去的那一小段，我盯着她的脚，连气都没敢出。后来我们靠在一起看回放，妹妹说：「姐，看看你自己。」我这才去看小窗。她都滑出去了，我还抿着嘴。又过了一拍，才听见我说「我看见了」，脸上也跟着笑开了。",
+        "本来只想把她松手的几秒钟发给妈妈。最后，连我俩笑起来的那段也留下了。"
+      ],
+      "stepsTitle": "怎么拍清松手的那一刻？",
+      "steps": "我先站稳在场外，竖拿手机，让后摄同时看见手和冰鞋。先看一眼小窗会不会挡住她要滑去的方向，再提前开录。等她停稳、我的表情也放松下来，才按停止。",
+      "result": "原生模拟器取景示例。后摄留住妹妹和扶手，右上角小窗是场外的我。",
+      "cta": "在 iPhone 上下载 DualCam",
+      "note": "人物与冰场为 AI 情境演绎，双摄界面和合成为原生模拟器演示。前后摄同录需兼容的 iPhone。",
+      "video": "播放中文滑冰短片",
+      "videoNote": "播放中文滑冰短片",
+      "cover": "/dualcam/media/first-skate-off-the-rail/zh-cover.jpg",
+      "poster": "/dualcam/media/first-skate-off-the-rail/zh-poster.jpg",
+      "output": "/dualcam/media/first-skate-off-the-rail/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "My friend let go of the rail. I finally exhaled.",
+      "searchTitle": "How I filmed a first ice skating glide and my reaction on iPhone",
+      "description": "I wanted proof that my friend could skate without the rail. Our front and back camera video caught me holding my breath on the sidelines.",
+      "paragraphs": [
+        "Last December, we made one slow lap of the holiday rink. My friend kept a glove on the boards the entire way. This year she laced up, pointed to a stretch of ice under the string lights and said, “Right there. Get that bit.”",
+        "I stood on the rubber mat outside the rink. The first time I framed her, I got a lovely shot of the lights and cut off both skates. I took a step back. Now I could see the blue rail, the tips of her blades and a patch of ice for her to glide into.",
+        "She kept checking my face to see if I was ready. I opened DualCam on my iPhone and put my selfie view in the upper right, clear of her hands. I started recording while she was still holding on. Then I nodded.",
+        "I remember the scrape of a blade, a little stretch of quiet and the grin that came next. I could have sworn I cheered the instant she let go.",
+        "We watched it back at the boards. She asked me to play it again, this time watching the little window. She was already gliding and I was still holding my breath. A beat later I finally broke into a grin. That little delay was her favorite part."
+      ],
+      "stepsTitle": "What I kept in the frame",
+      "steps": "In Video mode I used simultaneous front and back recording with picture-in-picture. I kept the rear camera wide enough to show the gap between glove and rail. I checked my face in the inset before recording and held the phone still until she had steadied herself.",
+      "result": "DualCam simulator preview with the skater in the rear view and my reaction in the upper right.",
+      "cta": "Get DualCam for iPhone",
+      "note": "AI-generated skating scene and characters. The camera interface and composite come from a native DualCam simulator demo. Simultaneous capture requires a compatible iPhone.",
+      "video": "Play the ice skating short in English",
+      "videoNote": "Play the ice skating short in English",
+      "cover": "/dualcam/media/first-skate-off-the-rail/en-cover.jpg",
+      "poster": "/dualcam/media/first-skate-off-the-rail/en-poster.jpg",
+      "output": "/dualcam/media/first-skate-off-the-rail/en-preview.jpg"
+    },
+    "th": {
+      "title": "น้องปล่อยมือจากขอบลาน ฉันถึงได้ยิ้มออก",
+      "searchTitle": "ถ่ายไอซ์สเก็ตครั้งแรกด้วยกล้องหน้าและหลังพร้อมกันบน iPhone",
+      "description": "ฉันตั้งใจถ่ายตอนน้องปล่อยมือให้พ่อดู พอเปิดคลิปกลับเห็นตัวเองลุ้นอยู่ในกรอบเล็กมุมขวาบน",
+      "paragraphs": [
+        "พ่อย้ำก่อนออกจากบ้านว่า ถ้าวันนี้น้องไถลไปเองได้ อย่าลืมถ่ายมาให้ดูด้วย พอถึงลานไอซ์สเก็ตในห้าง ฉันเลยไปยืนรอข้างลาน น้องวนกลับมาหาฉันหลายรอบ แต่ถุงมือก็ยังแตะขอบสีฟ้าอยู่ทุกที",
+        "คราวนี้น้องหันมามองแล้วพยักหน้า ฉันถอยออกมานิดหนึ่งให้เห็นทั้งมือที่จับขอบลานกับรองเท้าสเก็ต ถ้าถ่ายแค่หน้าน้อง พ่อคงถามแน่ ๆ ว่าปล่อยมือจริงหรือเปล่า",
+        "ฉันเปิด DualCam บน iPhone เลือกโหมดวิดีโอแล้วใช้กล้องหน้าและหลังพร้อมกัน ย้ายกรอบเล็กของฉันไปไว้ตรงมุมขวาบนให้พ้นมือน้อง แล้วกดอัดไว้ตั้งแต่ตอนที่น้องยังจับขอบอยู่",
+        "พอมือหลุดจากขอบ ได้ยินเสียงใบมีดครูดน้ำแข็งเบา ๆ น้องไถลไปได้แค่นิดเดียวก็ยิ้มกว้าง ฉันเพิ่งรู้ตัวตอนนั้นเองว่ากลั้นหายใจอยู่",
+        "ตอนดูคลิปด้วยกัน น้องชี้ไปที่มุมจอแล้วหัวเราะ “พี่ดูตัวเองสิ” น้องไถลออกไปแล้ว แต่ฉันยังเม้มปากอยู่เลย กว่าจะยิ้มได้ก็ช้ากว่าน้องไปนิดหนึ่ง สุดท้ายเลยส่งให้พ่อดูทั้งคลิป"
+      ],
+      "stepsTitle": "ถ่ายยังไงให้เห็นจังหวะปล่อยมือชัด ๆ",
+      "steps": "ฉันยืนอยู่นอกลาน เล็งกล้องหลังให้เห็นทั้งมือ ขอบลาน และรองเท้า เว้นที่ว่างด้านที่น้องจะไถลไป เช็กกรอบกล้องหน้าไม่ให้บังมือ แล้วอัดต่ออีกนิดหลังน้องทรงตัวได้ จะได้เก็บรอยยิ้มของเราทั้งคู่ไว้ด้วย",
+      "result": "ตัวอย่างจากแอปบนเครื่องจำลอง กล้องหลังเห็นน้อง ส่วนกรอบเล็กด้านขวาบนเห็นฉัน",
+      "cta": "ดาวน์โหลด DualCam สำหรับ iPhone",
+      "note": "ตัวละครและฉากสร้างด้วย AI ภาพการใช้งานมาจากแอป DualCam บนเครื่องจำลอง การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปไอซ์สเก็ตภาษาไทย",
+      "videoNote": "เล่นคลิปไอซ์สเก็ตภาษาไทย",
+      "cover": "/dualcam/media/first-skate-off-the-rail/th-cover.jpg",
+      "poster": "/dualcam/media/first-skate-off-the-rail/th-poster.jpg",
+      "output": "/dualcam/media/first-skate-off-the-rail/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/first-skate-off-the-rail/zh.mp4",
+    "en-US": "/dualcam/media/first-skate-off-the-rail/en.mp4",
+    "th": "/dualcam/media/first-skate-off-the-rail/th.mp4"
+  }
+}
