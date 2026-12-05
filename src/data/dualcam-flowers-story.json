@@ -1,6 +1,11 @@
 {
   "slug": "flowers-for-dad",
   "date": "2026-12-05",
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_flowers_zh",
+    "en-US": "dc_blog_flowers_en",
+    "th": "dc_blog_flowers_th"
+  },
   "outputWidth": 720,
   "outputHeight": 1280,
   "translations": {

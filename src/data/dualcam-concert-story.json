@@ -1,0 +1,68 @@
+{
+  "slug": "concert-reaction",
+  "date": "2026-12-05",
+  "cover": "/dualcam/media/concert-reaction/poster.jpg",
+  "poster": "/dualcam/media/concert-reaction/poster.jpg",
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/concert-reaction/demo.mp4",
+    "en-US": "/dualcam/media/concert-reaction/demo.mp4",
+    "th": "/dualcam/media/concert-reaction/demo.mp4"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_concert_zh",
+    "en-US": "dc_blog_concert_en",
+    "th": "dc_blog_concert_th"
+  },
+  "localeFallbacks": { "zh-Hant": "zh-Hans" },
+  "translations": {
+    "zh-Hans": {
+      "title": "iPhone 怎么同时录下演唱会和自己的反应？",
+      "searchTitle": "iPhone 怎么同时录下演唱会和自己的反应？｜DualCam",
+      "description": "用 DualCam 的前后摄同时录像，让舞台占主画面，自己留在画中画小窗。一段视频保存两个视角。",
+      "video": "播放演唱会双摄画中画布局示意",
+      "videoNote": "演唱会画中画布局示意，静音。",
+      "cta": "在 iPhone 上下载 DualCam",
+      "paragraphs": [
+        "一首熟悉的歌突然响起来，你想拍舞台，也想留下自己听到前奏时的表情。用画中画，后摄录舞台，前摄把你的反应留在同一条视频里。",
+        "打开 DualCam，选「视频」和「同时拍」，把后摄设为主画面。检查前摄小窗在顶灯或空处旁边，不挡住歌手、字幕和屏幕。暗场先看一眼自己的脸能不能看清，再开录。",
+        "按下录像后尽量把手机稳住，留出观众的视线。段落结束等一拍再停，回看时先检查两路画面，再保存到相册。基础双摄录像可以免费使用。"
+      ],
+      "stepsTitle": "开录前快速检查",
+      "steps": "后摄看舞台，前摄看脸，小窗避开字幕。手机支持前后摄同时录像后，先在场外拍一段短的试试。",
+      "note": "视频是画幅原型的合成示意。前后摄同时录像需要兼容的 iPhone。拍摄前请确认场馆允许录像。"
+    },
+    "en-US": {
+      "title": "How to film the concert and your reaction at the same time on iPhone",
+      "searchTitle": "How to Record a Concert and Your Reaction with Both iPhone Cameras | DualCam",
+      "description": "Record the stage with the rear camera and keep your reaction in a picture-in-picture window in the same video.",
+      "video": "Play the concert picture-in-picture layout example",
+      "videoNote": "A silent example of the concert picture-in-picture layout.",
+      "cta": "Get DualCam for iPhone",
+      "paragraphs": [
+        "When the first notes of a song you love come on, keep the stage in the main frame and your face in the corner. Both views stay together in one video.",
+        "Open DualCam, select Video and simultaneous capture, and make the rear camera the main view. Drag the selfie window clear of the performer and lyrics. Check that your face is visible before the lights go down.",
+        "Hold the phone steady and keep it out of the audience’s sightline. Let the moment play for a beat before stopping, then preview and save the clip. Basic dual-camera recording is free."
+      ],
+      "stepsTitle": "Before you hit record",
+      "steps": "Stage in the rear view, face in the selfie window, both clear of the lyrics. Record a short test before the show.",
+      "note": "The video is a composite layout demonstration. Simultaneous recording requires a compatible iPhone. Check the venue’s recording rules."
+    },
+    "th": {
+      "title": "ถ่ายคอนเสิร์ตพร้อมสีหน้าตัวเองในคลิปเดียวด้วย iPhone",
+      "searchTitle": "วิธีถ่ายคอนเสิร์ตพร้อมรีแอ็กชันด้วยกล้องหน้าและหลังบน iPhone | DualCam",
+      "description": "ใช้กล้องหลังถ่ายเวทีและกล้องหน้าเก็บสีหน้าในกรอบเล็ก ทั้งสองมุมอยู่ในวิดีโอเดียว",
+      "video": "เล่นตัวอย่างการจัดวางภาพคอนเสิร์ตแบบภาพซ้อนภาพ",
+      "videoNote": "ตัวอย่างการจัดวางภาพคอนเสิร์ตแบบภาพซ้อนภาพ ไม่มีเสียง",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "paragraphs": [
+        "พอเพลงโปรดขึ้น อยากเก็บทั้งภาพบนเวทีและสีหน้าของตัวเอง ใช้กล้องหลังเป็นภาพหลัก แล้วให้กล้องหน้าอยู่ในกรอบเล็ก ทั้งสองมุมจะอยู่ในคลิปเดียว",
+        "เปิด DualCam เลือกวิดีโอและโหมดถ่ายพร้อมกัน ตั้งกล้องหลังเป็นภาพหลัก เลื่อนกรอบเซลฟีไปไว้ตรงที่ไม่บังนักร้องหรือเนื้อเพลง ลองดูว่ากล้องหน้ายังเห็นหน้าชัดก่อนเริ่มอัด",
+        "ถือโทรศัพท์ให้นิ่งและไม่บังคนข้างหลัง รออีกจังหวะก่อนหยุด แล้วเปิดดูทั้งสองมุมก่อนบันทึกลงรูปภาพ การถ่ายวิดีโอสองกล้องแบบพื้นฐานใช้ฟรี"
+      ],
+      "stepsTitle": "เช็กก่อนกดอัด",
+      "steps": "กล้องหลังเห็นเวที กล้องหน้าเห็นสีหน้า กรอบเล็กไม่บังเนื้อเพลง ลองอัดสั้น ๆ ก่อนการแสดงเริ่ม",
+      "note": "วิดีโอเป็นภาพประกอบการจัดวาง การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ และควรตรวจสอบกฎการถ่ายวิดีโอของสถานที่"
+    }
+  }
+}

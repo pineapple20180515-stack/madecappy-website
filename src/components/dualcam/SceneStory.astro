@@ -22,6 +22,7 @@ const short = article.shorts?.[videoLocale];
 const videoVersions = Object.entries(article.mp4 ?? {}) as [string, string][];
 const mp4 = article.mp4?.[locale] ?? article.mp4?.['en-US'];
 const download = 'https://apps.apple.com/app/id6774681432';
+const downloadCampaign = article.downloadCampaigns?.[locale];
 const useHosted = Boolean(article.preferHosted && mp4);
 const shortUrl = short ? 'https://www.youtube.com/shorts/' + short : undefined;
 const embedUrl = short ? 'https://www.youtube-nocookie.com/embed/' + short + '?autoplay=1&playsinline=1&rel=0' : undefined;
@@ -100,6 +101,7 @@ const schema = {
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
         </div>}
         <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>
+        {downloadCampaign && <a class="button primary scene-download" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={article.slug}>{copy.cta}</a>}
       </figure>}
       <div class="story-copy">
         {copy.paragraphs.map(paragraph => <p>{paragraph}</p>)}
@@ -118,7 +120,7 @@ const schema = {
         </div>}
         {copy.note && <p class="note">{copy.note}</p>}
         {copy.steps && <section class="steps"><h2>{copy.stepsTitle}</h2><p>{copy.steps}</p></section>}
-        <a class="button primary" href={download} data-store-link data-placement={article.slug}>{copy.cta}</a>
+        {!(downloadCampaign && mp4) && <a class="button primary" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={article.slug}>{copy.cta}</a>}
         {copy.offerTitle && <section class="offer">
           <h2>{copy.offerTitle}</h2>
           <p>{copy.offerIntro}</p>
@@ -171,6 +173,7 @@ const schema = {
   figcaption { text-align: center; margin-block-start: 8px; font-size: .85rem; color: #bcc8bb; }
   .note { color: #bcc8bb; font-size: .9rem; margin-block: 25px; padding-block: 10px; border-block: 1px solid #34463a; }
   .short { grid-area: player; width: min(100%,345px); margin: 0 auto; }
+  .short .scene-download { display: flex; justify-content: center; margin-block-start: 14px; color: #111812; text-decoration: none; text-align: center; }
   article.has-samples { max-width: 820px; }
   .hosted video, .sample-grid video { display: block; width: 100%; border-radius: 14px; background: #101612; object-fit: contain; }
   .hosted video { aspect-ratio: 9/16; }

@@ -13,8 +13,14 @@ const attribution=attributionFor(location.search,document.referrer,stored);
 try {sessionStorage.setItem('dualcam-attribution',JSON.stringify(attribution));} catch {}
 for(const el of document.querySelectorAll<HTMLAnchorElement>('a[data-store-link]')) {
 const url=new URL(el.href);
-if(/^\d+$/.test(config.providerToken||'')) {url.searchParams.set('pt',config.providerToken);url.searchParams.set('ct',config.campaigns?.[attribution.source]||config.campaigns.website);url.searchParams.set('mt','8');el.href=url.href;}
-el.addEventListener('click',()=>{try {track('dualcam_download_click',{language:document.documentElement.lang,source:attribution.source,campaign:attribution.campaign,placement:el.dataset.placement||'body'});}catch{}});
+const articleCampaign=el.dataset.storeCampaign;
+if(/^\d+$/.test(config.providerToken||'')) {
+  url.searchParams.set('pt',config.providerToken);
+  url.searchParams.set('ct',articleCampaign||config.campaigns?.[attribution.source]||config.campaigns.website);
+  url.searchParams.set('mt','8');
+  el.href=url.href;
+}
+el.addEventListener('click',()=>{try {track('dualcam_download_click',{language:document.documentElement.lang,source:attribution.source,campaign:articleCampaign||attribution.campaign,placement:el.dataset.placement||'body'});}catch{}});
 }
 const videos=[...document.querySelectorAll<HTMLVideoElement>('video')];
 for (const video of videos) {
