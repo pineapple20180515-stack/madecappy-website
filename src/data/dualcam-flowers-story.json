@@ -1,0 +1,91 @@
+{
+  "slug": "flowers-for-dad",
+  "date": "2026-12-05",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "爸把向日葵接过去，还在等我说要送给谁",
+      "searchTitle": "第一次送爸爸花，怎么用 iPhone 前后双摄录下两个人的反应？",
+      "description": "我把向日葵递给爸爸，等他抬头才告诉他花是给他的。回看 DualCam 的右上角，我发现自己藏不住事。",
+      "paragraphs": [
+        "周六回家，我在楼下花店挑了几枝向日葵。老板问要不要写张卡片。我说不用，三个字的事，回去自己说就行。",
+        "爸来开门，很自然地接过我手里的花。小时候放学，他也是这样顺手把我的书包接过去的。我鞋都换好了，他还站在那儿，低头看着那几朵花，等我交代往哪儿放。",
+        "我突然很想拍下他知道答案的那一秒。又怕一开口，自己先笑场。我打开 DualCam，选了「视频」和「同时拍」。后摄里能看到爸的脸和手里的花，右上角那块空墙刚好放得下前摄里的我。",
+        "趁他还低着头，我按下录像。他抬眼问花是不是给他的。我准备了一路的「送给你」，到了嘴边，变成了笑着喊他一声爸。",
+        "后来我把进度条往回拖了一点。原来他还没问完，右上角的我就已经在笑了。那几秒我没舍得剪。"
+      ],
+      "stepsTitle": "怎样把花和两个人的表情都拍清楚？",
+      "steps": "我把手机竖在眼睛稍下方，后摄往下让出一点位置，直到花和爸的手都进了画面。小窗挪到他抬头也碰不到的空处。等两边都看得见，再按录像。说完话再多等一拍，能留下他听到答案后的表情。",
+      "result": "原生模拟器取景。后摄拍到爸爸和向日葵，右上角是门边拿手机的我。",
+      "cta": "在 iPhone 上下载 DualCam",
+      "note": "人物和家庭场景由 AI 演绎，取景与合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放送爸爸向日葵的中文短片",
+      "videoNote": "播放送爸爸向日葵的中文短片",
+      "cover": "/dualcam/media/flowers-for-dad/zh-cover.jpg",
+      "poster": "/dualcam/media/flowers-for-dad/zh-poster.jpg",
+      "output": "/dualcam/media/flowers-for-dad/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "Dad thought he was just holding the flowers for me",
+      "searchTitle": "How I filmed Dad’s surprise and my reaction with both iPhone cameras",
+      "description": "I brought Dad red carnations for the holidays. The front camera caught the part I’d have cut out if I’d only been filming him.",
+      "paragraphs": [
+        "Dad usually meets me at the door in December with both hands out. He takes the bags, I kick off my boots, and we spend the next ten minutes figuring out which gifts go under the tree.",
+        "This time I handed him a little bunch of red carnations tucked into evergreen sprigs. He held them out in front of him like he was waiting for me to take them back.",
+        "I’d never bought my dad flowers before. I wanted to catch the instant it dawned on him, and I knew I wouldn’t be able to keep a straight face. I opened DualCam on my iPhone and set both cameras to record together. I put my selfie window in the upper right, clear of Dad’s face.",
+        "I hit record while he was still looking down. He looked up. “These are for me?” I’d had a whole little speech planned. All I got out was “Of course, Dad!”",
+        "When I played it back, I watched the tiny version of me in the corner. I was so busy waiting for him to smile that I hadn’t noticed what my own face was doing. I kept the few seconds before my answer."
+      ],
+      "stepsTitle": "How did I fit the flowers and both faces in one video?",
+      "steps": "I held the phone upright just below eye level and framed Dad from the waist up. In Video mode I checked both previews, moved the selfie window away from where his head would be when he looked up, and started recording before I told him. I left it running long enough to catch his smile.",
+      "result": "DualCam simulator preview with Dad and his bouquet in the main view and me in the upper-right selfie window.",
+      "cta": "Get DualCam for iPhone",
+      "note": "AI-generated characters and setting. The camera interface and composite are from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the holiday flowers video in English",
+      "videoNote": "Play the holiday flowers video in English",
+      "cover": "/dualcam/media/flowers-for-dad/en-cover.jpg",
+      "poster": "/dualcam/media/flowers-for-dad/en-poster.jpg",
+      "output": "/dualcam/media/flowers-for-dad/en-preview.jpg"
+    },
+    "th": {
+      "title": "พ่อรับพวงมาลัยไปแล้ว ยังถามว่า “ให้พ่อเหรอ”",
+      "searchTitle": "วันพ่อ ถ่ายตอนให้พวงมาลัยพ่อยังไงให้เห็นรอยยิ้มทั้งคู่ด้วย iPhone",
+      "description": "วันพ่อปีนี้ฉันอยากเก็บสีหน้าพ่อตอนรับพวงมาลัย พอเปิดคลิปดูอีกที ฉันกลับมัวแต่มองตัวเองในกรอบเล็กมุมขวาบน",
+      "paragraphs": [
+        "เช้าวันพ่อ ฉันแวะซื้อพวงมาลัยดอกมะลิก่อนกลับบ้าน เลือกพวงที่มีดอกกุหลาบสีแดงตรงปลาย นั่งรถไปก็ได้กลิ่นมะลิติดมือไปตลอดทาง",
+        "พอถึงบ้าน พ่อก็ยื่นมือมารับของเหมือนทุกที ฉันวางพวงมาลัยลงบนมือพ่อ พ่อก้มมองอยู่พักหนึ่ง เหมือนกำลังรอว่าฉันจะฝากให้เอาไปวางไว้ตรงไหน",
+        "ตอนนั้นเองที่ฉันอยากเก็บสีหน้าพ่อตอนรู้ว่าพวงนี้เป็นของพ่อ ฉันเปิด DualCam บน iPhone เลือกโหมดวิดีโอแล้วเปิดถ่ายกล้องหน้าและกล้องหลังพร้อมกัน ให้กล้องหลังเห็นทั้งหน้าพ่อและพวงมาลัย ส่วนหน้าฉันอยู่ในกรอบเล็กมุมขวาบน",
+        "ฉันกดอัดตอนพ่อยังก้มอยู่ พอพ่อเงยหน้ามาถามว่า “ให้พ่อเหรอ” ฉันก็ยิ้มแล้วตอบว่า “สุขสันต์วันพ่อค่ะ”",
+        "ตอนดูคลิปซ้ำ ฉันเพิ่งเห็นว่าตัวเองยิ้มกว้างแค่ไหน ทั้งที่ตั้งใจจะเก็บแต่รอยยิ้มของพ่อแท้ ๆ เลยเก็บคลิปไว้ตั้งแต่ตอนที่พ่อยังไม่ทันเงยหน้า"
+      ],
+      "stepsTitle": "ถ่ายยังไงให้เห็นทั้งพวงมาลัยและสีหน้าของเราสองคน",
+      "steps": "ฉันถือมือถือแนวตั้งต่ำกว่าระดับสายตานิดเดียว จัดภาพให้เห็นมือพ่อด้วย แล้วเลื่อนกรอบกล้องหน้าไปตรงที่ว่าง ลองกะดูว่าตอนพ่อเงยหน้ากรอบจะไม่บังตา กดอัดก่อนพูด แล้วรอให้พ่อยิ้มก่อนค่อยหยุด",
+      "result": "ภาพสาธิตจากแอปบนเครื่องจำลอง กล้องหลังเห็นพ่อถือพวงมาลัย ส่วนกรอบขวาบนเป็นภาพฉันจากกล้องหน้า",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละครและฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากแอป DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปวันพ่อภาษาไทย",
+      "videoNote": "เล่นคลิปวันพ่อภาษาไทย",
+      "cover": "/dualcam/media/flowers-for-dad/th-cover.jpg",
+      "poster": "/dualcam/media/flowers-for-dad/th-poster.jpg",
+      "output": "/dualcam/media/flowers-for-dad/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/flowers-for-dad/zh.mp4",
+    "en-US": "/dualcam/media/flowers-for-dad/en.mp4",
+    "th": "/dualcam/media/flowers-for-dad/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "cover": "/dualcam/media/flowers-for-dad/zh-cover.jpg",
+  "poster": "/dualcam/media/flowers-for-dad/zh-poster.jpg",
+  "output": "/dualcam/media/flowers-for-dad/zh-preview.jpg",
+  "shorts": {
+    "zh-Hans": "hRxeDfpM21Y",
+    "en-US": "F0VXHTZdI1g",
+    "th": "ROOxoMLq_hw"
+  }
+}
