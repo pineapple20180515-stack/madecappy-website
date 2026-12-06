@@ -1,0 +1,88 @@
+{
+  "slug": "birthday-wish",
+  "date": "2026-12-06",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "闺蜜过生日，怎么我也在吹蜡烛？",
+      "searchTitle": "iPhone 怎么同时拍下闺蜜吹蜡烛和自己的反应？",
+      "description": "一根蜡烛，两个人在吹。给闺蜜拍生日视频时，我把 DualCam 前摄小窗留在右上角，回放才发现自己也没闲着。",
+      "paragraphs": [
+        "蛋糕很小，顶上挤了几颗草莓。她把最好看的那颗转到我这边，说等会儿这块归我。然后她低下头，很认真地开始许愿。",
+        "我俩认识这么多年，每次过生日，拍视频的人都在画面外。去年那段里，我只剩一句特别响的「快吹呀」。今年桌上就我们两个，我想把自己也拍进去，又舍不得把手机转过来，怕错过她睁眼的那一秒。",
+        "我竖起手机，打开 DualCam 的「视频」，用「同时拍」让后摄对着她和蛋糕。她一俯身，脸就往画面中间靠。我把前摄小窗放在右上角，等两边都看得清，就按下了录像。",
+        "「许个愿吧！」我说。她往前凑了凑。我当时只顾着看那一点火光，根本没留意自己在干嘛。",
+        "回放时，她让我盯着右上角。就在她准备吹的那一下，我也把嘴噘圆了。隔着这么宽一张桌子，我倒还挺想帮忙。"
+      ],
+      "stepsTitle": "两个人隔着桌子，生日视频怎么拍？",
+      "steps": "我先把蛋糕和她的脸一起放进后摄，给她向前探身留点空。前摄小窗避开眼睛和烛火。许愿时就开始录，等两个人都笑完再停。想试拍的话，先确认两路预览都在动。",
+      "result": "DualCam 原生模拟器取景。主画面是闺蜜和草莓蛋糕，右上角是拿手机的我。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物和场景由 AI 演绎，取景与合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文生日短片",
+      "videoNote": "播放中文生日短片",
+      "cover": "/dualcam/media/birthday-wish/zh-cover.jpg",
+      "poster": "/dualcam/media/birthday-wish/zh-poster.jpg",
+      "output": "/dualcam/media/birthday-wish/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "It was his birthday. Why was I blowing out the candle?",
+      "searchTitle": "How I filmed a birthday wish and my reaction with both iPhone cameras",
+      "description": "I set a chocolate cake in front of my friend and filmed his birthday wish. The little selfie window caught me trying to help from across the table.",
+      "paragraphs": [
+        "We’d managed to find a chocolate cake small enough for two people and a box of candles big enough for the next twenty birthdays. We used one.",
+        "My friend looked down at the flame. I almost put my phone on the bookshelf to get us both in the shot. By the time I’d wedged it between two books and made it back to my chair, he’d have been cutting the cake.",
+        "So I stayed put. In DualCam I picked Video and set both cameras to record together. The back camera had his face and the cake. I put my selfie window in the top right, clear of his head, and hit record while he was still thinking.",
+        "“Make a wish.” I remember saying that. I have absolutely no memory of what I did next.",
+        "On the replay I watched him lean in. Then I watched the little square in the corner. My lips were going into exactly the same shape as his. Apparently I thought he needed backup for one candle."
+      ],
+      "stepsTitle": "How do I keep the candle and both faces in frame?",
+      "steps": "I held the phone vertically just below eye level, tipped it down enough to see the cake and left room for him to lean forward. I checked the selfie window before recording. Starting a beat early got the quiet part of the wish, too.",
+      "result": "The native DualCam simulator preview shows my friend behind his chocolate cake and me in the upper-right window.",
+      "cta": "Get DualCam for iPhone",
+      "note": "AI-generated characters and setting. The interface and composite come from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the birthday video in English",
+      "videoNote": "Play the birthday video in English",
+      "cover": "/dualcam/media/birthday-wish/en-cover.jpg",
+      "poster": "/dualcam/media/birthday-wish/en-poster.jpg",
+      "output": "/dualcam/media/birthday-wish/en-preview.jpg"
+    },
+    "th": {
+      "title": "วันเกิดเพื่อนแท้ ๆ ทำไมฉันเป่าเทียนด้วยล่ะ",
+      "searchTitle": "ถ่ายคลิปวันเกิดด้วย iPhone ยังไงให้เห็นทั้งเพื่อนและคนถ่าย",
+      "description": "เพื่อนกำลังจะเป่าเทียนบนเค้กมะพร้าว ฉันเปิดกล้องหน้าและหลังพร้อมกัน พอย้อนดูถึงเห็นว่าตัวเองทำอะไรอยู่ตรงมุมขวาบน",
+      "paragraphs": [
+        "เพื่อนบอกว่าแค่มานั่งกินขนมด้วยกันก็พอแล้ว ฉันเลยสั่งเค้กมะพร้าวก้อนเล็ก ๆ มาให้ พอเห็นเทียนเล่มเดียวบนเค้ก เพื่อนก็ยิ้มแล้วก้มหน้าลงตั้งใจขอพร",
+        "ปกติเวลาฉันถ่ายคลิปวันเกิดให้เพื่อน จะได้ยินแต่เสียงตัวเองอยู่หลังกล้อง วันนี้เรานั่งกันแค่สองคน ฉันอยากให้ในคลิปมีเราทั้งคู่ แต่ถ้ามัวลุกไปตั้งมือถือ เพื่อนคงเป่าเทียนไปแล้ว",
+        "ฉันเลยนั่งที่เดิม ถือ iPhone แนวตั้ง เปิดโหมดวิดีโอใน DualCam แล้วใช้กล้องหน้าและกล้องหลังพร้อมกัน กล้องหลังเห็นทั้งหน้าเพื่อนและเค้ก ส่วนหน้าฉันอยู่ในหน้าต่างเล็ก ๆ มุมขวาบน พอจัดภาพเสร็จก็กดอัดเลย",
+        "“อธิษฐานเลย” ฉันบอกเพื่อน ตอนนั้นมัวแต่มองเปลวเทียน ไม่รู้ตัวเลยว่าทำหน้าแบบไหน",
+        "พอเปิดคลิปดูด้วยกัน เพื่อนชี้ไปที่มุมขวาบน ฉันถึงเห็นว่าตอนเพื่อนโน้มตัวมาเป่า ฉันก็ทำปากจู๋ตามไปด้วย เทียนเล่มเดียวต้องช่วยกันขนาดนี้เลยเหรอ"
+      ],
+      "stepsTitle": "นั่งคนละฝั่งโต๊ะ ถ่ายยังไงให้เห็นครบทั้งสองคน",
+      "steps": "ฉันถือมือถือไว้ต่ำกว่าระดับตานิดหนึ่ง ให้เห็นเค้กกับหน้าเพื่อนในภาพเดียวกัน เผื่อที่ไว้ตอนเพื่อนโน้มตัวเข้ามา แล้วเลื่อนหน้าต่างกล้องหน้าให้พ้นหน้าเพื่อนกับเปลวเทียน เริ่มอัดตั้งแต่ตอนขอพรและรอให้หัวเราะกันเสร็จค่อยหยุด",
+      "result": "ภาพตัวอย่างจากแอป DualCam บนเครื่องจำลอง กล้องหลังเห็นเพื่อนกับเค้กมะพร้าว ส่วนฉันอยู่มุมขวาบน",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละครและฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากแอป DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปวันเกิดภาษาไทย",
+      "videoNote": "เล่นคลิปวันเกิดภาษาไทย",
+      "cover": "/dualcam/media/birthday-wish/th-cover.jpg",
+      "poster": "/dualcam/media/birthday-wish/th-poster.jpg",
+      "output": "/dualcam/media/birthday-wish/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/birthday-wish/zh.mp4",
+    "en-US": "/dualcam/media/birthday-wish/en.mp4",
+    "th": "/dualcam/media/birthday-wish/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_birthday_zh",
+    "en-US": "dc_blog_birthday_en",
+    "th": "dc_blog_birthday_th"
+  }
+}
