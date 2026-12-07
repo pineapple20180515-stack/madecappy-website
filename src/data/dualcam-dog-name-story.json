@@ -1,0 +1,88 @@
+{
+  "slug": "first-name-at-home",
+  "date": "2026-12-07",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "豆包第一次听到我叫它，先动了一只耳朵",
+      "searchTitle": "iPhone 怎么拍下小狗第一次回头和自己的反应？",
+      "description": "豆包到家的第一晚，我蹲在玄关叫了它一声。DualCam 的后摄拍下它回头，前摄小窗里留住了我当时的笑。",
+      "paragraphs": [
+        "豆包进门以后，对鞋柜没兴趣，对我也没兴趣。它特别认真地闻玄关那块灰色垫子，从这边的一根线闻到那边的一根线。我把钥匙放下，蹲在离它一步多的地方，等它自己熟悉这个家。",
+        "我想试着轻轻叫一声它的名字。也许它只会动一下耳朵，也许它还要忙着闻垫子。我不想举着手机追过去，就待在原地，把手机竖起来。",
+        "我打开 DualCam 的「视频」，让前摄和后摄同时录。后摄往下带一点，把豆包的耳朵、鼻尖和垫子都留进来。我的脸在右上角，等两边的取景都看清，我先按下录像。",
+        "「豆包。」我叫得很轻。它那只支起来的耳朵先动，停了半拍，才把整张脸慢慢转向我。看着它的眼睛，我一下就笑了。",
+        "回放时我才看清，我们俩其实都等了一下。它从垫子上抬起头，我在小窗里睁大眼睛，然后才笑出来。我想留住的就是这几秒。"
+      ],
+      "stepsTitle": "小狗一回头就过去了，怎么给画面留余地？",
+      "steps": "手机稳在蹲下后靠近眼睛的位置，后摄略往下倾，给鼻尖转过去的方向留空。把前摄小窗挪到背景较干净的角落，别压住耳朵。先录几秒安静，再轻声叫一次，等反应结束再停。",
+      "result": "原生模拟器取景示意。后摄拍豆包和玄关地垫，前摄小窗拍正在叫它的我。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物、宠物及场景由 AI 演绎。取景和合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文小狗短片",
+      "videoNote": "播放中文小狗短片",
+      "cover": "/dualcam/media/first-name-at-home/zh-cover.jpg",
+      "poster": "/dualcam/media/first-name-at-home/zh-poster.jpg",
+      "output": "/dualcam/media/first-name-at-home/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "I said Bean’s name. One ear moved first.",
+      "searchTitle": "How I filmed my rescue dog’s first head turn and my reaction on iPhone",
+      "description": "On Bean’s first evening home, I called his name from across the doormat. DualCam caught his tiny pause and the smile I couldn’t see at the time.",
+      "paragraphs": [
+        "Bean spent his first evening in my Portland bungalow investigating the front mat. The dusty end by my boots seemed particularly interesting. I sat back on my heels a few feet away and let him finish his inspection.",
+        "I’d been saying his name in my head all afternoon. I wanted to see what he’d do if I said it out loud. The phone was already in my hand. I held it upright, kept still and left him room to look up whenever he felt like it.",
+        "I opened Video in DualCam and used both cameras together. I framed Bean and the mat in the rear camera. My face fit in the upper-right selfie window, out of the way of his ears. I pressed record while he was still sniffing.",
+        "“Bean?” One ear twitched. A little later he lifted his head and looked straight across the mat.",
+        "When I watched the clip back, the pause was the part I replayed. His ears were figuring things out while my eyebrows were already halfway to my hairline. Then he turned and I grinned. Both reactions fit in one clip. It felt like the first tiny conversation we’d had in our new routine."
+      ],
+      "stepsTitle": "How do I film my dog and myself without missing the turn?",
+      "steps": "Hold your iPhone vertically from a comfortable crouch. Angle the rear lens down enough to show the front paws, then leave space above the head. Put the selfie window in a quiet corner, start recording while your dog is still exploring and keep rolling through the pause.",
+      "result": "Native DualCam simulator preview. The rear camera frames Bean on the doormat and the upper-right window shows the person holding the phone.",
+      "cta": "Get DualCam for iPhone",
+      "note": "The people, pet and setting are AI-generated. The interface and composite come from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the English dog video",
+      "videoNote": "Play the English dog video",
+      "cover": "/dualcam/media/first-name-at-home/en-cover.jpg",
+      "poster": "/dualcam/media/first-name-at-home/en-poster.jpg",
+      "output": "/dualcam/media/first-name-at-home/en-preview.jpg"
+    },
+    "th": {
+      "title": "ฉันเรียกมะลิเบา ๆ หูข้างหนึ่งขยับก่อน",
+      "searchTitle": "ถ่ายคลิปหมาวันแรกที่บ้านพร้อมสีหน้าคนถ่ายด้วย iPhone",
+      "description": "คืนแรกที่มะลิมาอยู่บ้าน ฉันเรียกชื่อเบา ๆ กล้องหลังเห็นตอนมะลิหันมา ส่วนกล้องหน้าจับรอยยิ้มของฉันไว้ด้วย",
+      "paragraphs": [
+        "เย็นวันแรกที่มะลิมาถึงบ้าน ฉันเอารองเท้าไปเก็บตรงตู้ไม้หน้าประตู พอหันกลับมา มะลิยังดมพรมผืนเดิมอยู่เลย เหมือนมีเรื่องให้สำรวจอยู่ตรงมุมพรมตั้งเยอะ",
+        "ฉันย่อตัวอยู่ห่าง ๆ ตอนนั้นอยากลองเรียกชื่อดูสักครั้ง อยากจำไว้ด้วยว่าตัวเองทำหน้ายังไงถ้ามะลิหันมา ฉันเลยหยิบมือถือขึ้นมาถือแนวตั้ง แล้วรอให้มะลิดมพรมต่ออย่างสบายใจ",
+        "ฉันเปิดโหมดวิดีโอใน DualCam แล้วใช้กล้องหน้าและกล้องหลังพร้อมกัน กล้องหลังเห็นมะลิกับพื้นตรงประตู หน้าฉันอยู่ในกรอบเล็กมุมขวาบน พอเห็นทั้งสองมุมชัดแล้วฉันก็กดอัด",
+        "“มะลิ” ฉันเรียกเบา ๆ หูข้างหนึ่งขยับก่อน มะลิหยุดดมอยู่ครู่หนึ่ง แล้วค่อยเงยหน้าหันมามอง ฉันจำได้ว่าตอนนั้นกลั้นยิ้มไม่อยู่",
+        "พอดูคลิปซ้ำ ฉันเห็นว่าตัวเองเลิกคิ้วตั้งแต่หูมะลิยังขยับอยู่ ยังไม่ทันหันมามองเต็มหน้าเลย ช่วงเงียบ ๆ แค่ไม่กี่วินาทีนี่แหละที่อยากเก็บไว้"
+      ],
+      "stepsTitle": "ถ่ายตอนหมาหันมามองยังไงให้เห็นทั้งสองมุม",
+      "steps": "ย่อตัวให้สบาย ถือมือถือแนวตั้งแล้วก้มกล้องหลังลงนิดหนึ่ง ให้เห็นหน้ากับอุ้งเท้า เว้นที่เผื่อตอนที่หมาเงยหน้า ย้ายหน้าต่างกล้องหน้าไปไว้ตรงมุมที่ไม่บังหู แล้วเริ่มอัดก่อนเรียกชื่อ",
+      "result": "ตัวอย่างหน้าจอแอป DualCam บนเครื่องจำลอง กล้องหลังเห็นมะลิอยู่บนพรม ส่วนหน้าคนถ่ายอยู่ในหน้าต่างเล็กมุมขวาบน",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละคร สุนัข และฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากแอป DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปมะลิภาษาไทย",
+      "videoNote": "เล่นคลิปมะลิภาษาไทย",
+      "cover": "/dualcam/media/first-name-at-home/th-cover.jpg",
+      "poster": "/dualcam/media/first-name-at-home/th-poster.jpg",
+      "output": "/dualcam/media/first-name-at-home/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/first-name-at-home/zh.mp4",
+    "en-US": "/dualcam/media/first-name-at-home/en.mp4",
+    "th": "/dualcam/media/first-name-at-home/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_dog_name_zh",
+    "en-US": "dc_blog_dog_name_en",
+    "th": "dc_blog_dog_name_th"
+  }
+}
