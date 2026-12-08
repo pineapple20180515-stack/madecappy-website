@@ -1,0 +1,88 @@
+{
+  "slug": "handmade-gift-reveal",
+  "date": "2026-12-08",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "妹妹拆开礼物时，我也被拍进去了",
+      "searchTitle": "iPhone 怎么同时拍到拆礼物和送礼人的反应？",
+      "description": "我给妹妹钩了一个青色杯垫。她掀盒盖的时候，我用 DualCam 拍下她的反应，也留下了在小窗里屏住呼吸的自己。",
+      "paragraphs": [
+        "窗外天快暗了。我把盒子推到妹妹那边，先把手缩回来了。里面是一个浅青色杯垫，边缘有一针钩得紧了一点。我做的时候觉得不明显，真到了要送人的时候，却总觉得她第一眼就会看到。",
+        "她摸到了盒盖边，问我能不能现在拆。我把手机竖起来时才意识到，自己也很想知道那一刻脸上是什么表情。盒子已经在她手边了，我没再起身找支架。",
+        "我在 DualCam 里选「视频」和同时拍。后摄稍微往下压，画面里有她的眼睛、手和桌上的盒子。左上角留我的前摄小窗。看见两个取景都在动，我按下录像。",
+        "「我做的。」说出这句话时，我反而不敢多说了。她盯着盒子看了一下，抬起眼睛对着我笑。我也跟着笑。",
+        "后来我把那几秒又放了一遍，才看清自己那副紧张的样子。杯垫会留在她桌上，这段小视频我想自己也留一份。"
+      ],
+      "stepsTitle": "坐在桌子两边，怎样拍到盒子和两个人？",
+      "steps": "我先用后摄看她的手、盒盖和脸，给盒盖向上开的方向留出一点位置。前摄小窗放在背景空处，别挡住眼睛。手碰到盒盖前按录像，等她抬头之后再停。",
+      "result": "DualCam 原生模拟器取景。主画面留给拆礼物的人和桌上的盒子，左上小窗留给送礼的人。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物和场景由 AI 演绎，取景与合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文拆礼物短片",
+      "videoNote": "播放中文拆礼物短片",
+      "cover": "/dualcam/media/handmade-gift-reveal/zh-cover.jpg",
+      "poster": "/dualcam/media/handmade-gift-reveal/zh-poster.jpg",
+      "output": "/dualcam/media/handmade-gift-reveal/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "I made her a tiny gift. Why was I the nervous one?",
+      "searchTitle": "How to film a gift opening and your reaction on iPhone",
+      "description": "I made my roommate a little felt ornament. While she opened the box, DualCam kept my face in a small window so I could remember both reactions.",
+      "paragraphs": [
+        "I’d sewn the star for our little holiday gift exchange at home. There was one slightly crooked point on the felt star. I turned it around a few times before I put it in the box. My roommate was on the other side of the table asking if she could open it now, and there was no time left to fix the stitching anyway.",
+        "I wanted her to have the moment. I also knew I’d never remember what my face looked like while I waited. I held my phone upright where I was sitting and opened Video in DualCam with both cameras on.",
+        "The rear camera could see her face and the box at the same time. I put the selfie window in the top left where it wouldn’t cover her and pressed record before she lifted the lid.",
+        "“I made it.” I said it a little more quietly than I meant to. She looked down for a beat. Then she caught my eye across the table and smiled.",
+        "Watching it back, I realized I’d been waiting on that smile the whole time. The clip kept the moment she saw the gift and the moment I stopped worrying about the crooked point."
+      ],
+      "stepsTitle": "How I kept the box and both reactions in one clip",
+      "steps": "I aimed the rear camera slightly down with space for the lid to open and kept my roommate’s eyes in the frame. I checked the selfie window first, started recording before the lid moved, and let the clip run until she looked up.",
+      "result": "Native DualCam simulator preview. The rear camera shows my roommate and the gift box, with my reaction in the upper-left window.",
+      "cta": "Get DualCam for iPhone",
+      "note": "The people and setting are AI-generated. The interface and composite come from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the English gift-opening video",
+      "videoNote": "Play the English gift-opening video",
+      "cover": "/dualcam/media/handmade-gift-reveal/en-cover.jpg",
+      "poster": "/dualcam/media/handmade-gift-reveal/en-poster.jpg",
+      "output": "/dualcam/media/handmade-gift-reveal/en-preview.jpg"
+    },
+    "th": {
+      "title": "เพื่อนเปิดของขวัญ ฉันลุ้นอยู่ในมุมเล็ก ๆ",
+      "searchTitle": "ถ่ายคลิปเปิดของขวัญให้เห็นทั้งคนรับและคนถ่ายด้วย iPhone",
+      "description": "ฉันทำที่รองแก้วให้เพื่อน พอเธอเปิดกล่องก็ได้เก็บทั้งสีหน้าของเธอและรอยยิ้มของฉันไว้ในคลิปเดียวด้วย DualCam",
+      "paragraphs": [
+        "ใกล้ปีใหม่ ฉันอยากให้เพื่อนได้ของเล็ก ๆ ที่ใช้ได้ทุกวัน ฉันเลื่อนกล่องใบเล็กไปตรงหน้าเพื่อน ข้างในเป็นที่รองแก้วผ้าทอสีครามที่ทำไว้ให้เธอ ตอนเก็บขอบผ้ายังดูอยู่ตั้งนานว่ามุมไหนเบี้ยว พอเพื่อนถามว่าเปิดได้หรือยัง ฉันกลับเป็นฝ่ายลุ้นเอง",
+        "เพื่อนนั่งอยู่ฝั่งตรงข้าม มือแตะฝากล่องแล้ว ฉันอยากให้เห็นว่าเธอทำหน้ายังไง แต่ก็อยากจำสีหน้าตัวเองตอนรอด้วย เลยหยิบมือถือขึ้นมาถือแนวตั้งตรงที่นั่งเดิม",
+        "ฉันเปิดโหมดวิดีโอใน DualCam แล้วใช้กล้องหน้าและกล้องหลังพร้อมกัน กล้องหลังเห็นทั้งมือ กล่อง และหน้าเพื่อน ฉันวางกรอบเล็กของกล้องหน้าไว้ที่มุมซ้ายบน พอเห็นภาพทั้งสองมุมชัดก็กดอัด",
+        "“ฉันทำเอง” ฉันบอกเบา ๆ เธอมองลงไปในกล่องอยู่ครู่หนึ่ง แล้วเงยหน้ามายิ้มให้ ฉันก็ยิ้มตามทันที",
+        "ตอนเปิดคลิปดูอีกที ฉันเพิ่งเห็นว่าตัวเองตั้งหน้าตั้งตารอเธอขนาดไหน ของขวัญอยู่กับเพื่อน ส่วนตอนที่เรายิ้มให้กัน ฉันเก็บไว้ในคลิปนี้ได้พอดี"
+      ],
+      "stepsTitle": "วางมือถือยังไงให้เห็นทั้งกล่องและสีหน้า",
+      "steps": "ถือมือถือแนวตั้ง ก้มกล้องหลังลงนิดหนึ่งให้เห็นมือกับกล่องและยังเห็นหน้าเพื่อน เว้นที่ให้ฝากล่องเปิดได้ ย้ายหน้าต่างกล้องหน้าไปไว้ตรงมุมที่ไม่บังตา แล้วเริ่มอัดก่อนเพื่อนเปิดกล่อง",
+      "result": "ตัวอย่างหน้าจอ DualCam บนเครื่องจำลอง กล้องหลังเห็นเพื่อนกับกล่องของขวัญ ส่วนฉันอยู่ในหน้าต่างเล็กมุมซ้ายบน",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละครและฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากแอป DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปเปิดของขวัญภาษาไทย",
+      "videoNote": "เล่นคลิปเปิดของขวัญภาษาไทย",
+      "cover": "/dualcam/media/handmade-gift-reveal/th-cover.jpg",
+      "poster": "/dualcam/media/handmade-gift-reveal/th-poster.jpg",
+      "output": "/dualcam/media/handmade-gift-reveal/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/handmade-gift-reveal/zh.mp4",
+    "en-US": "/dualcam/media/handmade-gift-reveal/en.mp4",
+    "th": "/dualcam/media/handmade-gift-reveal/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_handmade_gift_zh",
+    "en-US": "dc_blog_handmade_gift_en",
+    "th": "dc_blog_handmade_gift_th"
+  }
+}
