@@ -1,0 +1,88 @@
+{
+  "slug": "first-pan-flip",
+  "date": "2026-12-09",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "姐姐翻好了第一张葱油饼，小窗里的我比她还紧张",
+      "searchTitle": "iPhone 怎么同时拍做饭步骤和拍摄者的反应？",
+      "description": "姐姐用锅铲翻葱油饼，我用 DualCam 的后摄留住锅里的动作，也用前摄小窗拍到自己屏住呼吸的样子。",
+      "paragraphs": [
+        "早上我刚在厨房门口闻到葱香，就听见姐姐说：「你来看这张。」她第一次自己做葱油饼，锅里那张边缘已经翘起来了。她把铲子伸过去，又抽回来一点，像是还在找下手的位置。",
+        "我本来只想拍那张饼翻过来，发给没起床的人看看。站在台面另一头，我发现自己也跟着把气憋住了。就这一个动作，我想两边都留着，隔天回看才知道我们当时有多认真。",
+        "我竖起手机，在 DualCam 选「视频」和同时拍。后摄往下压一点，给锅铲转过去留出位置，也把姐姐的脸留在画面里。我的前摄小窗放左上，确认两个画面都在动，才按下录像。",
+        "铲子一抬，饼翻了个面，落回锅里。「翻过来了！」我喊完才发现姐姐已经抬头看我，俩人同时松了口气。",
+        "回放时我先盯着锅，后来才发现小窗里的我从头到尾没眨几次眼。吃完早餐，饼没剩下，那几秒还在。"
+      ],
+      "stepsTitle": "台面上怎么同时拍到锅、手和两边的反应？",
+      "steps": "站在台面另一头，保持与热锅的距离。后摄稍微向下，把锅沿、手和做饭的人留在同一画面。把前摄小窗放到不会挡住脸或锅的角落，等双路画面都在动，锅铲挨到饼边之前先按下录像。",
+      "result": "DualCam 原生模拟器双摄画面。后摄记录锅里的动作，前摄小窗留住拍摄者的反应。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物和场景由 AI 演绎，取景与合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文葱油饼双摄短片",
+      "videoNote": "播放中文葱油饼双摄短片",
+      "cover": "/dualcam/media/first-pan-flip/zh-cover.jpg",
+      "poster": "/dualcam/media/first-pan-flip/zh-poster.jpg",
+      "output": "/dualcam/media/first-pan-flip/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "The pancake landed. I finally remembered to breathe.",
+      "searchTitle": "How to film cooking and your reaction with both iPhone cameras",
+      "description": "I filmed my roommate flipping a pancake with the rear camera. DualCam also kept my nervous face in a small front-camera window.",
+      "paragraphs": [
+        "The kitchen window had gone white with December light. My roommate had made pancakes plenty of times with someone standing beside her, but this was the first one she wanted to flip on her own. She held her spatula above the pan, waiting for one last bubble to pop.",
+        "I was across the counter, already leaning forward. I wanted the little thump when the pancake landed, and I realized I’d want to know what my own face looked like while I waited. I pulled out my phone before she could tell me to stop hovering.",
+        "I opened Video in DualCam with both cameras on. I tipped the rear camera down just enough to keep her hand, the pan and her face in the picture. The top-left corner had room for my selfie window. I hit record while the spatula was still beside the pancake.",
+        "The whole thing turned and landed back in the pan. “You got it!” I said. She looked up from the stove, and we both smiled a little harder than a pancake probably deserved.",
+        "When I watched it back I kept looking between the pan and the corner. The pancake had been off the pan for barely a second. I had been holding my breath for much longer."
+      ],
+      "stepsTitle": "Where I stood to keep the pan and both faces in one video",
+      "steps": "Film from the clear end of the counter, back from the stove. Tilt the rear camera down just enough to see the pan rim and the cook’s hands without losing their expression. Put the front-camera window in free space and start recording while the spatula is still beside the pan.",
+      "result": "Native DualCam simulator view. The flip stays visible in the rear view, and the front-camera window stays on the person filming.",
+      "cta": "Get DualCam for iPhone",
+      "note": "The people and setting are AI-generated. The camera interface and composite come from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the English pancake-flip video",
+      "videoNote": "Play the English pancake-flip video",
+      "cover": "/dualcam/media/first-pan-flip/en-cover.jpg",
+      "poster": "/dualcam/media/first-pan-flip/en-poster.jpg",
+      "output": "/dualcam/media/first-pan-flip/en-preview.jpg"
+    },
+    "th": {
+      "title": "เพื่อนพลิกโรตีได้แล้ว ส่วนฉันเพิ่งหายใจออก",
+      "searchTitle": "ถ่ายคลิปทำอาหารพร้อมสีหน้าคนถ่ายด้วยกล้องหน้าและหลัง iPhone",
+      "description": "ฉันใช้ DualCam ถ่ายเพื่อนพลิกโรตีกล้วย กล้องหลังเห็นกระทะ ส่วนกล้องหน้าเก็บตอนที่ฉันลุ้นไว้ในคลิปเดียวกัน",
+      "paragraphs": [
+        "เช้านั้นฉันยืนรออยู่ปลายเคาน์เตอร์ในครัวบ้านเพื่อน กลิ่นแป้งหอมขึ้นมาจากกระทะ พอขอบโรตีเริ่มยกตัว เพื่อนก็ขยับตะหลิวเข้าไปใกล้แล้วหยุด เธออยากลองพลิกเองให้ได้ทั้งแผ่น",
+        "ฉันยกมือถือขึ้นเพราะอยากเห็นว่าแผ่นจะกลับลงกระทะยังไง ตอนนั้นถึงรู้ว่าตัวเองกำลังกลั้นหายใจ ฉันเลยอยากเก็บสีหน้าตัวเองไว้ด้วย จะได้ขำกันตอนเปิดดู",
+        "ฉันเปิดโหมดวิดีโอใน DualCam แล้วเปิดกล้องหน้าและกล้องหลังพร้อมกัน ก้มกล้องหลังลงนิดเดียวให้เห็นตะหลิว กระทะ และหน้าเพื่อน ฉันวางหน้าต่างกล้องหน้าไว้ที่มุมซ้ายบน แล้วกดอัดก่อนที่เพื่อนจะสอดตะหลิวเข้าใต้แผ่น",
+        "แผ่นโรตีพลิกลงกระทะได้พอดี “ได้แล้ว!” ฉันหลุดปาก เพื่อนเงยหน้าจากเตา พอเห็นฉันยิ้ม เธอก็ยิ้มตาม",
+        "ตอนดูคลิปอีกรอบ เพื่อนบอกให้ดูหน้าฉันที่อยู่ในกรอบเล็ก ทีแรกฉันตั้งใจถ่ายโรตี แต่สุดท้ายชอบตอนที่เรายิ้มให้กันมากกว่า"
+      ],
+      "stepsTitle": "ถ่ายยังไงให้เห็นทั้งกระทะ มือ และสีหน้าคนถ่าย",
+      "steps": "ยืนที่ปลายเคาน์เตอร์และเว้นระยะจากเตา ก้มกล้องหลังลงนิดเดียวให้เห็นขอบกระทะ มือ และหน้าเพื่อน วางกรอบกล้องหน้าในมุมที่ไม่บังอาหาร แล้วเริ่มอัดก่อนลงมือพลิก",
+      "result": "ตัวอย่างจาก DualCam บนเครื่องจำลอง กล้องหลังเก็บตอนพลิกโรตี ส่วนหน้าต่างกล้องหน้าบันทึกสีหน้าของคนถ่าย",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละครและฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากแอป DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปพลิกโรตีภาษาไทย",
+      "videoNote": "เล่นคลิปพลิกโรตีภาษาไทย",
+      "cover": "/dualcam/media/first-pan-flip/th-cover.jpg",
+      "poster": "/dualcam/media/first-pan-flip/th-poster.jpg",
+      "output": "/dualcam/media/first-pan-flip/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/first-pan-flip/zh.mp4",
+    "en-US": "/dualcam/media/first-pan-flip/en.mp4",
+    "th": "/dualcam/media/first-pan-flip/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_pan_flip_zh",
+    "en-US": "dc_blog_pan_flip_en",
+    "th": "dc_blog_pan_flip_th"
+  }
+}
