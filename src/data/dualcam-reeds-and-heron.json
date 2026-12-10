@@ -1,0 +1,88 @@
+{
+  "slug": "reeds-and-heron",
+  "date": "2026-12-10",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "白鹭从芦苇边走出来，我连说话都轻了一点",
+      "searchTitle": "iPhone 怎么同时拍公园里的鸟和自己的反应？",
+      "description": "我在成都的湿地步道上等白鹭迈进浅水，用 DualCam 的后摄留住鸟和水纹，也让前摄小窗记下我说「出来了」时的表情。",
+      "paragraphs": [
+        "那天早上湖面是灰绿色的，靠岸一排芦苇已经干黄了。我走到矮栏杆边，先看见水里有一点白。等眼睛适应过来，才认出是只白鹭，正把长脖子缩着站在草边。",
+        "我想拍的是它从草边迈出来的那一下。鸟离步道还有一段距离，我留在原地，慢慢举起手机。以前回看这种视频，我总只记得鸟长什么样。那天我也想留下自己怕它飞走、跟着放轻呼吸的样子。",
+        "我在 DualCam 里选「视频」和同时拍。后摄对着水边，给白鹭要走的方向多留一点，前摄小窗放在左上角。两边都有动态预览时，我按下录像，手没再往前探。",
+        "白鹭抬起一条腿，在浅水里落下去，脚边扩开一圈细纹。我低声说了句「出来了」。回看片子时才发现，我嘴角已经比自己的声音快了一步。",
+        "水面那几秒本来就很安静。后来我把片子翻出来，不只看见鸟踩过水，还看见自己为什么在栏杆边多站了一会儿。"
+      ],
+      "stepsTitle": "站在步道上，怎么拍到鸟和观察的人？",
+      "steps": "从步道或观鸟平台取景。给鸟的移动方向留位置，用后摄框进脚边的水面。把前摄小窗放在空背景上，确认两路画面都在动再录像，保持距离，让鸟自己走出遮挡。",
+      "result": "原生 DualCam 模拟器结果，后摄记录浅水里的白鹭，左上前摄小窗记录拍摄者的反应。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物、鸟和湿地为 AI 情境演绎。取景界面与成片合成来自 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文公园观鸟双摄短片",
+      "videoNote": "播放中文公园观鸟双摄短片",
+      "cover": "/dualcam/media/reeds-and-heron/zh-cover.jpg",
+      "poster": "/dualcam/media/reeds-and-heron/zh-poster.jpg",
+      "output": "/dualcam/media/reeds-and-heron/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "A heron stepped out, and I heard how quietly I said it",
+      "searchTitle": "How to film a bird and your own reaction with both iPhone cameras",
+      "description": "On a cloudy Seattle morning, I kept the heron and the ripples in the rear view. DualCam’s front-camera window caught the moment I finally saw it move.",
+      "paragraphs": [
+        "The rail was still wet from the night before. I’d almost walked past the pond when I noticed a gray shape where the reeds met the water. Then it lifted its head and I could make out the long bill of a great blue heron.",
+        "A friend had told me that half of birdwatching was standing still long enough to notice what was already there. I thought of that while I lifted my phone. I wanted the first step, but I also wanted to remember how excited I got by a bird barely moving at all.",
+        "I opened Video in DualCam and turned both cameras on. I left room on the right for the heron to move, and put my selfie window against the open background in the top left. When both previews were moving, I tapped record and stayed behind the rail.",
+        "The heron raised one foot and set it back down in the shallows. For a second all I noticed was the ripple spreading around its foot. “There it is,” I said, barely above a whisper.",
+        "I expected to replay the step. What I kept replaying was the corner of the screen. I’d been looking so hard that I hadn’t noticed myself smiling."
+      ],
+      "stepsTitle": "How I left room for the bird without losing my reaction",
+      "steps": "Stay on the trail or a viewing platform. Leave open water on the side the bird is facing, and keep the feet and waterline in the rear-camera frame. Place the selfie window over quiet background, start recording early and let the bird move on its own.",
+      "result": "Native DualCam simulator output, with the heron in the rear view and my reaction in the upper-left front-camera window.",
+      "cta": "Get DualCam for iPhone",
+      "note": "The person, wildlife and setting are AI-generated. The interface and composite come from a native DualCam simulator demo. Recording both cameras at once requires a compatible iPhone.",
+      "video": "Play the English birdwatching video",
+      "videoNote": "Play the English birdwatching video",
+      "cover": "/dualcam/media/reeds-and-heron/en-cover.jpg",
+      "poster": "/dualcam/media/reeds-and-heron/en-poster.jpg",
+      "output": "/dualcam/media/reeds-and-heron/en-preview.jpg"
+    },
+    "th": {
+      "title": "นกยางก้าวพ้นกอหญ้า ฉันเผลอกระซิบว่า “เห็นนกแล้ว”",
+      "searchTitle": "ถ่ายคลิปดูนกพร้อมสีหน้าคนถ่ายด้วยกล้องหน้าและหลัง iPhone",
+      "description": "เช้าวันอากาศเย็นที่กรุงเทพฯ ฉันใช้ DualCam ถ่ายนกยางเปียริมบึง พร้อมเก็บสีหน้าตัวเองตอนที่เห็นมันก้าวลงน้ำ",
+      "paragraphs": [
+        "เช้านั้นฉันเดินผ่านบึงในสวนสาธารณะ แดดลอดใบไม้ลงมาทีละหย่อม พอมองไปที่กอหญ้าริมน้ำ ฉันเห็นอะไรขาว ๆ ขยับ ตอนแรกนึกว่าเป็นแสงสะท้อน พอหยุดดูถึงเห็นว่าเป็นนกยางเปีย",
+        "ฉันอยากเก็บจังหวะที่มันก้าวออกมา เลยหยิบมือถือขึ้นมาเบา ๆ แล้วยืนอยู่หลังราวที่เดิม ฉันคงทำหน้าลุ้นอยู่แล้ว แต่ตอนนั้นมัวแต่มองนกจนไม่ทันสังเกตตัวเอง",
+        "ฉันเปิดโหมดวิดีโอใน DualCam ใช้กล้องหน้าและกล้องหลังพร้อมกัน กล้องหลังเก็บกอหญ้ากับผิวน้ำ แล้วเว้นที่ด้านที่นกหันไป ฉันวางกรอบกล้องหน้าไว้ที่มุมซ้ายบน พอเห็นทั้งสองภาพก็เริ่มอัด",
+        "นกยกขาขึ้นแล้ววางลงในน้ำตื้น เกิดระลอกเล็ก ๆ ตรงปลายเท้า ฉันเผลอกระซิบว่า “เห็นนกแล้ว” เหมือนกำลังชวนคนข้าง ๆ ให้หันมาดู",
+        "พอเปิดคลิปดู ฉันเห็นว่าตัวเองยิ้มตั้งแต่ตอนมันยกเท้า ส่วนในภาพใหญ่ยังเห็นระลอกน้ำจาง ๆ อยู่เลย ดีใจที่เก็บสองอย่างนี้ไว้พร้อมกันได้"
+      ],
+      "stepsTitle": "วางมือถือยังไงให้เห็นทั้งตัวนกและคนถ่าย",
+      "steps": "ยืนบนทางเดินหรือจุดดูนก เว้นระยะให้นกเดินได้ตามธรรมชาติ กะให้กล้องหลังเห็นเท้านกกับผิวน้ำ วางกรอบกล้องหน้าในมุมว่าง แล้วเริ่มอัดก่อนนกขยับ",
+      "result": "ภาพจาก DualCam บนเครื่องจำลอง กล้องหลังเก็บนกยางในน้ำตื้น ส่วนกรอบกล้องหน้ามุมซ้ายบนเก็บสีหน้าฉัน",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละคร นก และฉากสร้างด้วย AI หน้าจอและภาพซ้อนมาจากการสาธิต DualCam บนเครื่องจำลอง การถ่ายกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปดูนกภาษาไทย",
+      "videoNote": "เล่นคลิปดูนกภาษาไทย",
+      "cover": "/dualcam/media/reeds-and-heron/th-cover.jpg",
+      "poster": "/dualcam/media/reeds-and-heron/th-poster.jpg",
+      "output": "/dualcam/media/reeds-and-heron/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/reeds-and-heron/zh.mp4",
+    "en-US": "/dualcam/media/reeds-and-heron/en.mp4",
+    "th": "/dualcam/media/reeds-and-heron/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_reeds_heron_zh",
+    "en-US": "dc_blog_reeds_heron_en",
+    "th": "dc_blog_reeds_heron_th"
+  }
+}
