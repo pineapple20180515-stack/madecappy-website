@@ -1,0 +1,88 @@
+{
+  "slug": "around-the-corner",
+  "date": "2026-12-11",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "我妹刚转过拐角，我就笑了",
+      "searchTitle": "iPhone 怎么用前后双摄拍重逢和自己的反应？",
+      "description": "妹妹从成都老小区的拐角走出来，我用后摄拍到她挥手，前摄小窗也拍到了自己笑的那一下。",
+      "paragraphs": [
+        "我妹到小区门口时发了条消息：「还有一个拐弯。」我本来在楼上等，看到这句就跑了下去。院子里的砖墙有点湿，我把手往针织外套的袖口里缩了缩。",
+        "先从墙边晃出来的是她肩上的布袋，然后才是那件红棕色外套。我们几个月没碰面。我想拍下她认出我的样子，也想让她看看，我站在那里是怎么一下笑出来的。",
+        "我在 DualCam 里选「视频」，打开同时拍。后摄朝着拐角，给她走过来的方向多留一点。前摄小窗放在左上角，避开她的脸和挥手的地方。我看到两个预览都在动，就先按下录像。",
+        "她往前走了两步，一眼看到我，把空着的手抬起来晃了一下。我脱口而出一句「你回来啦！」。手机还举在原处，等她把手放下，我才过去接她的布袋。",
+        "晚上回放时，她说我在她举手前就笑了。我那时光顾着看她，自己根本没注意。后来我们把那一秒倒回去看了好几遍。"
+      ],
+      "stepsTitle": "两个人重逢时，怎么拍到双方的第一反应？",
+      "steps": "先确认对方愿意入镜。站到走道边，用后摄给人将要出现的方向留出一点空间，前摄小窗放在空白墙面上。确认两路预览在动，提前按下录像，等对方自己走进画面。",
+      "result": "原生 DualCam 模拟器成片。妹妹在主画面里挥手，拍摄者在左上小窗笑了。",
+      "cta": "在 iPhone 上下载画中画相机",
+      "note": "人物和院子为 AI 情境演绎。取景界面和成片合成使用 DualCam 原生模拟器演示。前后摄同时录像需要兼容的 iPhone。",
+      "video": "播放中文前后双摄重逢短片",
+      "videoNote": "播放中文前后双摄重逢短片",
+      "cover": "/dualcam/media/around-the-corner/zh-cover.jpg",
+      "poster": "/dualcam/media/around-the-corner/zh-poster.jpg",
+      "output": "/dualcam/media/around-the-corner/zh-preview.jpg"
+    },
+    "en-US": {
+      "title": "She came around the hedge, and I forgot I was filming",
+      "searchTitle": "How to film a reunion and your reaction at once on iPhone",
+      "description": "A friend came around the hedge on her way to my Portland porch. DualCam caught her wave and my first reaction in the same clip.",
+      "paragraphs": [
+        "I’d put the snacks out too early. The stones on the front walk were dark from the rain. Everyone coming from the sidewalk had to go around the hedge before I could see them. I waited in the doorway, listening for the one set of footsteps that mattered to me.",
+        "We’d sent each other voice notes for months. She used to walk straight into my kitchen and ask if there was coffee. When she texted that she was a minute away, I wanted to keep the look on her face when she saw me again. I wondered what mine would give away, too.",
+        "I opened Video in DualCam and turned both cameras on. The rear camera faced the opening by the hedge with room for her to walk into the shot. I put my selfie window in the top left, clear of where she’d stop. I tapped record before I could see her.",
+        "She stepped onto the wet stones, spotted me, and lifted a hand. “You made it!” came out before I’d even thought to say hello. I held the phone still through her wave, then lowered it and went to get the door.",
+        "When we watched the clip later, she noticed my smile started before her hand went up. I remembered the wave first. We played it back a few times to check."
+      ],
+      "stepsTitle": "How to film both reactions when someone arrives",
+      "steps": "Check that your friend is happy to be filmed. Stand out of the walkway, frame their entrance with the rear camera and put your selfie window over clear background. Start recording with both previews moving, then let your friend walk into the shot.",
+      "result": "Native DualCam simulator output with the arrival in the rear camera and the filmer’s reaction in the front-camera window.",
+      "cta": "Get DualCam for iPhone",
+      "note": "The people and location are AI-generated. The interface and dual-camera result come from a native DualCam simulator demo. Simultaneous recording requires a compatible iPhone.",
+      "video": "Play the English dual-camera reunion video",
+      "videoNote": "Play the English dual-camera reunion video",
+      "cover": "/dualcam/media/around-the-corner/en-cover.jpg",
+      "poster": "/dualcam/media/around-the-corner/en-poster.jpg",
+      "output": "/dualcam/media/around-the-corner/en-preview.jpg"
+    },
+    "th": {
+      "title": "เพื่อนเดินพ้นหัวมุม ฉันก็ยิ้มออกมาแล้ว",
+      "searchTitle": "ถ่ายตอนเจอเพื่อนพร้อมสีหน้าตัวเองด้วยกล้องหน้าและหลัง iPhone",
+      "description": "ฉันรอเพื่อนอยู่หน้าบ้านในกรุงเทพฯ แล้วใช้ DualCam เก็บทั้งตอนที่เธอโบกมือและรอยยิ้มของฉันไว้ในคลิปเดียว",
+      "paragraphs": [
+        "บ่ายนั้นฉันรออยู่ตรงประตูรั้วหน้าบ้าน ลมเย็นพัดใบมะลิข้างรั้วเบา ๆ เพื่อนส่งข้อความมาว่าเลี้ยวเข้าซอยแล้ว แต่กำแพงตรงหัวมุมยังบังทางเดินอยู่ ฉันเลยยืนฟังเสียงฝีเท้าอยู่พักหนึ่ง",
+        "เราคุยกันทางโทรศัพท์บ่อย แต่ไม่ได้เจอหน้ากันมาหลายเดือน พอเห็นกระเป๋าสานของเธอโผล่พ้นหัวมุม ฉันก็จำได้ทันที อยากเก็บทั้งสีหน้าตอนเธอเห็นฉันและหน้าตัวเองในวินาทีเดียวกัน",
+        "ฉันเปิดโหมดวิดีโอใน DualCam แล้วใช้กล้องหน้าและกล้องหลังพร้อมกัน กล้องหลังหันไปทางหัวมุม ฉันเว้นพื้นที่ให้เธอเดินเข้ามา แล้ววางกรอบกล้องหน้าไว้ด้านซ้ายบน พอเห็นว่าทั้งสองภาพขยับ ฉันก็กดอัดไว้ก่อน",
+        "เธอเดินพ้นกำแพง พอเห็นฉันก็ยิ้มแล้วโบกมือข้างที่ว่าง ฉันหลุดพูดว่า “ดีใจที่ได้เจอ” อยู่หน้ารั้วนั่นเอง มือยังถือมือถืออยู่ที่เดิมจนเธอลดมือลง",
+        "พอดูคลิปด้วยกันทีหลัง เธอบอกว่าฉันยิ้มตั้งแต่ก่อนเธอจะยกมือ ตอนนั้นฉันจำได้แต่หน้าเธอ ดีจังที่มีกล้องอีกตัวเก็บหน้าฉันไว้ด้วย"
+      ],
+      "stepsTitle": "ถ่ายทั้งคนเดินเข้ามาและคนถือกล้องยังไง",
+      "steps": "ถามเพื่อนก่อนว่าโอเคที่จะติดคลิปไหม ยืนชิดข้างทาง ใช้กล้องหลังเผื่อพื้นที่ให้เพื่อนเดินเข้ามา วางกรอบกล้องหน้าในมุมว่าง แล้วกดอัดขณะที่ภาพจากทั้งสองกล้องกำลังขยับ",
+      "result": "ภาพจาก DualCam บนเครื่องจำลอง กล้องหลังเก็บตอนเพื่อนเดินเข้ามาโบกมือ ส่วนกรอบกล้องหน้ามุมซ้ายบนเก็บรอยยิ้มของคนถ่าย",
+      "cta": "ดาวน์โหลด DualCam บน iPhone",
+      "note": "ตัวละครและสถานที่สร้างด้วย AI หน้าจอและภาพซ้อนมาจากการสาธิต DualCam บนเครื่องจำลอง การบันทึกกล้องหน้าหลังพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
+      "video": "เล่นคลิปเจอเพื่อนภาษาไทย",
+      "videoNote": "เล่นคลิปเจอเพื่อนภาษาไทย",
+      "cover": "/dualcam/media/around-the-corner/th-cover.jpg",
+      "poster": "/dualcam/media/around-the-corner/th-poster.jpg",
+      "output": "/dualcam/media/around-the-corner/th-preview.jpg"
+    }
+  },
+  "preferHosted": true,
+  "mp4": {
+    "zh-Hans": "/dualcam/media/around-the-corner/zh.mp4",
+    "en-US": "/dualcam/media/around-the-corner/en.mp4",
+    "th": "/dualcam/media/around-the-corner/th.mp4"
+  },
+  "localeFallbacks": {
+    "zh-Hant": "zh-Hans"
+  },
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_around_corner_zh",
+    "en-US": "dc_blog_around_corner_en",
+    "th": "dc_blog_around_corner_th"
+  }
+}
