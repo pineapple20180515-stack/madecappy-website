@@ -41,6 +41,7 @@ const techniques = {
 };
 
 const cards = sceneArticles.flatMap(entry => {
+  if (entry.series && !Object.hasOwn(entry.translations, locale)) return [];
   const code = sceneLocale(entry, locale);
   const content = entry.translations[code];
   if (!content) return [];

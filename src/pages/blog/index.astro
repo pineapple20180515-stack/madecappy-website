@@ -11,7 +11,7 @@ const story = stories[locale];
 <BaseLayout title="博客 · Cappy" description="通过拍摄场景和实际作品，看看 DualCam 等产品怎么用。" ogImage={sceneArticles[0]?.cover || christmasStoryCover}>
   <section class="max-w-[var(--width-reading)] mx-auto px-6 pt-12 pb-16">
     <h1 class="text-4xl md:text-5xl font-black mb-8">博客</h1>
-    {sceneArticles.map(entry => {
+    {sceneArticles.filter(entry => entry.translations[locale]).map(entry => {
       const content = entry.translations[locale];
       const href = scenePath(locale, entry.slug);
       return <article class="mb-6 rounded-2xl border border-ink-100 overflow-hidden grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">

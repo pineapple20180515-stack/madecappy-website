@@ -1,0 +1,55 @@
+{
+  "slug": "quietest-touchdown",
+  "date": "2026-12-14",
+  "series": "2026-12-14",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "en-US": {
+      "title": "The quietest touchdown Dad ever celebrated",
+      "searchTitle": "How I filmed Dad’s silent touchdown and my reaction on iPhone",
+      "description": "Dad could wake up the whole block on game day. My daughter had just fallen asleep. Guess who almost blew it?",
+      "paragraphs": [
+        "I used to know we’d scored before I got home. I could hear Dad from the corner. This Sunday in Chicago I was standing outside a closed bedroom door with a finger to my lips. We had finally got my little girl down for a nap.",
+        "Dad pointed at himself, offended. Then he zipped his lips with two fingers. “Get this on video.”",
+        "I opened DualCam and aimed the back camera at his chair. In the little front-camera window I could see myself trying to keep a straight face. On the next touchdown, Dad gave one tiny fist pump. I made a noise like a kettle about to boil.",
+        "“Look who’s making noise.” He leaned over as I played it back. For the first time in my life I had proof that Dad could be quiet through a touchdown. Unfortunately, I’d also filmed the other side of the bet.",
+        "“Same time next week?” We checked the door. Still closed."
+      ],
+      "stepsTitle": "How can I film two reactions without pointing the phone at the game?",
+      "steps": "Choose Video in DualCam on a supported iPhone. Check that both previews are moving. Keep the front window clear of the other person’s face and hands. Start recording before the play and leave room for the reaction afterward.",
+      "result": "Dad’s fist went up in the main frame. My grin gave me away in the top left.",
+      "cta": "Get DualCam for iPhone",
+      "note": "Fictional AI short. AI-generated actors and voices. The DualCam demo uses a simulator (build 68) and staged footage. Requires a compatible iPhone.",
+      "cover": "/dualcam/media/quietest-touchdown/en-cover.jpg",
+      "poster": "/dualcam/media/quietest-touchdown/en-poster.jpg",
+      "output": "/dualcam/media/quietest-touchdown/en-preview.jpg",
+      "video": "Play The Quietest Touchdown",
+      "videoNote": "Play The Quietest Touchdown"
+    }
+  },
+  "shorts": {
+    "en-US": "ZKUJ0yoQWj4"
+  },
+  "mp4": {
+    "en-US": "/dualcam/media/quietest-touchdown/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_quietest_touchdown_en"
+  },
+  "cover": "/dualcam/media/quietest-touchdown/en-cover.jpg",
+  "siblings": [
+    {
+      "locale": "zh-Hans",
+      "slug": "the-tiniest-roommate",
+      "title": "搬家那天，她的新室友戴着我的围巾"
+    },
+    {
+      "locale": "th",
+      "slug": "i-was-filming-you",
+      "title": "คืนนั้นที่เชียงดาว เราถ่ายแกอยู่"
+    }
+  ]
+}

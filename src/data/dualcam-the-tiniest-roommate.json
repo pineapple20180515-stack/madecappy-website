@@ -1,0 +1,55 @@
+{
+  "slug": "the-tiniest-roommate",
+  "date": "2026-12-14",
+  "series": "2026-12-14",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "搬家那天，她的新室友戴着我的围巾",
+      "searchTitle": "iPhone 前后双摄怎么拍朋友送别？我把两个人的反应录在了一起",
+      "description": "合租五年，我的箱子还没出院门，她就问我要不要见见新室友。后来我才看清它脖子上那一小截红线。",
+      "paragraphs": [
+        "箱子在门槛上磕了一下。我停下来，心里也跟着咯噔一下。昨晚她说新室友找好了，我还以为是哄我放心。",
+        "五年前刚搬进北京这个小院，我们俩只有一条够厚的红围巾。谁出早门谁戴，晚起的那个人就把外套拉到鼻子底下。后来围巾散了线，我以为她早扔了。",
+        "她说，见一面呗。我想把这句话录下来，等她搬家的时候也说给她听。打开画中画相机，后摄对着她，左上角的小窗里是我自己。",
+        "她把两只手往上一托。小雪人只有巴掌大，橘色的小鼻子，脖子上围着一截红。回放时我才看见，认出那根线的时候，我先低了下头，抿着嘴笑了一下。",
+        "我问明儿能不能再来看看。她让我早点儿，太阳一出来就没了。行，明早我带两份热豆浆。"
+      ],
+      "stepsTitle": "一个人拿手机，怎么把两个人的表情都录进去？",
+      "steps": "在支持前后同录的 iPhone 上打开 DualCam 的视频模式。把小窗放到不挡朋友脸和手的位置，等两个预览都动起来，提前按下录像。别在礼物出现的那一刻就停，多留一句回答。",
+      "result": "后摄拍下她托起雪人，左上角的前摄留下了我认出围巾时的表情。",
+      "cta": "下载画中画相机 DualCam",
+      "note": "AI 创作的虚构短剧，人物与声音由 AI 生成。产品演示使用 DualCam 模拟器构建 68 和剧情素材，需兼容的 iPhone。",
+      "cover": "/dualcam/media/the-tiniest-roommate/zh-cover.jpg",
+      "poster": "/dualcam/media/the-tiniest-roommate/zh-poster.jpg",
+      "output": "/dualcam/media/the-tiniest-roommate/zh-preview.jpg",
+      "video": "播放《新室友，认识一下》",
+      "videoNote": "播放《新室友，认识一下》"
+    }
+  },
+  "shorts": {
+    "zh-Hans": "aW_ykwPJkfI"
+  },
+  "mp4": {
+    "zh-Hans": "/dualcam/media/the-tiniest-roommate/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_the_tiniest_roommate_zh"
+  },
+  "cover": "/dualcam/media/the-tiniest-roommate/zh-cover.jpg",
+  "siblings": [
+    {
+      "locale": "en-US",
+      "slug": "quietest-touchdown",
+      "title": "The quietest touchdown Dad ever celebrated"
+    },
+    {
+      "locale": "th",
+      "slug": "i-was-filming-you",
+      "title": "คืนนั้นที่เชียงดาว เราถ่ายแกอยู่"
+    }
+  ]
+}

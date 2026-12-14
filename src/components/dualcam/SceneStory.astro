@@ -126,6 +126,10 @@ const schema = {
           <p>{copy.offerIntro}</p>
           <p>{copy.offerDeadline}</p>
         </section>}
+        {article.siblings?.length > 0 && <section class="steps">
+          <h2>{locale === 'th' ? 'เรื่องอื่นในชุดนี้' : locale === 'en-US' ? 'More DualCam shorts' : '同系列短剧'}</h2>
+          {article.siblings.map(item => <p><a class="back" lang={item.locale} href={scenePath(item.locale, item.slug)}>{locales[item.locale].name} · {item.title} ↗</a></p>)}
+        </section>}
         {article.relatedSlug && <p class="related"><a class="back" href={scenePath(locale, article.relatedSlug)}>{copy.related} <span aria-hidden="true">→</span></a></p>}
       </div>
     </article>}
