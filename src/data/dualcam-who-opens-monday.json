@@ -1,0 +1,54 @@
+{
+  "slug": "who-opens-monday",
+  "date": "2026-12-15",
+  "series": "2026-12-15",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "en-US": {
+      "title": "The key Ray kept on a red leather loop",
+      "searchTitle": "Filming a surprise and my own reaction with both iPhone cameras",
+      "description": "I promised the crew I’d film Ray’s last words before he retired. I thought I was about to lose my job.",
+      "paragraphs": [
+        "On my first day at the garage, Ray gave me two instructions. Seven sharp. Bring coffee. I was ten minutes early and the coffee was awful. He hired me anyway.",
+        "Ten years later I was standing in the same spot in Chicago, listening to him say it was his last shift. The crew wanted a video. Nobody knew if we’d still have jobs on Monday.",
+        "I aimed the back camera at Ray. I left the little selfie window on because I wanted to ask him the question myself. “What do I tell the crew?”",
+        "He lifted the key with the worn red loop. “You open Monday.”",
+        "On the replay, I barely recognized my own face. I had spent ten years opening that place whenever Ray ran late. It had never occurred to me he’d trust me to do it for good.",
+        "I sent the crew the whole clip, including my tiny, startled “Me?” Then I set my alarm. Seven sharp."
+      ],
+      "stepsTitle": "How do I record both sides of a conversation on an iPhone?",
+      "steps": "In DualCam, choose Video on a compatible iPhone. Hold the phone steady with both hands and check the two moving previews. Keep the small window away from the other person’s hands. Start recording before asking the question and leave a beat after the answer.",
+      "result": "The rear camera catches the key. The front camera catches the second I understand what it means.",
+      "cta": "Get DualCam for iPhone",
+      "note": "An original fictional short with AI-generated characters and voices. The DualCam demo uses a native simulator and staged footage. A compatible iPhone is required.",
+      "cover": "/dualcam/media/who-opens-monday/en-cover.jpg",
+      "poster": "/dualcam/media/who-opens-monday/en-poster.jpg",
+      "output": "/dualcam/media/who-opens-monday/en-preview.jpg",
+      "video": "Watch Who Opens Monday?",
+      "videoNote": "Watch Who Opens Monday?"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/who-opens-monday/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_who_opens_monday_en"
+  },
+  "cover": "/dualcam/media/who-opens-monday/en-cover.jpg",
+  "siblings": [
+    {
+      "locale": "zh-Hans",
+      "slug": "mom-in-the-shot",
+      "title": "妈，这回咱俩都在画里"
+    },
+    {
+      "locale": "th",
+      "slug": "moms-first-day-off",
+      "title": "โต๊ะนี้ไม่ต้องเก็บนะ แม่เป็นแขก"
+    }
+  ]
+}

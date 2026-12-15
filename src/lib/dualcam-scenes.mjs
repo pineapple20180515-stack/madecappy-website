@@ -1,3 +1,6 @@
+import dcDec15zh from '../data/dualcam-mom-in-the-shot.json';
+import dcDec15en from '../data/dualcam-who-opens-monday.json';
+import dcDec15th from '../data/dualcam-moms-first-day-off.json';
 import dcDec14zh from '../data/dualcam-the-tiniest-roommate.json';
 import dcDec14en from '../data/dualcam-quietest-touchdown.json';
 import dcDec14th from '../data/dualcam-i-was-filming-you.json';
@@ -20,6 +23,6 @@ import { catStory, liveStory } from '../data/dualcam-cats-and-live.mjs';
 import wedding from '../data/dualcam-wedding-story.json';
 import { dualcamBlogPath } from './dualcam-blog.mjs';
 
-export const sceneArticles = [dcDec14zh, dcDec14en, dcDec14th, aroundTheCorner, reedsAndHeron, firstPanFlip, handmadeGift, firstNameAtHome, birthday, concert, flowers, skate, selfieWindows, riverDad, pottery, market, summit, marathon, catStory, liveStory, wedding];
+export const sceneArticles = [dcDec15zh, dcDec15en, dcDec15th, dcDec14zh, dcDec14en, dcDec14th, aroundTheCorner, reedsAndHeron, firstPanFlip, handmadeGift, firstNameAtHome, birthday, concert, flowers, skate, selfieWindows, riverDad, pottery, market, summit, marathon, catStory, liveStory, wedding];
 export const scenePath = (locale, slug) => dualcamBlogPath(locale) + slug + '/';
 export const sceneLocale = (article, locale) => Object.hasOwn(article.translations, locale) ? locale : (article.localeFallbacks?.[locale] ?? 'en-US');

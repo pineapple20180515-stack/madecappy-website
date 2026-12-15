@@ -1,0 +1,55 @@
+{
+  "slug": "mom-in-the-shot",
+  "date": "2026-12-15",
+  "series": "2026-12-15",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "translations": {
+    "zh-Hans": {
+      "title": "妈，这回咱俩都在画里",
+      "searchTitle": "带妈妈去哈尔滨看雪，iPhone 怎么用前后双摄一起录像？",
+      "description": "小时候的录像里，我在雪白的床单底下钻来钻去，妈妈在镜头外笑。十年录像，我听得出她的声音，却找不到一张她的脸。",
+      "paragraphs": [
+        "带妈妈去哈尔滨前，我翻出一段小时候的录像。南方难见雪，她把洗干净的床单往上一扬，我就在下面喊，下雪啦！录像快结束时，我听见她在笑。",
+        "这回，雪真的落到了她头发上。我刚把手机举起来，她就往旁边让，问站哪儿才不会挡住我。我忽然明白，为什么那么多盘录像里，永远都是我一个人。",
+        "我说，妈，今天你站中间。她站好了，又冲我招了招手。她给我留了半个人的位置。",
+        "「你也进来呀。」",
+        "「妈，我一直都在。」",
+        "我把手机放低给她看。画面里，她的手套还没放下，左上角的我就已经笑了。她凑近看了好一会儿，说这段别剪。",
+        "那天晚上，我把两段录像放到了一起。第一段里，床单落下来，只有妈妈的笑声。第二段里，雪落下来，我终于看见了她笑的样子。"
+      ],
+      "stepsTitle": "一个人拿手机，怎么把妈妈和自己一起录下来？",
+      "steps": "在支持前后同录的 iPhone 上打开画中画相机 DualCam，选择视频模式。后摄对准妈妈，把前摄小窗放在她招手碰不到的角落。等两路预览都动起来就按下录像，等自己回答完再停。",
+      "result": "妈妈的手还在半空，左上角的我已经笑了。",
+      "cta": "下载画中画相机 DualCam",
+      "note": "原创虚构 AI 短剧，人物、场景及声音由 AI 创作。产品画面使用模拟素材在 DualCam 原生模拟器中演示，前后同录需兼容的 iPhone。",
+      "cover": "/dualcam/media/mom-in-the-shot/zh-cover.jpg",
+      "poster": "/dualcam/media/mom-in-the-shot/zh-poster.jpg",
+      "output": "/dualcam/media/mom-in-the-shot/zh-preview.jpg",
+      "video": "播放《妈，我一直都在》",
+      "videoNote": "播放《妈，我一直都在》"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "zh-Hans": "/dualcam/media/mom-in-the-shot/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_mom_in_the_shot_zh"
+  },
+  "cover": "/dualcam/media/mom-in-the-shot/zh-cover.jpg",
+  "siblings": [
+    {
+      "locale": "en-US",
+      "slug": "who-opens-monday",
+      "title": "The key Ray kept on a red leather loop"
+    },
+    {
+      "locale": "th",
+      "slug": "moms-first-day-off",
+      "title": "โต๊ะนี้ไม่ต้องเก็บนะ แม่เป็นแขก"
+    }
+  ]
+}
