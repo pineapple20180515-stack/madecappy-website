@@ -19,7 +19,9 @@
       "result": "拍摄实况与反应，后摄主画面和前摄小窗同录。",
       "video": "看英文短片",
       "note": "现场为 AI 情境演绎。DualCam 界面和双摄构图来自使用场景素材的原生模拟器演示。前后同拍需使用支持双摄的 iPhone。",
-      "cta": "在 App Store 下载 DualCam"
+      "cta": "在 App Store 下载 DualCam",
+      "stepsTitle": "拍朋友冲线，手机该跟着人跑吗？",
+      "steps": "我会先站在护栏后，把终点线和她跑来的那一段一起框进后摄，让小窗避开号码布和脚步。看见她还有几步就开录，过线再轻轻跟一下。手机留在面前，喊她名字的时候，前摄才拍得到我。"
     },
     "en-US": {
       "title": "My friend crossed the marathon finish line. I caught my reaction too.",
@@ -33,7 +35,9 @@
       "result": "DualCam video with the rear-camera view and front-camera inset together.",
       "video": "Play the DualCam Short",
       "note": "The race scene is AI-generated. The DualCam interface and dual-camera composition were recorded in a native simulator demo using scene footage. Simultaneous capture requires a compatible iPhone.",
-      "cta": "Download DualCam on the App Store"
+      "cta": "Download DualCam on the App Store",
+      "stepsTitle": "Should I pan as my friend crosses the finish line?",
+      "steps": "From behind the barrier, frame the line and a few strides of the approach. Move the selfie inset away from the bib and feet. Start a few strides early. Let your runner cross the line before following gently, keeping the phone in front of you so the cheer stays in frame."
     },
     "th": {
       "title": "ตอนเพื่อนวิ่งเข้าเส้นชัย ฉันก็อยู่ในคลิปด้วย",
@@ -47,7 +51,9 @@
       "result": "วิดีโอจากกล้องหลังและภาพจากกล้องหน้าซ้อนในเฟรมเดียวกัน",
       "video": "เล่นวิดีโอภาษาอังกฤษ",
       "note": "ฉากการแข่งขันสร้างด้วย AI ส่วนหน้าจอ DualCam และการจัดภาพจากสองกล้องมาจากการสาธิตแอปจริงบนเครื่องจำลองโดยใช้ภาพประกอบฉาก การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
-      "cta": "ดาวน์โหลด DualCam บน App Store"
+      "cta": "ดาวน์โหลด DualCam บน App Store",
+      "stepsTitle": "ตอนเพื่อนเข้าเส้นชัย ต้องแพนกล้องตามเลยไหม?",
+      "steps": "ยืนหลังรั้ว ให้กล้องหลังเห็นเส้นชัยกับทางวิ่งก่อนถึงเส้นสักสองสามก้าว ขยับกรอบเซลฟี่ให้พ้นเบอร์วิ่งและเท้า เริ่มอัดก่อนเพื่อนถึงเส้น รอให้วิ่งข้ามก่อนค่อยขยับตามเบา ๆ ถือมือถือไว้ตรงหน้า จะได้เห็นตัวเองตอนตะโกนเชียร์ด้วย"
     }
   },
   "shorts": {

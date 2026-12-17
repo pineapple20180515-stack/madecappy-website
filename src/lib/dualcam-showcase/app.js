@@ -181,7 +181,13 @@ async function loadLineup(){
   }
 }
 
-loadLineup();
+// Large 3D resources are only needed near the device comparison.
+const lineupObserver=new IntersectionObserver(entries=>{
+  if(!entries.some(entry=>entry.isIntersecting)) return;
+  lineupObserver.disconnect();
+  loadLineup();
+},{rootMargin:'300px'});
+lineupObserver.observe(stage);
 
 const jarTarget=document.querySelector('#jar-render');
 const jarObserver=new IntersectionObserver(async(entries,observer)=>{
@@ -207,7 +213,33 @@ const jarObserver=new IntersectionObserver(async(entries,observer)=>{
 },{rootMargin:'200px'});
 jarObserver.observe(jarTarget);
 
-setLanguage(new URLSearchParams(location.search).get('lang')||document.documentElement.lang);
+// Serve the locale's full Astro document, including its stories and controls.
+const requested = new URL(location.href);
+if (requested.searchParams.has('lang')) {
+  const path=showcasePath(resolveLocale(requested.searchParams.get('lang')));
+  if (path!==requested.pathname) {
+    requested.pathname=path;
+    requested.searchParams.delete('lang');
+    location.replace(requested);
+  }
+}
+setLanguage(document.documentElement.lang);
+
+function revealSection() {
+  const target = document.getElementById(location.hash.slice(1));
+  const parent = target?.closest('details.extra-sections');
+  if(parent && !parent.open) {
+    parent.open = true;
+    requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
+  }
+}
+window.addEventListener('hashchange',revealSection);
+revealSection();
+for (const section of document.querySelectorAll('details.extra-sections')) {
+  section.addEventListener('toggle',()=>{
+    if(!section.open) section.querySelectorAll('video').forEach(v=>v.pause());
+  });
+}
 languageSelector.addEventListener('change',event=>{
   const url=new URL(location.href);
   url.pathname=showcasePath(resolveLocale(event.target.value));

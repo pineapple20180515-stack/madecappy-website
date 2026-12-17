@@ -17,52 +17,52 @@
   "localeFallbacks": { "zh-Hant": "zh-Hans" },
   "translations": {
     "zh-Hans": {
-      "title": "iPhone 怎么同时录下演唱会和自己的反应？",
+      "title": "副歌刚响，我也跟着唱了",
       "searchTitle": "iPhone 怎么同时录下演唱会和自己的反应？｜DualCam",
-      "description": "用 DualCam 的前后摄同时录像，让舞台占主画面，自己留在画中画小窗。一段视频保存两个视角。",
+      "description": "用 iPhone 录演唱会，前摄小窗放哪儿才不挡歌词？我用 DualCam 的画中画，把舞台和自己开口的那一秒录在一起。",
       "video": "播放演唱会双摄画中画布局示意",
       "videoNote": "演唱会画中画布局示意，静音。",
       "cta": "在 iPhone 上下载 DualCam",
       "paragraphs": [
-        "一首熟悉的歌突然响起来，你想拍舞台，也想留下自己听到前奏时的表情。用画中画，后摄录舞台，前摄把你的反应留在同一条视频里。",
-        "打开 DualCam，选「视频」和「同时拍」，把后摄设为主画面。检查前摄小窗在顶灯或空处旁边，不挡住歌手、字幕和屏幕。暗场先看一眼自己的脸能不能看清，再开录。",
-        "按下录像后尽量把手机稳住，留出观众的视线。段落结束等一拍再停，回看时先检查两路画面，再保存到相册。基础双摄录像可以免费使用。"
+        "我本来只想录那句副歌。前奏一响，身边的朋友就凑过来，碰碰我的胳膊。“来了来了，就是这首！”",
+        "后摄里，歌手正往台前走。我把 DualCam 的前摄小窗往上挪了一点，刚好让出大屏幕底下那行歌词。朋友的脸也挤进来了一半。",
+        "后来我们在回去的路上看回放。她把进度拖回第一句，笑得不行。“你看你，台上还没开口呢。”我这才看见，小窗里我已经把第一个字唱出来了。"
       ],
-      "stepsTitle": "开录前快速检查",
-      "steps": "后摄看舞台，前摄看脸，小窗避开字幕。手机支持前后摄同时录像后，先在场外拍一段短的试试。",
-      "note": "视频是画幅原型的合成示意。前后摄同时录像需要兼容的 iPhone。拍摄前请确认场馆允许录像。"
+      "stepsTitle": "怎么同时录舞台和自己的反应，又不挡歌词？",
+      "steps": "先确认场馆允许录像。在支持前后同录的 iPhone 上打开 DualCam，选「视频」，确认「同时拍」。后摄对准舞台，把前摄小窗移到大屏字幕和歌手走位之外。灯暗下来时先看一眼小窗里还能不能看清脸，前奏响起就开录，手机别挡住后排视线。",
+      "note": "这是根据演唱会场景创作的故事。右侧或上方的静音短片仅演示画中画布局，不含现场录音。"
     },
     "en-US": {
-      "title": "How to film the concert and your reaction at the same time on iPhone",
+      "title": "I came for the chorus. I beat the singer to it.",
       "searchTitle": "How to Record a Concert and Your Reaction with Both iPhone Cameras | DualCam",
-      "description": "Record the stage with the rear camera and keep your reaction in a picture-in-picture window in the same video.",
+      "description": "How I framed the stage and my reaction in one iPhone video, with the selfie window clear of the lyrics.",
       "video": "Play the concert picture-in-picture layout example",
       "videoNote": "A silent example of the concert picture-in-picture layout.",
       "cta": "Get DualCam for iPhone",
       "paragraphs": [
-        "When the first notes of a song you love come on, keep the stage in the main frame and your face in the corner. Both views stay together in one video.",
-        "Open DualCam, select Video and simultaneous capture, and make the rear camera the main view. Drag the selfie window clear of the performer and lyrics. Check that your face is visible before the lights go down.",
-        "Hold the phone steady and keep it out of the audience’s sightline. Let the moment play for a beat before stopping, then preview and save the clip. Basic dual-camera recording is free."
+        "I promised my friend I’d send her the chorus. Two notes in, I felt an elbow in my ribs. “This is it!”",
+        "I had the stage in the rear view. In the corner of my phone, I could see my friend leaning in. I slid our little window up so it wouldn’t cover the lyrics on the big screen.",
+        "On the train home, she kept scrubbing back to the first line. “Look at your mouth.” The singer still had the mic down by his side. I was already a word in."
       ],
-      "stepsTitle": "Before you hit record",
-      "steps": "Stage in the rear view, face in the selfie window, both clear of the lyrics. Record a short test before the show.",
-      "note": "The video is a composite layout demonstration. Simultaneous recording requires a compatible iPhone. Check the venue’s recording rules."
+      "stepsTitle": "How do I record the stage and my reaction without covering the lyrics?",
+      "steps": "If the venue allows recording, open DualCam on a compatible iPhone and choose Video. Check that Together is selected. Use the rear view for the stage and move the selfie window clear of the lyrics and the performer’s path. Check your face when the lights dim. Start during the intro and keep the phone below the sightline of the people behind you.",
+      "note": "This is an illustrated concert story. The silent clip demonstrates the picture-in-picture layout and contains no live concert audio."
     },
     "th": {
-      "title": "ถ่ายคอนเสิร์ตพร้อมสีหน้าตัวเองในคลิปเดียวด้วย iPhone",
+      "title": "พอถึงท่อนฮุก ฉันก็ร้องตามไปด้วย",
       "searchTitle": "วิธีถ่ายคอนเสิร์ตพร้อมรีแอ็กชันด้วยกล้องหน้าและหลังบน iPhone | DualCam",
-      "description": "ใช้กล้องหลังถ่ายเวทีและกล้องหน้าเก็บสีหน้าในกรอบเล็ก ทั้งสองมุมอยู่ในวิดีโอเดียว",
+      "description": "ฉันถ่ายเวทีกับสีหน้าตัวเองในคลิปเดียวบน iPhone ลองดูว่าเลื่อนกรอบเซลฟี่ไปไว้ตรงไหนถึงจะไม่บังเนื้อเพลง",
       "video": "เล่นตัวอย่างการจัดวางภาพคอนเสิร์ตแบบภาพซ้อนภาพ",
       "videoNote": "ตัวอย่างการจัดวางภาพคอนเสิร์ตแบบภาพซ้อนภาพ ไม่มีเสียง",
       "cta": "ดาวน์โหลด DualCam บน iPhone",
       "paragraphs": [
-        "พอเพลงโปรดขึ้น อยากเก็บทั้งภาพบนเวทีและสีหน้าของตัวเอง ใช้กล้องหลังเป็นภาพหลัก แล้วให้กล้องหน้าอยู่ในกรอบเล็ก ทั้งสองมุมจะอยู่ในคลิปเดียว",
-        "เปิด DualCam เลือกวิดีโอและโหมดถ่ายพร้อมกัน ตั้งกล้องหลังเป็นภาพหลัก เลื่อนกรอบเซลฟีไปไว้ตรงที่ไม่บังนักร้องหรือเนื้อเพลง ลองดูว่ากล้องหน้ายังเห็นหน้าชัดก่อนเริ่มอัด",
-        "ถือโทรศัพท์ให้นิ่งและไม่บังคนข้างหลัง รออีกจังหวะก่อนหยุด แล้วเปิดดูทั้งสองมุมก่อนบันทึกลงรูปภาพ การถ่ายวิดีโอสองกล้องแบบพื้นฐานใช้ฟรี"
+        "ฉันกะว่าจะอัดแค่ท่อนฮุกไว้ส่งให้เพื่อน พออินโทรขึ้นมาได้สองโน้ต คนข้าง ๆ ก็สะกิดแขนฉัน “แก ๆ เพลงนี้!”",
+        "กล้องหลังจับภาพเวทีไว้ ส่วนกรอบเล็กมีหน้าเพื่อนโผล่เข้ามาครึ่งหน้า ฉันเลยขยับกรอบขึ้นนิดหนึ่ง จะได้เห็นเนื้อเพลงบรรทัดล่างบนจอใหญ่ด้วย",
+        "ขากลับเพื่อนเลื่อนคลิปกลับไปตรงคำแรกตั้งหลายรอบ “ดูปากแกดิ” ฉันเพิ่งเห็นว่าเขายังไม่ได้ยกไมค์ขึ้นเลย ฉันร้องไปแล้วหนึ่งคำ"
       ],
-      "stepsTitle": "เช็กก่อนกดอัด",
-      "steps": "กล้องหลังเห็นเวที กล้องหน้าเห็นสีหน้า กรอบเล็กไม่บังเนื้อเพลง ลองอัดสั้น ๆ ก่อนการแสดงเริ่ม",
-      "note": "วิดีโอเป็นภาพประกอบการจัดวาง การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ และควรตรวจสอบกฎการถ่ายวิดีโอของสถานที่"
+      "stepsTitle": "ถ่ายเวทีกับตัวเองในคลิปเดียว วางกรอบเล็กตรงไหนถึงไม่บังเนื้อเพลง?",
+      "steps": "เช็กก่อนว่างานอนุญาตให้ถ่ายวิดีโอ เปิด DualCam บน iPhone รุ่นที่รองรับ เลือกวิดีโอแล้วดูว่าเป็น Together ใช้กล้องหลังถ่ายเวที เลื่อนกรอบกล้องหน้าให้พ้นเนื้อเพลงกับทางที่ศิลปินเดิน พอไฟหรี่ลงลองดูว่ายังเห็นหน้าชัดไหม เริ่มอัดตั้งแต่อินโทรโดยไม่ยกมือถือบังคนข้างหลัง",
+      "note": "เรื่องนี้แต่งขึ้นเพื่อเล่าวิธีถ่ายคอนเสิร์ต คลิปตัวอย่างใช้สาธิตการจัดภาพซ้อนภาพ ไม่มีเสียงจากงานจริง"
     }
   }
 }

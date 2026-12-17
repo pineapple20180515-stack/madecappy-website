@@ -2,9 +2,11 @@
 import { blogLabels, dualcamBlogPath } from '../../lib/dualcam-blog.mjs';
 import { scenePath } from '../../lib/dualcam-scenes.mjs';
 import { locales, showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
+import StoryDate from './StoryDate.astro';
 import StoryLinks from './StoryLinks.astro';
 import Attribution from './Attribution.astro';
 import '../../styles/dualcam-marketing.css';
+import '../../styles/dualcam-blog.css';
 
 const { article, locale } = Astro.props;
 const copy = article.translations[locale];
@@ -28,6 +30,7 @@ const useHosted = Boolean(article.preferHosted && mp4);
 const shortUrl = short ? 'https://www.youtube.com/shorts/' + short : undefined;
 const embedUrl = short ? 'https://www.youtube-nocookie.com/embed/' + short + '?autoplay=1&playsinline=1&rel=0' : undefined;
 const playLabel = copy.video;
+const shortLabel = locale==='th' && videoLocale==='en-US' ? 'ดูคลิปภาษาอังกฤษบน YouTube Shorts' : 'YouTube Shorts';
 const title = copy.searchTitle;
 const player = mp4 && (useHosted || !short) ? {contentUrl:new URL(mp4,Astro.site).href} : short ? {embedUrl:'https://www.youtube-nocookie.com/embed/'+short} : null;
 const richSources = import.meta.glob('../../data/dualcam-stories/*/*.mdx',{query:'?raw',import:'default'});
@@ -44,6 +47,8 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: copy.title,
+  url:canonical,
+  isPartOf: {'@type':'Blog',url:new URL(dualcamBlogPath(locale),Astro.site).href},
   ...(clips.length ? {video:clips} : {}),
   ...(player && poster && !RichBody ? {video:{
     '@type':'VideoObject',name:copy.title,description:copy.description,
@@ -75,7 +80,7 @@ const schema = {
   <meta property="og:image" content={new URL(cover, Astro.site).href} />
   <meta property="og:url" content={canonical} />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\u003c')} />
+  <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
 </head>
 <body>
   <header class="site-header">
@@ -94,12 +99,14 @@ const schema = {
       <header class="story-heading">
         <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
         <h1>{copy.title}</h1>
+        <StoryDate {locale} date={article.date}/>
       </header>
       <RichBody />
     </article> : <article class:list={{'has-short': Boolean(short || mp4), 'has-samples': Boolean(article.samples)}}>
       <header class="story-heading">
         <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
         <h1>{copy.title}</h1>
+        <StoryDate {locale} date={article.date}/>
       </header>
       {short && !useHosted && <figure class="short">
         <div class="short-player">
@@ -111,14 +118,14 @@ const schema = {
             <iframe src={embedUrl} title={playLabel} width="360" height="640" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
           </template>
         </div>
-        <figcaption><a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a></figcaption>
+        <figcaption><a href={shortUrl} target="_blank" rel="noopener noreferrer">{shortLabel} · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a></figcaption>
       </figure>}
       {mp4 && <figure class="short hosted" data-hosted-scene>
         <video data-demo-id={article.slug} controls playsinline preload={article.preload ?? 'metadata'} src={mp4} poster={poster} aria-label={copy.video} />
         {!useHosted && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
         </div>}
-        <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>
+        <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">{shortLabel} · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>
         {downloadCampaign && <a class="button primary scene-download" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={article.slug}>{copy.cta}</a>}
       </figure>}
       <div class="story-copy">
@@ -151,7 +158,7 @@ const schema = {
         {article.relatedSlug && <p class="related"><a class="back" href={scenePath(locale, article.relatedSlug)}>{copy.related} <span aria-hidden="true">→</span></a></p>}
       </div>
     </article>}
-    <StoryLinks locale={locale}/>
+    <StoryLinks {locale} slug={article.slug}/>
   </main>
   <Attribution />
   <script>
@@ -188,7 +195,7 @@ const schema = {
   article.has-short { max-width: none; display: grid; grid-template-columns: minmax(0,1fr) minmax(230px,.53fr); grid-template-areas: "title player" "copy player"; grid-template-rows: auto 1fr; align-items: start; column-gap: clamp(24px,6vw,64px); }
   .story-heading { grid-area: title; }
   .story-copy { grid-area: copy; }
-  h1 { margin-block: 18px 26px; font-size: clamp(2rem, 4.9vw, 3.8rem); line-height: 1.14; text-wrap: balance; overflow-wrap: anywhere; }
+  h1 { margin-block: 16px 0; font-size: clamp(2rem, 4.9vw, 3.8rem); line-height: 1.14; text-wrap: balance; overflow-wrap: anywhere; }
   p { margin-block: 0 1.05rem; font-size: 1.04rem; line-height: 1.85; }
   .back, .short a { color: #ebce86; text-decoration: underline; text-underline-offset: .2em; }
   .result { width: min(100%, 410px); margin: 28px auto; }

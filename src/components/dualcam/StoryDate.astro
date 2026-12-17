@@ -1,0 +1,9 @@
+---
+import {locales} from '../../lib/dualcam-showcase/locales.mjs';
+const {locale, date}=Astro.props;
+const published = new Intl.DateTimeFormat(locales[locale].format,{dateStyle:'long',timeZone:'UTC'}).format(new Date(date));
+---
+<div class="byline"><bdi>DualCam</bdi> <span aria-hidden="true">·</span> <time datetime={date}>{published}</time></div>
+<style>
+  .byline{display:flex;align-items:center;gap:.6em;flex-wrap:wrap;color:#bcc1c0;font-size:.88rem;line-height:1.6;margin-block:12px 18px}
+</style>

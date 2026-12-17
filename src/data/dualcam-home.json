@@ -1,0 +1,332 @@
+{
+  "zh": {
+    "nav": [
+      "拍摄教程",
+      "换布局",
+      "拍摄故事",
+      "常见问题"
+    ],
+    "top": "iPhone 前后双摄同录",
+    "title": [
+      "前摄是你。",
+      "后摄是世界。"
+    ],
+    "desc": "后摄拍眼前这一刻，前摄留住你的反应。用同一部 iPhone，把镜头两边的人录进同一条视频。",
+    "acts": [
+      "下载 DualCam",
+      "看看怎么拍",
+      "在 App Store 下载"
+    ],
+    "modes": [
+      "前后双摄",
+      "只看后摄"
+    ],
+    "foot": "AI 场景演示",
+    "play": "播放",
+    "pause": "暂停",
+    "next": "下一个故事",
+    "prev": "上一个故事",
+    "guide": "怎么录第一条双摄视频？",
+    "gdesc": "先试录几秒，再拍那个不能重来的瞬间。",
+    "more": "打开完整教程",
+    "proof": "原生测试界面 · AI 场景",
+    "edit": "只拍一次，换个角度再看。",
+    "editDesc": "普通双摄录像保留前、后两路原片后，可以回到作品库重新排版、换画幅或裁剪视频，再另存一份。",
+    "layouts": [
+      "画中画",
+      "上下分屏"
+    ],
+    "examples": [
+      "想看清现场，让自己的反应留在小窗。",
+      "两个人的表情一样重要，就让他们各占一半。"
+    ],
+    "try": "用同一段素材试试两种布局",
+    "tip": "对照与换布局为网页演示，使用同一组 AI 片段。",
+    "stories": [
+      {
+        "id": "zh",
+        "title": "爸，咱俩到底谁先歪的头？",
+        "line": "爸说我从小拍照就爱歪头。我说是他学我。数到三，回放见分晓。"
+      },
+      {
+        "id": "th",
+        "title": "分开逛的，怎么还撞衫了？",
+        "line": "我和妹妹想证明，只有妈才会给我俩买同款。我们分头逛了半天，约好数到三，一起放下纸袋。"
+      },
+      {
+        "id": "en",
+        "title": "谁输了，谁带它回家。",
+        "line": "放假前，我们抽签决定谁把宿舍的蕨带回家。看我俩的表情，就知道谁舍不得。"
+      }
+    ],
+    "steps": [
+      {
+        "title": "选「视频」，确认「同时拍」",
+        "short": "选同时拍",
+        "text": "允许相机和麦克风权限。把后摄对准主角，确认前摄小窗也在动。要换布局，点录像键右边的六个点。"
+      },
+      {
+        "title": "按一次红色录像键",
+        "short": "开始录像",
+        "text": "红色圆键变成方块，说明正在录制。想录全两个人的反应，就在动作开始前按下。结束时再按一次。"
+      },
+      {
+        "title": "回到作品库看一遍",
+        "short": "回看成片",
+        "text": "在作品库打开刚录好的视频，听听声音，看看小窗有没有挡住人脸。保留两路原片，之后还能换布局。"
+      }
+    ],
+    "faq": [
+      [
+        "我的 iPhone 能用前后双摄吗？",
+        "同录需要机型支持前后摄像头同时工作。安装后允许相机权限，在视频模式下确认两路画面。如果只看到一路，请先核对拍摄模式、权限和设备支持情况。"
+      ],
+      [
+        "我只想往相册里存一条视频，可以吗？",
+        "可以。普通双摄同拍可选择只把合成成片存进系统相册，也能同时存下前摄和后摄原片。App 里的作品库和系统相册分别管理。"
+      ],
+      [
+        "小窗挡脸了，录完能换位置吗？",
+        "如果作品里还保留前、后两路原片，可以重新排版再另存。只有一条合成视频时，无法恢复被小窗挡住的内容。"
+      ],
+      [
+        "录像和 Live Photo 是一回事吗？",
+        "双摄录像保存为视频。实况照片是另一种拍摄模式，保存和编辑方式不同。上面的拍后换布局示例针对普通双摄录像。"
+      ]
+    ],
+    "extra": [
+      "先后拍"
+    ],
+    "compare": "同一刻，两种视角",
+    "change": "换个故事",
+    "behind": "开发幕后",
+    "reveal": "更多功能与样片",
+    "live": "双摄实况照片",
+    "tales": "拍摄故事",
+    "show": "前后双摄拍摄示例",
+    "layout": "拍完换布局",
+    "faqTitle": "拍之前，你可能想问",
+    "end": "下一次，你也在画里。",
+    "windows": "小猫扒窗与彩色边框"
+  },
+  "en": {
+    "nav": [
+      "How to film",
+      "Layouts",
+      "Stories",
+      "FAQ"
+    ],
+    "top": "Front and back video on iPhone",
+    "title": [
+      "You, up front.",
+      "The world behind."
+    ],
+    "desc": "Film what’s in front of you and catch your own reaction at the same time. One iPhone, one video, both sides of the moment.",
+    "acts": [
+      "Get DualCam",
+      "See how it works",
+      "Download on the App Store"
+    ],
+    "modes": [
+      "Both cameras",
+      "Rear only"
+    ],
+    "foot": "AI scene demo",
+    "play": "Play",
+    "pause": "Pause",
+    "next": "Next story",
+    "prev": "Previous story",
+    "guide": "Your first dual camera video",
+    "gdesc": "Try a quick test before the moment you only get once.",
+    "more": "See the full guide",
+    "proof": "Test build · AI scene",
+    "edit": "One take. Two ways to tell it.",
+    "editDesc": "When you keep both original clips from a regular dual recording, you can change the layout, reframe or trim the video in your library and save a new copy.",
+    "layouts": [
+      "Picture in picture",
+      "Split screen"
+    ],
+    "examples": [
+      "Give the scene room and tuck your reaction in the corner.",
+      "When both faces matter, give each one half the frame."
+    ],
+    "try": "Try both layouts on the same take",
+    "tip": "These web previews use the same AI clips to compare cameras and layouts.",
+    "stories": [
+      {
+        "id": "zh",
+        "title": "Dad, who tilted first?",
+        "line": "Dad says I’ve tilted my head in every photo since I was little. I say he started it. Let’s check the replay."
+      },
+      {
+        "id": "th",
+        "title": "Two stalls. The same jacket.",
+        "line": "We split up at the market to prove we had different taste. Then we lowered the bags."
+      },
+      {
+        "id": "en",
+        "title": "Loser takes the fern.",
+        "line": "We drew straws to see who had to take our fern home for the holidays. Then we played it back. Turns out we both wanted it."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Choose Video and check Together",
+        "short": "Choose mode",
+        "text": "Allow camera and microphone access. Frame your subject and check that you move in the inset. Tap the six dots beside Record to change layouts."
+      },
+      {
+        "title": "Tap the red record button",
+        "short": "Record",
+        "text": "The circle turns into a square. Start just before the action, then tap again to stop."
+      },
+      {
+        "title": "Play it back in your library",
+        "short": "Play back",
+        "text": "Listen to the audio and check that both faces are visible. Keep both original clips to change layouts later."
+      }
+    ],
+    "faq": [
+      [
+        "Can my iPhone use both cameras?",
+        "Your device must support using the front and back cameras at once. Allow camera access, choose Video and check that both feeds are live. If only one shows, check the mode, permissions and hardware."
+      ],
+      [
+        "Can I save just one video to Photos?",
+        "Yes. For a regular dual recording, choose the combined video alone or save both originals as well. Your in-app library is separate from Apple Photos."
+      ],
+      [
+        "Can I fix an inset that covered a face?",
+        "Yes, if you still have both originals in your library. Change layouts and save a copy. A flattened video alone cannot recover what was behind the inset."
+      ],
+      [
+        "Is a Live Photo the same as a video?",
+        "No. Live Photos have a separate capture and save workflow. The layout example above uses regular dual video."
+      ]
+    ],
+    "extra": [
+      "Two shots"
+    ],
+    "compare": "The same instant, two views",
+    "change": "Another story",
+    "behind": "Behind the app",
+    "reveal": "More features and a sample film",
+    "live": "Dual-camera Live Photos",
+    "tales": "Stories",
+    "show": "Dual camera demo",
+    "layout": "Edit after filming",
+    "faqTitle": "Before you hit record",
+    "end": "Be in the next one.",
+    "windows": "Kittens and color borders"
+  },
+  "th": {
+    "nav": [
+      "วิธีถ่าย",
+      "เลย์เอาต์",
+      "เรื่องราว",
+      "คำถาม"
+    ],
+    "top": "ถ่ายวิดีโอสองกล้องบน iPhone",
+    "title": [
+      "กล้องหน้าเห็นคุณ",
+      "กล้องหลังเห็นโลก"
+    ],
+    "desc": "ใช้ iPhone เครื่องเดียวถ่ายสิ่งที่อยู่ตรงหน้า พร้อมเก็บสีหน้าของเราไว้ในวิดีโอเดียวกัน",
+    "acts": [
+      "ดาวน์โหลด DualCam",
+      "ดูวิธีใช้",
+      "ดาวน์โหลดจาก App Store"
+    ],
+    "modes": [
+      "ทั้งสองกล้อง",
+      "เฉพาะกล้องหลัง"
+    ],
+    "foot": "ฉากจำลองด้วย AI",
+    "play": "เล่น",
+    "pause": "หยุดชั่วคราว",
+    "next": "เรื่องถัดไป",
+    "prev": "เรื่องก่อนหน้า",
+    "guide": "ถ่ายสองกล้องครั้งแรก ทำยังไง?",
+    "gdesc": "ลองอัดสั้น ๆ ก่อนถึงช่วงเวลาสำคัญ",
+    "more": "ดูคู่มือฉบับเต็ม",
+    "proof": "หน้าจอรุ่นทดสอบ · ฉาก AI",
+    "edit": "ถ่ายแล้วก็เปลี่ยนเลย์เอาต์ได้",
+    "editDesc": "ถ้าถ่ายวิดีโอสองกล้องแบบปกติและเก็บคลิปต้นฉบับไว้ครบทั้งสองกล้อง ก็กลับมาเปลี่ยนเลย์เอาต์ ปรับกรอบ หรือตัดคลิป แล้วบันทึกเป็นสำเนาใหม่ได้",
+    "layouts": [
+      "ภาพซ้อนภาพ",
+      "แบ่งจอบนล่าง"
+    ],
+    "examples": [
+      "ให้ภาพตรงหน้าเป็นภาพหลัก แล้วเก็บสีหน้าตัวเองไว้ที่มุมจอ",
+      "อยากเห็นทั้งสองคนชัด ๆ ก็แบ่งให้คนละครึ่งจอ"
+    ],
+    "try": "ลองเปลี่ยนเลย์เอาต์ในคลิปเดียวกัน",
+    "tip": "ตัวอย่างบนเว็บใช้คลิป AI ชุดเดียวกันเพื่อเทียบมุมกล้องและเลย์เอาต์",
+    "stories": [
+      {
+        "id": "zh",
+        "title": "พ่อ ใครเอียงคอก่อนกันนะ?",
+        "line": "พ่อบอกว่าฉันเอียงคอตอนถ่ายรูปมาตั้งแต่เด็ก แต่ฉันว่าพ่อเริ่มก่อน ลองเปิดคลิปดูกัน"
+      },
+      {
+        "id": "th",
+        "title": "แยกกันไปช้อป ใจตรงกันซะงั้น!",
+        "line": "พี่กับน้องแยกกันเดินตลาด พอเอาถุงลงเท่านั้นแหละ… เสื้อเหมือนกันเป๊ะ!"
+      },
+      {
+        "id": "en",
+        "title": "ใครแพ้ เอาเฟิร์นกลับบ้าน",
+        "line": "เราจับไม้สั้นไม้ยาวกันว่าใครต้องเอาต้นเฟิร์นกลับบ้านช่วงปิดเทอม ลองดูสีหน้าเราสองคนสิ"
+      }
+    ],
+    "steps": [
+      {
+        "title": "เลือก “วิดีโอ” แล้วเช็กว่าเป็น Together",
+        "short": "เลือกโหมด",
+        "text": "เปิดสิทธิ์กล้องและไมค์ เล็งกล้องหลังไปที่คนที่ถ่าย เช็กภาพเราในหน้าต่างเล็ก แตะปุ่มหกจุดเพื่อจัดภาพ"
+      },
+      {
+        "title": "แตะปุ่มบันทึกสีแดง",
+        "short": "บันทึก",
+        "text": "วงกลมจะเปลี่ยนเป็นสี่เหลี่ยม เริ่มอัดก่อนถึงจังหวะสำคัญ แล้วแตะอีกครั้งเพื่อหยุด"
+      },
+      {
+        "title": "เปิดคลิปดูในคลังผลงาน",
+        "short": "ดูคลิป",
+        "text": "ลองฟังเสียงและดูว่าหน้าต่างเล็กบังหน้าใครไหม เก็บคลิปต้นฉบับไว้ทั้งสองกล้องเพื่อเปลี่ยนเลย์เอาต์ทีหลัง"
+      }
+    ],
+    "faq": [
+      [
+        "iPhone ของฉันถ่ายสองกล้องพร้อมกันได้ไหม?",
+        "iPhone บางรุ่นไม่รองรับการใช้กล้องหน้าและกล้องหลังพร้อมกัน ลองอนุญาตให้ใช้กล้อง เลือกโหมดวิดีโอ แล้วเช็กว่าภาพจากทั้งสองกล้องขยับได้"
+      ],
+      [
+        "บันทึกลงแอปรูปภาพแค่คลิปเดียวได้ไหม?",
+        "ได้ สำหรับวิดีโอสองกล้องแบบปกติ เลือกบันทึกแค่คลิปที่รวมแล้ว หรือจะเก็บคลิปต้นฉบับทั้งสองกล้องด้วยก็ได้ คลังในแอปแยกจากแอปรูปภาพ"
+      ],
+      [
+        "หน้าต่างเล็กบังหน้า แก้ทีหลังได้ไหม?",
+        "ถ้ายังมีคลิปต้นฉบับทั้งสองกล้อง ให้เปลี่ยนเลย์เอาต์แล้วบันทึกเป็นสำเนาใหม่ ถ้าเหลือแค่คลิปที่รวมแล้ว จะกู้ภาพส่วนที่ถูกบังไม่ได้"
+      ],
+      [
+        "Live Photo เหมือนวิดีโอไหม?",
+        "เป็นคนละโหมดกัน วิธีบันทึกต่างกัน ตัวอย่างการเปลี่ยนเลย์เอาต์ด้านบนใช้กับวิดีโอสองกล้องแบบปกติ"
+      ]
+    ],
+    "extra": [
+      "ถ่ายทีละช็อต"
+    ],
+    "compare": "จังหวะเดียวกัน สองมุมมอง",
+    "change": "เปลี่ยนเรื่อง",
+    "behind": "เบื้องหลังแอป",
+    "reveal": "ฟีเจอร์และคลิปเพิ่มเติม",
+    "live": "Live Photo จากกล้องคู่ (EN)",
+    "tales": "เรื่องราว",
+    "show": "ตัวอย่างการถ่ายสองกล้อง",
+    "layout": "แก้ไขหลังถ่าย",
+    "faqTitle": "ก่อนกดบันทึก",
+    "end": "ครั้งหน้า มีเราอยู่ในคลิปด้วย",
+    "windows": "ลูกแมวกับกรอบสี"
+  }
+}

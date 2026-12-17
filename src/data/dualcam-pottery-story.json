@@ -21,7 +21,9 @@
       "cta": "在 App Store 下载 DualCam",
       "note": "陶艺课是 AI 情境演绎。取景界面和分屏录像为 DualCam 原生模拟器演示，输入为场景素材。前后摄同时录像需兼容的 iPhone，部分布局选项需要 Pro。",
       "videoLanguage": "播放中文短片",
-      "videoNote": "中文字幕"
+      "videoNote": "中文字幕",
+      "stepsTitle": "上下分屏怎么拍，才不会切掉手指？",
+      "steps": "在「视频」里确认是「同时拍」，点录像键右边的六个点，选上下分屏。先看上半幅，碗沿和两只手都要离分界线有点距离。再看下半幅，抬一点手机，直到自己的下巴也入画。等朋友松手、碗又转了一圈再停。"
     },
     "en-US": {
       "title": "The bowl finally held its shape. I was grinning before I knew it.",
@@ -37,7 +39,9 @@
       "cta": "Download DualCam on the App Store",
       "note": "The pottery class is an AI-generated scene. The camera interface and split-screen video are from a native DualCam simulator demo using scene footage. Simultaneous capture requires a compatible iPhone. Some layouts require Pro.",
       "videoLanguage": "Play the English short",
-      "videoNote": "English short"
+      "videoNote": "English short",
+      "stepsTitle": "How do I keep the potter’s hands inside a split screen?",
+      "steps": "In Video, check that Together is selected. Tap the six dots beside Record and choose the top-and-bottom split. Leave a gap between the fingertips and the divider in the upper view. Raise the phone until your chin fits in the lower half too. Keep rolling for one turn after the hands lift away."
     },
     "th": {
       "title": "พอขอบถ้วยนิ่ง ฉันก็ยิ้มออกมาเลย",
@@ -53,7 +57,9 @@
       "cta": "ดาวน์โหลด DualCam บน App Store",
       "note": "ฉากเรียนปั้นดินสร้างด้วย AI ส่วนหน้าจอกล้องและวิดีโอแบบแบ่งจอเป็นการสาธิต DualCam บนเครื่องจำลองโดยใช้ภาพประกอบฉาก การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ บางรูปแบบต้องใช้ Pro",
       "videoLanguage": "เล่นคลิปภาษาไทย",
-      "videoNote": "คลิปภาษาไทย"
+      "videoNote": "คลิปภาษาไทย",
+      "stepsTitle": "แบ่งจอบนล่างยังไงให้เห็นปลายนิ้วครบ?",
+      "steps": "ในโหมดวิดีโอ เช็กว่าเลือก Together อยู่ แตะปุ่มหกจุดข้างปุ่มบันทึกแล้วเลือกแบ่งจอบนล่าง จัดภาพบนให้ปลายนิ้วกับขอบถ้วยห่างจากเส้นแบ่งนิดหนึ่ง ยกมือถือจนเห็นคางตัวเองในภาพล่างด้วย พอเพื่อนปล่อยมือ รอให้ถ้วยหมุนอีกหนึ่งรอบค่อยหยุดอัด"
     }
   },
   "preferHosted": true,

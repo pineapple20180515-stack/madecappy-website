@@ -22,7 +22,9 @@
         "后来发给新娘的是一张照片。她和爸爸在大画面里，角落里是我和朋友。当时我们都坐在她看不见的地方。现在她也能看见了。"
       ],
       "note": "照片中的婚礼和人物为 AI 情境演绎。相机画面和合成作品使用 DualCam 原生模拟器演示验证。",
-      "searchTitle": "婚礼入场怎么拍？用 DualCam 留下新娘和朋友的表情"
+      "searchTitle": "婚礼入场怎么拍？用 DualCam 留下新娘和朋友的表情",
+      "stepsTitle": "婚礼入场只想留一张合照，哪一拍先按？",
+      "steps": "在 DualCam 的「先后拍」里选照片。花门还空着时，先用前摄拍身边的人。保留第一拍，转向花道，等新娘和牵着她的人都走进后摄再拍第二张。检查小窗有没有遮住两人牵着的手。两张照片相隔几秒，所以能从容换方向。"
     },
     "th": {
       "title": "ฉันอยากเก็บทั้งตอนเจ้าสาวเดินเข้ามาและสีหน้าของเราไว้ในรูปเดียว",
@@ -38,7 +40,9 @@
         "คืนนั้นฉันส่งรูปเดียวให้เจ้าสาว ในภาพใหญ่มีเธอกับคุณพ่อ ส่วนตรงมุมคือเราสองคนที่นั่งอยู่ในจุดที่เธอมองไม่เห็น ตอนนี้เธอเห็นแล้ว"
       ],
       "note": "ฉากงานแต่งงานและบุคคลเป็นการจำลองด้วย AI หน้าจอกล้องและภาพที่รวมแล้วผ่านการตรวจสอบจากการสาธิตในโปรแกรมจำลองของแอป DualCam",
-      "searchTitle": "ถ่ายภาพตอนเจ้าสาวเดินเข้างานและสีหน้าของเพื่อนด้วย DualCam"
+      "searchTitle": "ถ่ายภาพตอนเจ้าสาวเดินเข้างานและสีหน้าของเพื่อนด้วย DualCam",
+      "stepsTitle": "นั่งอยู่กับที่ ถ่ายทั้งเพื่อนและเจ้าสาวให้อยู่ในรูปเดียวได้ยังไง?",
+      "steps": "เปิด DualCam เลือกถ่ายทีละช็อต ตั้งทั้งสองช็อตเป็นภาพนิ่ง ถ่ายเซลฟี่กับเพื่อนก่อนเจ้าสาวเดินเข้ามา เก็บภาพแรกไว้แล้วหันกล้องหลังไปทางซุ้ม รอให้เจ้าสาวกับคุณพ่อเข้ากรอบทั้งคู่ ค่อยกดอีกครั้ง เช็กว่ากรอบเล็กไม่บังมือที่จับกันอยู่"
     },
     "en-US": {
       "title": "I wanted the bride’s entrance and our reaction in one photo",
@@ -54,7 +58,9 @@
         "I sent the bride one picture later that night. She and her dad are in the big frame. In the corner are the two of us, sitting where she couldn’t see us. Now she can."
       ],
       "note": "The wedding and people are an AI-generated reenactment. The camera interface and combined photo were verified using a native DualCam simulator demonstration.",
-      "searchTitle": "How I photographed a wedding entrance and our reaction with DualCam"
+      "searchTitle": "How I photographed a wedding entrance and our reaction with DualCam",
+      "stepsTitle": "How do I get the guests and the bride into one photo from my seat?",
+      "steps": "Choose Sequential Capture in DualCam and use Photo for both shots. Take the selfie while the aisle is clear. Keep that first shot, switch to the rear camera, and wait until both people enter the frame. Check that the inset leaves their joined hands visible. The two shots can be seconds apart."
     }
   }
 }

@@ -21,7 +21,9 @@
       "cta": "在 App Store 下载 DualCam",
       "note": "夜市场景为 AI 情境演绎。取景界面和双摄合成来自 DualCam 原生模拟器演示，输入为场景素材。前后摄同录需兼容的 iPhone。",
       "videoLanguage": "播放中文短片",
-      "videoNote": ""
+      "videoNote": "",
+      "stepsTitle": "夜市光线杂，怎么让两张脸都看得清？",
+      "steps": "先看前摄小窗。如果自己只剩一个黑影，往摊位灯照得到的地方挪半步。再用后摄框进朋友的脸和手，让小窗避开她把竹签举起来的路线。第一口之前就开录，把她转头看我的那一秒也留下。"
     },
     "en-US": {
       "title": "I filmed her first bite. The front camera caught me laughing.",
@@ -37,7 +39,9 @@
       "cta": "Download DualCam on the App Store",
       "note": "The night-market scene is AI-generated. The camera interface and two-camera output are from a native DualCam simulator demo using scene footage. Simultaneous capture requires a compatible iPhone.",
       "videoLanguage": "Play the English Short",
-      "videoNote": ""
+      "videoNote": "",
+      "stepsTitle": "How can I light both faces at a night market?",
+      "steps": "Check the selfie inset first. If you’re a silhouette, move a step toward the stall light. Frame your friend and the skewer with the rear camera. Keep the inset out of the path from plate to mouth. Start before the bite and wait for the look back at you."
     },
     "th": {
       "title": "ฉันถ่ายเพื่อนชิมคำแรก แล้วกล้องหน้าก็จับตอนฉันหลุดขำ",
@@ -53,7 +57,9 @@
       "cta": "ดาวน์โหลด DualCam บน App Store",
       "note": "ฉากตลาดกลางคืนสร้างด้วย AI ส่วนหน้าจอกล้องและวิดีโอจากสองกล้องมาจากการสาธิต DualCam บนเครื่องจำลองโดยใช้ภาพประกอบฉาก การถ่ายพร้อมกันต้องใช้ iPhone รุ่นที่รองรับ",
       "videoLanguage": "เล่นคลิปภาษาไทย",
-      "videoNote": ""
+      "videoNote": "",
+      "stepsTitle": "ถ่ายตลาดกลางคืนยังไงให้เห็นหน้าทั้งสองคน?",
+      "steps": "ดูหน้าตัวเองในกรอบเล็กก่อน ถ้ามืดไป ลองขยับเข้าใกล้ไฟหน้าร้านอีกนิด ให้กล้องหลังเห็นทั้งหน้าเพื่อนและมือที่ถือไม้เสียบ เลื่อนกรอบเล็กให้พ้นทางตอนยกของกินขึ้นมา กดอัดก่อนคำแรกแล้วรอจนเพื่อนหันมามองเรา"
     }
   },
   "shorts": {

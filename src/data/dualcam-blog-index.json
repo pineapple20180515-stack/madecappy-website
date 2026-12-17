@@ -15,15 +15,21 @@
       "items": [
         {
           "id": "compatible-iphone",
-          "label": "我的 iPhone 能同时开前后摄像头吗？"
+          "label": "我的 iPhone 能同时开前后摄像头吗？",
+          "answer": "安装 DualCam 需要 iOS 15 或更高版本，前后同录还要看机型。允许相机和麦克风权限，选「视频」和「同时拍」，对着前摄挥挥手，再把后摄对准移动的人。试录几秒，回看两边是不是都在动、声音是否清楚。",
+          "more": "查看设备与拍摄条件"
         },
         {
           "id": "iphone-dual-capture",
-          "label": "iPhone 18 Pro 已经能双摄，什么时候用 DualCam？"
+          "label": "iPhone 18 Pro 已经能双摄，什么时候用 DualCam？",
+          "answer": "在 iPhone 18 Pro 上，想用一条视频同时留下眼前的画面和自己，系统相机就能做到。想先自拍、再转身拍风景，选 DualCam 的「先后拍」。想让两个人各占一半，可以选分屏。",
+          "more": "看 iPhone 双摄功能对比"
         },
         {
           "id": "edit-two-shots",
-          "label": "先后拍的视频，保存后还能剪短或重新构图吗？"
+          "label": "前摄小窗挡住了人，录完还能挪位置吗？",
+          "answer": "可以，前提是作品里还保留着前后摄两路原片。从 DualCam 2.6 起，普通双摄录像可以在作品库里换布局、裁剪，再另存一份。只剩一条合成视频时，被小窗挡住的部分就找不回来了。",
+          "more": "看同拍和先后拍的编辑区别"
         }
       ]
     }
@@ -50,7 +56,33 @@
     "live": "Dual-camera Live Photos",
     "pip": "Picture-in-picture video",
     "split": "Top-bottom split",
-    "more": "More shooting stories"
+    "more": "More shooting stories",
+    "faq": {
+      "heading": "Common questions about using both iPhone cameras",
+      "items": [
+        {
+          "id": "compatible-iphone",
+          "label": "Can my iPhone use the front and back cameras at once?",
+          "answer": "DualCam requires iOS 15 or later. Simultaneous capture also depends on the camera hardware. Allow camera and microphone access, then choose Video and check that Together is selected. Record a quick wave with something moving behind the phone. Play it back to check both views and the audio.",
+          "href": "/dualcam/en/guides/record-front-back/",
+          "more": "Check the recording steps"
+        },
+        {
+          "id": "iphone-dual-capture",
+          "label": "When would I use DualCam if my iPhone has Dual Capture?",
+          "answer": "The built-in Camera on supported iPhones can record the scene and your reaction together. Try DualCam for a split screen with equal space for both views, or use Sequential Capture when you want a selfie first and the view a few seconds later.",
+          "href": "/dualcam/en/releases/2.4/#demo",
+          "more": "Try Sequential Capture"
+        },
+        {
+          "id": "edit-two-shots",
+          "label": "Can I move the selfie window after recording?",
+          "answer": "Yes, if you kept both camera originals. In DualCam 2.6, open a regular dual-camera recording in the library, change the layout or trim the clip, then save a new copy. A single merged video cannot reveal what was behind the inset.",
+          "href": "/dualcam/en/#edit",
+          "more": "Try both layouts"
+        }
+      ]
+    }
   },
   "th": {
     "heading": "วิธีถ่ายกล้องคู่บน iPhone และเรื่องราวจากสองมุมกล้อง",
@@ -68,15 +100,21 @@
       "items": [
         {
           "id": "compatible-iphone",
-          "label": "iPhone ของฉันเปิดกล้องหน้าและกล้องหลังพร้อมกันได้ไหม?"
+          "label": "iPhone ของฉันเปิดกล้องหน้าและกล้องหลังพร้อมกันได้ไหม?",
+          "answer": "ติดตั้ง DualCam ได้ตั้งแต่ iOS 15 ขึ้นไป แต่การถ่ายพร้อมกันขึ้นอยู่กับรุ่นของ iPhone ด้วย อนุญาตให้ใช้กล้องและไมค์ เลือกวิดีโอแล้วเช็กว่าเป็น Together ลองโบกมือให้กล้องหน้าขณะที่กล้องหลังถ่ายสิ่งที่กำลังเคลื่อนไหว อัดสั้น ๆ แล้วเปิดดูว่าภาพทั้งสองมุมขยับและมีเสียงไหม",
+          "more": "ดูเงื่อนไขของรุ่นที่รองรับ"
         },
         {
           "id": "iphone-dual-capture",
-          "label": "ถ้า iPhone 18 Pro ถ่ายสองกล้องได้อยู่แล้ว ควรใช้ DualCam ตอนไหน?"
+          "label": "ถ้า iPhone 18 Pro ถ่ายสองกล้องได้อยู่แล้ว ควรใช้ DualCam ตอนไหน?",
+          "answer": "ถ้าใช้ iPhone 18 Pro แล้วอยากเก็บภาพตรงหน้ากับตัวเองในคลิปเดียว ใช้กล้องที่มากับเครื่องได้เลย ถ้าอยากแบ่งจอให้ทั้งสองมุมมีพื้นที่เท่ากัน หรือเซลฟี่ก่อนแล้วค่อยหันไปถ่ายวิวอีกช็อต ลองใช้ DualCam",
+          "more": "เปรียบเทียบวิธีถ่ายสองกล้อง"
         },
         {
           "id": "edit-two-shots",
-          "label": "ถ่ายทีละช็อตแล้ว จะตัดคลิปหรือจัดเฟรมใหม่หลังบันทึกได้ไหม?"
+          "label": "ถ้ากรอบเซลฟี่บังหน้าเพื่อน อัดเสร็จแล้วย้ายกรอบได้ไหม?",
+          "answer": "ได้ ถ้ายังเก็บคลิปต้นฉบับจากกล้องทั้งสองไว้ ใน DualCam 2.6 เปิดวิดีโอที่ถ่ายสองกล้องพร้อมกันในคลังผลงาน เปลี่ยนเลย์เอาต์หรือตัดคลิป แล้วบันทึกเป็นสำเนาใหม่ ถ้าเหลือแค่คลิปที่รวมภาพแล้ว จะกู้ส่วนที่ถูกกรอบบังกลับมาไม่ได้",
+          "more": "ดูวิธีแก้ไขหลังถ่าย"
         }
       ]
     }

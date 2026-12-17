@@ -1,0 +1,126 @@
+---
+import words from '../../data/dualcam-home.json';
+const { code, guideHome, legacyHome } = Astro.props;
+const t = words[code as keyof typeof words];
+const base = '/dualcam/media/two-views/';
+const store = 'https://apps.apple.com/app/id6774681432';
+const index = t.stories.findIndex(item => item.id === code);
+const current = t.stories[index];
+const previous = t.stories[(index + 2) % 3];
+const next = t.stories[(index + 1) % 3];
+const live = code === 'zh' ? '/dualcam/blog/' : '/dualcam/en/blog/';
+---
+<div class="dc" data-experience data-base={base} data-scenes={JSON.stringify(t.stories)} data-index={index}
+     data-play-label={t.play} data-pause-label={t.pause}>
+  <section class="dc-hero" aria-labelledby="hero-title">
+    <div class="frame dc-grid">
+      <div class="dc-copy">
+        <p class="dc-label"><svg width="22" height="20" viewBox="0 0 24 20" fill="none" aria-hidden="true"><rect x="1" y="1" width="22" height="18" rx="4" stroke="currentColor" stroke-width="2"/><rect x="5" y="5" width="6" height="8" rx="1.5" fill="currentColor"/></svg>{t.top}</p>
+        <h1 id="hero-title"><span>{t.title[0]}</span><span>{t.title[1]}</span></h1>
+        <p class="dc-lead">{t.desc}</p>
+        <div class="dc-actions">
+          <a class="dc-cta" data-store-link data-placement="hero" href={store}>{t.acts[0]} <span aria-hidden="true">↗</span></a>
+          <a class="dc-cta secondary" href="#guide">{t.acts[1]} <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="dc-deck" aria-label={t.show}>
+        <div class="dc-stack">
+          <button type="button" class="back-card before" data-shift="-1" aria-label={t.prev}><img src={base+previous.id+'.jpg'} width="432" height="768" alt=""/></button>
+          <div class="dc-screen dc-focus">
+            <video data-reel="pair" data-demo-id="dualcam-hero" aria-label={current.title} src={base+code+'-pair.mp4'} poster={base+code+'-pair.jpg'} muted playsinline loop preload="none"></video>
+            <span class="dc-note">{t.foot}</span>
+            <button type="button" class="dc-pause" aria-label={t.play}></button>
+          </div>
+          <button type="button" class="back-card after" data-shift="1" aria-label={t.next}><img src={base+next.id+'.jpg'} width="432" height="768" alt=""/></button>
+        </div>
+        <div class="dc-row">
+          <button type="button" data-shift="-1" class="dc-arrow" aria-label={t.prev}>‹</button>
+          <div class="dc-tabs" role="group" aria-label={t.compare}>
+            <button type="button" data-camera="rear" aria-pressed="false">{t.modes[1]}</button>
+            <button type="button" data-camera="dual" aria-pressed="true">{t.modes[0]}</button>
+          </div>
+          <button type="button" data-shift="1" class="dc-arrow" aria-label={t.next}>›</button>
+        </div>
+        <figcaption aria-live="polite"><a href="#story-compare"><span data-caption>{current.title}</span> <span aria-hidden="true">↓</span></a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="guide" class="dc-band dc-soft" aria-labelledby="dc-guide-title">
+    <div class="frame dc-guide">
+      <div class="dc-info">
+        <p class="dc-label">{t.nav[0]}</p>
+        <h2 id="dc-guide-title">{t.guide}</h2>
+        <p class="dc-lead">{t.gdesc}</p>
+        <ol class="dc-steps">
+          {t.steps.map((step,i)=><li>
+            <button type="button" data-step={i} aria-expanded={i===0?'true':'false'} aria-controls={'step-text-'+i} aria-label={step.title}>
+              <b aria-hidden="true">0{i+1}</b><span class="long">{step.title}</span><span class="short">{step.short}</span>
+            </button>
+            <p id={'step-text-'+i}><strong>{step.title} </strong>{step.text}</p>
+          </li>)}
+        </ol>
+        <a class="dc-go" href={guideHome+'record-front-back/'}>{t.more} ↗</a>
+      </div>
+      <figure class="dc-guide-figure">
+        <div class="dc-shot" data-shot="0">
+          <video data-reel="ready" data-demo-id="dualcam-ready" muted playsinline loop preload="none" src={base+code+'-ready.mp4'} poster={base+code+'-ready.jpg'} aria-label={t.steps[0].title}></video>
+          <button type="button" class="dc-pause top-control" aria-label={t.play}></button>
+        </div>
+        <div class="dc-shot" data-shot="1" hidden><img src={base+code+'-record.jpg'} alt={t.steps[1].title} width="540" height="960" loading="eager" fetchpriority="low"/></div>
+        <div class="dc-shot dc-screen" data-shot="2" hidden>
+          <video data-reel="pair" data-demo-id="dualcam-result" preload="none" playsinline muted loop src={base+code+'-pair.mp4'} poster={base+code+'-pair.jpg'} aria-label={t.steps[2].title}></video>
+          <button type="button" class="dc-pause" aria-label={t.play}></button>
+        </div>
+        <figcaption>{t.proof}</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="story-compare" class="dc-dark dc-band" aria-labelledby="dc-story-title">
+    <div class="frame dc-compare">
+      <div class="dc-copy">
+        <p class="dc-label">{t.compare}</p>
+        <h2 id="dc-story-title" data-caption>{current.title}</h2>
+        <p class="dc-lead" data-story-line>{current.line}</p>
+        <div class="dc-actions">
+          <button type="button" data-shift="1" class="dc-cta">{t.change} <span aria-hidden="true">→</span></button>
+          <a href="#ideas" class="dc-go">{t.tales} ↓</a>
+        </div>
+      </div>
+      <figure>
+        <div class="dc-two">
+          <video data-reel="pair" data-demo-id="dualcam-comparison" src={base+code+'-pair.mp4'} poster={base+code+'-pair.jpg'} muted playsinline loop preload="none" aria-label={t.compare}></video>
+          <button type="button" class="dc-pause" aria-label={t.play}></button>
+        </div>
+        <!-- The left half of every pair is the composite with the front inset. -->
+        <figcaption><span>{t.modes[0]}</span><span>{t.modes[1]}</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="frame dc-band dc-edit" id="edit" aria-labelledby="dc-edit-title">
+    <div class="dc-info">
+      <p class="dc-label">DualCam 2.6 · {t.layout}</p>
+      <h2 id="dc-edit-title">{t.edit}</h2>
+      <p class="dc-lead">{t.editDesc}</p>
+      <div class="dc-tabs" role="group" aria-label={t.try}>
+        {t.layouts.map((s,i)=><button type="button" data-layout-choice={i} aria-pressed={i===0?'true':'false'}>{s}</button>)}
+      </div>
+      <p class="dc-hint" aria-live="polite">{t.examples.map((s,i)=><span hidden={i!==0}>{s}</span>)}</p>
+      <a class="dc-go" href={guideHome+'choose-a-layout/'}>{t.nav[1]} ↗</a>
+    </div>
+    <figure class="dc-edit-figure">
+      <div class="dc-screen dc-layout">
+        <video data-reel="layout" data-demo-id="dualcam-reframe" muted playsinline loop preload="none" src={base+code+'-layout.mp4'} poster={base+code+'-layout.jpg'} aria-label={t.try}></video>
+        <button type="button" class="dc-pause" aria-label={t.play}></button>
+      </div>
+      <figcaption>{t.tip}</figcaption>
+    </figure>
+    <div class="dc-related">
+      <a href={legacyHome+'releases/2.4/#demo'}>{t.extra[0]} ↗</a>
+      <a href={live+'dual-camera-live-photo/'}>{t.live} ↗</a>
+      <a href="#film">{t.reveal} ↓</a>
+    </div>
+  </section>
+</div>
+<script>
+  import '../../lib/dualcam-showcase/experience.js';
+</script>

@@ -1,4 +1,6 @@
 ---
+import Attribution from './Attribution.astro';
+import { storyTopics } from '../../lib/dualcam-topics.mjs';
 import indexCopy from '../../data/dualcam-blog-index.json';
 import { release24Path } from '../../lib/dualcam-release-24.mjs';
 import stories from '../../data/dualcam-christmas-story.json';
@@ -8,6 +10,7 @@ import { christmasStoryDate, christmasStoryCover, christmasStoryPath } from '../
 import { defaultLocale, locales, showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
 import { release24Editorial } from '../../data/dualcam-24-editorial.mjs';
 import '../../styles/dualcam-marketing.css';
+import '../../styles/dualcam-blog.css';
 
 interface Props { locale: keyof typeof stories; }
 const { locale } = Astro.props;
@@ -19,27 +22,6 @@ const languageLabel = release24Editorial[locale].language;
 const absoluteBlogPath = (code: string) => new URL(dualcamBlogPath(code), Astro.site).href;
 const formatDate = new Intl.DateTimeFormat(language.format, { dateStyle: 'medium', timeZone: 'UTC' });
 
-const techniques = {
-  'around-the-corner': copy.pip,
-  'reeds-and-heron': copy.pip,
-  'first-pan-flip': copy.pip,
-  'handmade-gift-reveal': copy.pip,
-  'first-name-at-home': copy.pip,
-  'birthday-wish': copy.pip,
-  'flowers-for-dad': copy.pip,
-  'concert-reaction': copy.pip,
-  'first-skate-off-the-rail': copy.pip,
-  'selfie-window-kittens-and-colors': copy.pip,
-  'fathers-day-wat-arun': copy.pip,
-  'first-pottery-bowl': copy.split,
-  'night-market-first-bite': copy.pip,
-  'summit-clouds-and-selfie': copy.sequential,
-  'marathon-finish-line-reaction': copy.pip,
-  'dualcam-cat-giveaway': copy.pip,
-  'dual-camera-live-photo': copy.live,
-  'wedding-aisle-reaction': copy.sequential,
-};
-
 const cards = sceneArticles.flatMap(entry => {
   if (entry.series && !Object.hasOwn(entry.translations, locale)) return [];
   const code = sceneLocale(entry, locale);
@@ -47,7 +29,7 @@ const cards = sceneArticles.flatMap(entry => {
   if (!content) return [];
   return [{
     code, title: content.title, description: content.description, date: entry.date,
-    cover: content.cover ?? entry.cover, href: scenePath(code, entry.slug), technique: techniques[entry.slug],
+    cover: content.cover ?? entry.cover, href: scenePath(code, entry.slug), technique: copy[storyTopics[entry.slug]?.[0]],
     preserveFrame: Boolean(entry.mp4),
   }];
 });
@@ -58,6 +40,18 @@ cards.push({
 });
 cards.sort((a, b) => b.date.localeCompare(a.date));
 const [latest, ...archive] = cards;
+const canonical = absoluteBlogPath(locale);
+const sharingImage = new URL(latest.cover, Astro.site).href;
+const collection = {
+  '@context':'https://schema.org', '@type':'CollectionPage', url:canonical,
+  name:copy.heading, description:copy.intro, inLanguage:locale, image:sharingImage,
+  mainEntity:{
+    '@type':'ItemList', numberOfItems:cards.length,
+    itemListElement:cards.map((card,i)=>({
+      '@type':'ListItem', position:i+1, name:card.title, url:new URL(card.href,Astro.site).href,
+    })),
+  },
+};
 const guideLanguage = language.legacy;
 const guideLocale = { en: 'en-US', zh: 'zh-Hans', th: 'th' }[guideLanguage];
 const liveArticle = sceneArticles.find(entry => entry.slug === 'dual-camera-live-photo');
@@ -77,7 +71,14 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={copy.intro} />
-  <link rel="canonical" href={absoluteBlogPath(locale)} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={copy.intro} />
+  <meta property="og:image" content={sharingImage} />
+  <meta property="og:url" content={canonical} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" set:html={JSON.stringify(collection).replace(/</g,'\\u003c')} />
   {Object.keys(locales).map(code => <link rel="alternate" hreflang={code} href={absoluteBlogPath(code)}/>)}
   <link rel="alternate" hreflang="x-default" href={absoluteBlogPath(defaultLocale)} />
   <link rel="icon" href="/dualcam/icon.png" />
@@ -97,7 +98,7 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
     </div>
   </header>
   <main class="wrap index">
-    <h1>{copy.heading}</h1>
+    <h1>{locale==='zh-Hans' ? <><span>iPhone 前后双摄</span><wbr/><span>拍摄指南与场景故事</span></> : copy.heading}</h1>
     <p class="intro-copy">{copy.intro}</p>
     <nav class="techniques" aria-labelledby="choose">
       <h2 id="choose">{copy.choose}</h2>
@@ -115,10 +116,14 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         </div>
       </a>
     </article>
-    {faq && <nav class="questions" aria-labelledby="questions-heading">
+    {faq && <section class="questions" aria-labelledby="questions-heading">
       <h2 id="questions-heading">{faq.heading}</h2>
-      <ul>{faq.items.map(item => <li><a href={scenePath(locale, 'fathers-day-wat-arun') + '#' + item.id}>{item.label}</a></li>)}</ul>
-    </nav>}
+      {faq.items.map((item,i) => <details open={i===0} id={item.id}>
+        <summary>{item.label}</summary>
+        <p>{item.answer}</p>
+        <a href={'href' in item ? item.href : scenePath(locale,'fathers-day-wat-arun')+'#'+item.id}>{item.more} <span aria-hidden="true">→</span></a>
+      </details>)}
+    </section>}
     <section class="archive" aria-labelledby="archive-title">
       <h2 id="archive-title">{copy.more}</h2>
       <div class="grid">{archive.map(card => <article>
@@ -132,12 +137,17 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         </a>
       </article>)}</div>
     </section>
+    <div class="blog-download">
+      <a class="button primary" data-store-link data-placement="blog-index" href="https://apps.apple.com/app/id6774681432">{stories[locale].store} <span aria-hidden="true">↗</span></a>
+    </div>
   </main>
+  <Attribution/>
 </body>
 </html>
 <style>
   .index { max-width: 1060px; padding-block: clamp(30px,5vw,64px) 72px; }
   h1 { max-width: 22em; font-size: clamp(2rem,4.6vw,3.45rem); line-height: 1.2; margin-bottom: 14px; }
+  @media(min-width:350px) { h1 span { display:inline-block; } }
   .intro-copy { max-width: 74ch; font-size: 1.06rem; line-height: 1.7; color: #c2c5bd; }
   .techniques { margin: 26px 0; }
   .techniques h2 { font-size: 1.02rem; letter-spacing: 0; margin-bottom: 9px; }
@@ -158,9 +168,13 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   .summary { color:#c1c7bd; line-height:1.65; }
   .questions { margin-top: 30px; }
   .questions h2 { font-size: 1.35rem; }
-  .questions ul { list-style: none; padding: 0; margin: 8px 0 0; }
-  .questions li { border-bottom: 1px solid #343b32; }
-  .questions a { display: block; padding-block: 12px; color: #ebce86; text-decoration: underline; text-underline-offset: .2em; }
+  .questions details { border-bottom:1px solid #343b32; padding:2px 0; }
+  .questions summary { cursor:pointer; padding-block:13px; font-weight:600; line-height:1.55; }
+  .questions summary::after { top:50%;transform:translateY(-50%) }
+  .questions p { max-width:74ch; margin:0; color:#c8cbc4; line-height:1.75; }
+  .questions a { display:block; width:fit-content; padding-block:12px; color:#ebce86; text-decoration:underline; text-underline-offset:.2em; }
+  .blog-download { text-align:center; padding-top:32px; }
+  .blog-download a { white-space:normal; height:auto; }
   .archive { margin-top:36px; }
   .archive > h2 { font-size:1.45rem; margin-bottom:14px; }
   .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px; }

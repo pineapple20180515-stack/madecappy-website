@@ -1,0 +1,22 @@
+---
+import ShowcaseDevices from './ShowcaseDevices.astro';
+const {locale, deviceWords, copy, home, d, guideHome, legacyHome, legacyLanguage}=Astro.props;
+---
+  <section class="guides frame" id="guides" aria-labelledby="guides-heading">
+    <div class="section-intro"><div><p class="section-index" data-editorial="guidesLabel">{copy.editorial.guidesLabel}</p><h2 id="guides-heading" data-editorial="guidesTitle">{copy.editorial.guidesTitle}</h2></div></div>
+    <div class="guide-list">
+      <a data-guide="record" href={guideHome+"record-front-back/"} hreflang={legacyLanguage} target="_blank" rel="noreferrer"><span data-editorial="guideRecord">{copy.editorial.guideRecord}</span><span aria-hidden="true">↗</span></a>
+      <a data-guide="layout" href={guideHome+"choose-a-layout/"} hreflang={legacyLanguage} target="_blank" rel="noreferrer"><span data-editorial="guideLayouts">{copy.editorial.guideLayouts}</span><span aria-hidden="true">↗</span></a>
+      <a data-guide="duo" href={legacyHome+"iphone-duo/"} hreflang={legacyLanguage} target="_blank" rel="noreferrer"><span data-editorial="guideDuo">{copy.editorial.guideDuo}</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="compatibility">
+    {home && <ShowcaseDevices {locale} {deviceWords} {copy} {home} {d}/>}
+    <div class="faq" id="faq">
+      {home ? <h3>{home.faqTitle}</h3> : <h3 data-editorial="faqTitle">{copy.editorial.faqTitle}</h3>}
+      {home && home.faq.map(([q,a],i)=><details open={i===0}><summary>{q}</summary><p>{a}</p></details>)}
+      {!home && <details><summary data-editorial="faqDevices">{copy.editorial.faqDevices}</summary><p data-editorial="faqDevicesAnswer">{copy.editorial.faqDevicesAnswer}</p></details>}
+      <details><summary data-editorial="faqPrivacy">{copy.editorial.faqPrivacy}</summary><p data-editorial="faqPrivacyAnswer">{copy.editorial.faqPrivacyAnswer}</p></details>
+      <details><summary data-editorial="faqPro">{copy.editorial.faqPro}</summary><p data-editorial="faqProAnswer">{copy.editorial.faqProAnswer}</p></details>
+    </div>
+    </div>
+  </section>

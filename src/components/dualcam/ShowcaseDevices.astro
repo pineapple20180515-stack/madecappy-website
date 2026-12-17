@@ -1,0 +1,37 @@
+---
+import { release24Media } from '../../lib/dualcam-release-24.mjs';
+const {locale, deviceWords, copy, home, d}=Astro.props;
+---
+    <figure class="optics" aria-labelledby="scene-title">
+      <div id="device-controls" class="view-controls device-controls" role="group" aria-label={deviceWords[0]}>
+        <button type="button" data-device="all" aria-pressed="true" disabled>{deviceWords[0]}</button>
+        <button type="button" data-device="iphone" aria-pressed="false" disabled>iPhone</button>
+        <button type="button" data-device="ipad" aria-pressed="false" disabled>iPad</button>
+        <button type="button" data-device="duo" aria-pressed="false" disabled>iPhone Duo</button>
+      </div>
+      <div class="stage lineup-stage" id="phone-stage" data-screen={home ? `/dualcam/media/two-views/${d.code}.jpg` : undefined} data-media={`${release24Media}demo/${locale}/`} data-device="all" aria-labelledby="scene-title">
+        <div id="phone-render"><picture>
+          <source media="(max-width: 650px)" srcset="/dualcam/showcase/device-lineup-mobile.webp" width="537" height="403"/>
+          <img src="/dualcam/showcase/device-lineup.webp" width="1440" height="612" alt="" loading={home ? "lazy" : "eager"} fetchpriority={home ? "auto" : "high"}/>
+        </picture></div>
+        <p id="scene-title" class="sr-only">iPhone, iPad, iPhone Duo</p>
+        <p class="lineup-illustration">{deviceWords[3]}</p>
+        <p class="scene-hint" id="scene-hint" data-text="sceneHint" hidden>{copy.ui.sceneHint}</p>
+      </div>
+      <figcaption class="figure-controls lineup-controls">
+        <div id="device-options" class="lineup-options" hidden>
+          <div class="view-controls" id="view-controls" role="group" aria-label={copy.ui.controls}>
+            <button type="button" data-view="orbit" aria-pressed="false" data-text="orbit">{copy.ui.orbit}</button>
+            <button type="button" data-view="front" aria-pressed="true" data-text="front">{copy.ui.front}</button>
+            <button type="button" data-view="rear" aria-pressed="false" data-text="rear">{copy.ui.rear}</button>
+            <button type="button" data-view="explode" aria-pressed="false" data-text="explode">{copy.ui.explode}</button>
+          </div>
+          <button class="device-fold" id="device-fold" type="button" aria-pressed="false" hidden>{deviceWords[1]}</button>
+          <div class="finish-controls" id="finish-controls" hidden>
+            <button type="button" data-finish="silver" aria-pressed="false" aria-label={copy.ui.silver}><span class="swatch silver" aria-hidden="true"></span><span data-text="silver">{copy.ui.silver}</span></button>
+            <button type="button" data-finish="red" aria-pressed="true" aria-label={copy.ui.red}><span class="swatch red" aria-hidden="true"></span><span data-text="red">{copy.ui.red}</span></button>
+          </div>
+        </div>
+        <span class="sr-only" id="view-state" role="status"></span>
+      </figcaption>
+    </figure>

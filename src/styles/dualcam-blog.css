@@ -1,0 +1,17 @@
+/* Language switchers share the marketing stylesheet with FAQ accordions. */
+.site-header details.language-menu{border:0}
+.site-header .language-menu>summary{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:8px 4px;min-height:44px;font-size:.95rem;
+}
+.site-header .language-menu>summary::after{
+  content:'';position:static;display:block;width:7px;height:7px;
+  border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)
+}
+.site-header .language-menu[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.site-header .language-menu .languages{max-height:75vh;overflow-y:auto;overscroll-behavior:contain}
+html[lang="th"] main.wrap :is(h1,h2,h3){line-height:1.42;letter-spacing:normal}
+@media(max-width:580px){
+  html[lang="th"] .wrap.index h1{font-size:clamp(1.6rem,7.3vw,2rem)}
+  html[lang="en-US"] .wrap.index h1,html[lang="en-GB"] .wrap.index h1{font-size:clamp(1.55rem,7.6vw,2rem)}
+}

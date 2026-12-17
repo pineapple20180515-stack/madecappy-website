@@ -1,13 +1,29 @@
 ---
 import { discover } from '../../lib/dualcam-discovery.mjs';
-const {locale}=Astro.props;
+import { sceneArticles, scenePath } from '../../lib/dualcam-scenes.mjs';
+import { release24Path } from '../../lib/dualcam-release-24.mjs';
+import { showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
+import { storyTopics } from '../../lib/dualcam-topics.mjs';
+import indexCopy from '../../data/dualcam-blog-index.json';
+const {locale, slug}=Astro.props;
 const d=discover[locale];
+const [mode, nextSlug] = storyTopics[slug] ?? [];
+const related = sceneArticles.find(entry => entry.slug === nextSlug)?.translations?.[locale];
+const copy = indexCopy[locale === 'en-GB' ? 'en-US' : locale];
+const primary = mode === 'sequential' ? [release24Path(locale)+'#demo', copy.sequential]
+  : !d ? null
+  : mode === 'live' ? [showcasePath(locale)+'#faq',copy.faq.heading]
+  : mode === 'split' || slug==='selfie-window-kittens-and-colors'
+    ? ['/dualcam/'+d.code+'/guides/choose-a-layout/', d.layout]
+    : mode === 'pip' ? ['/dualcam/'+d.code+'/guides/record-front-back/', d.record] : null;
 ---
-{d && <aside class="shot-links"><h2>{d.how}</h2><p>{d.why}</p>
-<a href={'/dualcam/'+d.code+'/guides/record-front-back/'}>{d.record} <span aria-hidden="true">→</span></a>
-<a href={'/dualcam/'+d.code+'/guides/choose-a-layout/'}>{d.layout} <span aria-hidden="true">→</span></a></aside>}
+{(primary || related) && <aside class="shot-links">
+  <h2>{related ? copy.more : copy.choose}</h2>
+  {primary && <a href={primary[0]}>{primary[1]} <span aria-hidden="true">→</span></a>}
+  {related && <a href={scenePath(locale,nextSlug)}>{related.title} <span aria-hidden="true">→</span></a>}
+</aside>}
 <style>
-.shot-links{border-block:1px solid currentColor;border-color:#ffffff30;margin:36px auto 0;max-width:1000px;padding:26px 0;color:#efeee3;text-align:start}
-.shot-links h2{font-size:1.35rem;margin:0}.shot-links p{line-height:1.72;max-width:63ch;color:#c4c6ca;margin:10px 0}
+.shot-links{border-block:1px solid #ffffff30;margin:36px auto 0;max-width:1000px;padding:26px 0;color:#efeee3;text-align:start}
+.shot-links h2{font-size:1.24rem;margin:0 0 8px}
 .shot-links a{display:block;width:fit-content;padding:9px 0;line-height:1.5;color:#ffdb87;text-decoration:underline;text-underline-offset:5px}
 </style>
