@@ -3,15 +3,218 @@ import { discover } from '../../../../lib/dualcam-discovery.mjs';
 import { scenePath } from '../../../../lib/dualcam-scenes.mjs';
 import Layout from '../../../../layouts/DualCamMarketingLayout.astro';
 import copy from '../../../../data/dualcam-marketing.json';
-export function getStaticPaths(){return ['en','th','zh'].flatMap(lang=>['record-front-back','choose-a-layout'].map((slug,index)=>({params:{lang,slug},props:{locale:lang,index,slug}})));}
-const {locale,index,slug}=Astro.props;
-const code=({zh:'zh-Hans',en:'en-US',th:'th'})[locale];
-const learn=discover[code];
-const example=learn.shots[index];
-const d=copy[locale as keyof typeof copy];const home=locale==='zh'?'/dualcam/':`/dualcam/${locale}/`;
+import homeCopy from '../../../../data/dualcam-home.json';
+
+export function getStaticPaths() {
+  return ['en','th','zh'].flatMap(lang => ['record-front-back','choose-a-layout'].map((slug,index) => ({
+    params: { lang, slug }, props: { locale: lang, index, slug }
+  })));
+}
+interface Props { locale: keyof typeof copy; index: number; slug: string }
+const { locale, index, slug } = Astro.props;
+const code = ({ zh:'zh-Hans', en:'en-US', th:'th' } as const)[locale];
+const learn = discover[code];
+const example = learn.shots[index];
+const d = copy[locale];
+const t = homeCopy[locale];
+const home = locale === 'zh' ? '/dualcam/' : '/dualcam/' + locale + '/';
+const recording = index === 0;
+const otherGuide = '/dualcam/' + locale + '/guides/' + (recording ? 'choose-a-layout/' : 'record-front-back/');
+const media = '/dualcam/media/two-views/' + locale;
+const demo = {
+  zh: {
+    capture: ['待录','录制中','成片'],
+    layout: ['画中画','上下分屏','布局菜单'],
+    cameraNotes: ['试着点画面里的红圆键。','红键变成方块。再点一下看成片。','回放时，看看父女俩谁先歪头。'],
+    layoutNotes: ['小窗里是女儿，大画面里是爸爸。','上下各占一半，比较两个人歪头的时机。','第一排选画面怎么排，第二排可以改小窗形状和边框。'],
+    start: '模拟开始录像', stop: '模拟停止录像并查看成片',
+    note: '模拟器界面与 AI 场景。网页演示不会调用你的相机。',
+    second: '分屏拍陶艺，怎么看清手指和表情？'
+  },
+  en: {
+    capture: ['Ready','Recording','Result'],
+    layout: ['Picture-in-Picture','Top / Bottom','Menu'],
+    cameraNotes: ['Try tapping the red circle in the preview.','The red square means recording. Tap it to see the result.','Watch both faces as the straws come apart.'],
+    layoutNotes: ['The inset leaves both straws in view.','Compare both reactions at the same instant.','The first row sets the layout. The second includes inset shapes and borders.'],
+    start: 'Simulate starting a recording', stop: 'Simulate stopping and show the result',
+    note: 'Simulator screens and AI scenes. This demo doesn’t access your camera.',
+    second: 'Frame the potter’s hands and your reaction in a split screen'
+  },
+  th: {
+    capture: ['พร้อมอัด','กำลังอัด','ดูคลิป'],
+    layout: ['ภาพซ้อนภาพ','บน / ล่าง','เมนู'],
+    cameraNotes: ['ลองแตะวงกลมสีแดงในภาพตัวอย่าง','ปุ่มเปลี่ยนเป็นสี่เหลี่ยมสีแดงแล้ว แตะอีกครั้งเพื่อดูคลิป','สังเกตสีหน้าทั้งคู่ตอนวางถุงลง'],
+    layoutNotes: ['กรอบเล็กอยู่พ้นแนวถุงกระดาษ เห็นเสื้อได้เต็มตัว','ลองดูว่าทั้งสองคนยิ้มพร้อมกันไหมตอนเอาถุงลง','แถวบนใช้เลือกเลย์เอาต์ แถวถัดมามีรูปทรงหน้าต่างและขอบให้เลือก'],
+    start: 'ลองเริ่มอัดในภาพจำลอง', stop: 'ลองหยุดอัดแล้วดูคลิป',
+    note: 'หน้าจอจากเครื่องจำลองและฉาก AI ตัวอย่างบนเว็บไม่เปิดกล้องของคุณ',
+    second: 'แบ่งจอถ่ายมือเพื่อนตอนปั้นถ้วยกับสีหน้าคนถ่าย'
+  }
+}[locale];
+const modes = recording ? ['ready','record','result'] : ['pip','split','menu'];
+const labels = recording ? demo.capture : demo.layout;
+const hints = recording ? demo.cameraNotes : demo.layoutNotes;
 ---
-<Layout locale={locale} guide={slug} title={`${d.guides[index][0]} | DualCam`} description={d.guides[index][1]}>
-<article class="guide-page wrap"><a class="text-link" href={home}>← {d.guideBack}</a><header><p class="eyebrow">DUALCAM</p><h1>{locale==='zh' ? (index===0?['如何同时录制','前后摄像头']:['如何选择','双摄布局']).map(t=><span style="display:inline-block">{t}</span>) : d.guides[index][0]}</h1><p class="intro">{d.guideSummary[index]}</p></header><div class="guide-body"><div><ol class="steps">{d.guideSteps[index].map(([title,text],i)=><li><span class="step-number">{i+1}</span><div><h2>{title}</h2><p>{text}</p></div></li>)}</ol><section class="guide-example"><h2>{learn.try}</h2><p>{index===0 ? learn.tip : learn.why}</p><a class="text-link" href={scenePath(code,example[0])}>{example[2]} →</a></section><p class="small-note">{d.guideDisclaimer}</p><a class="button primary" href="https://apps.apple.com/app/id6774681432" data-store-link data-placement="guide">{d.download} ↗</a></div><figure><img src={`/dualcam/media/ui29-${locale}-${index===0?'video':'layouts'}.webp`} width="720" height="1561" alt={index===0?d.shots[2]:d.shots[3]}/><figcaption>{d.imageNote}</figcaption></figure></div></article>
+<Layout locale={locale} guide={slug} title={d.guides[index][0] + ' | DualCam'} description={d.guides[index][1]}>
+  <article class="guide-page wrap">
+    <a class="text-link" href={home}>← {d.guideBack}</a>
+    <div class="guide-body">
+      <header>
+        <p class="eyebrow">DUALCAM 2.6</p>
+        <h1>{locale === 'zh'
+          ? (recording ? ['如何同时录制','前后摄像头'] : ['如何选择','双摄布局']).map(text => <span>{text}</span>)
+          : d.guides[index][0]}</h1>
+        <p class="intro">{d.guideSummary[index]}</p>
+      </header>
+      <figure data-guide-demo data-mode={modes[0]} data-play={t.play} data-pause={t.pause}>
+        <div class="choices" role="group" aria-label={recording ? t.guide : t.try} hidden>
+          {modes.map((mode,i) => <button type="button" data-choice={mode} aria-pressed={i===0?'true':'false'}>{labels[i]}</button>)}
+        </div>
+        <div class="viewfinder">
+          {recording && <>
+            <video data-frame="ready" data-demo-id="guide-ready" muted loop playsinline preload="none"
+              poster={media + '-ready.jpg'} src={media + '-ready.mp4'} aria-label={d.guideSteps[0][0][0]}></video>
+            <img data-frame="record" src={media + '-record.jpg'} width="540" height="960" alt={labels[1]} hidden/>
+            <button type="button" data-shutter data-start={demo.start} data-stop={demo.stop} aria-label={demo.start} hidden></button>
+          </>}
+          <video data-frame="layout" data-demo-id={recording ? 'guide-result' : 'guide-layout'} muted loop playsinline
+            preload="none" poster={media + '-layout.jpg'} src={media + '-layout.mp4'} aria-label={labels[recording ? 2 : 0]} hidden={recording}></video>
+          {!recording && <img data-frame="menu" src={'/dualcam/media/ui29-' + locale + '-layouts.webp'}
+            width="720" height="1561" alt={d.shots[3]} hidden/>}
+        </div>
+        <figcaption>
+          <div class="preview-note" hidden>
+            <span aria-live="polite">{hints.map((hint,i) => <span data-hint={modes[i]} hidden={i!==0}>{hint}</span>)}</span>
+            <button type="button" class="motion" aria-label={t.play} hidden>
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="currentColor">
+                <path class="play" d="M5 2L18 10L5 18Z"/><path class="pause" d="M4 3H8V17H4ZM12 3H16V17H12Z"/>
+              </svg>
+            </button>
+          </div>
+          {demo.note}
+        </figcaption>
+      </figure>
+      <ol class="steps">
+        {d.guideSteps[index].map(([title,text],i) => <li>
+          <span class="step-number" aria-hidden="true">{i+1}</span>
+          <div><h2>{title}</h2><p>{text}</p></div>
+        </li>)}
+      </ol>
+    </div>
+    <section class="guide-example">
+      <h2>{learn.try}</h2>
+      <p>{recording ? learn.tip : learn.why}</p>
+      <a class="text-link" href={scenePath(code,example[0]) + '#how-to'}>{example[2]} →</a>
+      {!recording && <a class="text-link" href={scenePath(code,'first-pottery-bowl') + '#how-to'}>{demo.second} →</a>}
+      <a class="text-link" href={otherGuide}>{d.guides[1-index][0]} →</a>
+    </section>
+    <p class="small-note">{d.guideDisclaimer}</p>
+    <a class="button primary" href="https://apps.apple.com/app/id6774681432" data-store-link data-placement="guide">{d.download} ↗</a>
+  </article>
 </Layout>
 
-<style>.guide-example{margin:28px 0;padding:22px 0;border-block:1px solid #8886}.guide-example h2{font-size:1.2rem}.guide-example p{line-height:1.7;margin:10px 0}.guide-example a{display:inline-block;padding:8px 0}</style>
+<script>
+  function mountGuide(root: HTMLElement) {
+    const choices = root.querySelectorAll<HTMLButtonElement>('[data-choice]');
+    const frames = root.querySelectorAll<HTMLElement>('[data-frame]');
+    const hints = root.querySelectorAll<HTMLElement>('[data-hint]');
+    const shutter = root.querySelector<HTMLButtonElement>('[data-shutter]');
+    const motion = root.querySelector<HTMLButtonElement>('.motion')!;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let current: HTMLVideoElement | null = null;
+    let paused = reduced.matches;
+    let inView = false;
+
+    function showPlayback() {
+      motion.hidden = !current || !!current.error;
+      const playing = current && !current.paused;
+      motion.classList.toggle('playing', !!playing);
+      motion.setAttribute('aria-label', (playing ? root.dataset.pause : root.dataset.play)!);
+    }
+    function syncPlayback() {
+      if (current) {
+        if (paused || document.hidden || !inView) current.pause();
+        else if (current.paused) current.play().catch(showPlayback);
+      }
+      showPlayback();
+    }
+    function choose(mode: string) {
+      root.dataset.mode = mode;
+      const frame = ['result','pip','split'].includes(mode) ? 'layout' : mode;
+      const selected = [...choices].find(b => b.dataset.choice === mode)!;
+      choices.forEach(b => b.setAttribute('aria-pressed', String(b === selected)));
+      hints.forEach(h => h.hidden = h.dataset.hint !== mode);
+      current = null;
+      frames.forEach(el => {
+        el.hidden = el.dataset.frame !== frame;
+        if (el instanceof HTMLVideoElement) {
+          if (el.hidden) el.pause();
+          else {
+            current = el;
+            if (frame === 'layout') el.setAttribute('aria-label', selected.textContent!);
+          }
+        }
+      });
+      if (shutter) {
+        if (mode === 'result' && document.activeElement === shutter) selected.focus({preventScroll:true});
+        shutter.hidden = mode === 'result';
+        shutter.setAttribute('aria-label', (mode === 'ready' ? shutter.dataset.start : shutter.dataset.stop)!);
+      }
+      syncPlayback();
+    }
+    root.querySelectorAll<HTMLVideoElement>('video').forEach(video => {
+      video.muted = true;
+      for (const event of ['play','pause','error']) video.addEventListener(event,showPlayback);
+    });
+    choices.forEach(b => b.addEventListener('click', () => choose(b.dataset.choice!)));
+    shutter?.addEventListener('click', () => choose(root.dataset.mode === 'ready' ? 'record' : 'result'));
+    motion.addEventListener('click', () => { paused = !current?.paused; syncPlayback(); });
+    document.addEventListener('visibilitychange',syncPlayback);
+    reduced.addEventListener('change', () => { paused = reduced.matches; syncPlayback(); });
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      syncPlayback();
+    });
+    observer.observe(root.querySelector('.viewfinder')!);
+    root.querySelectorAll<HTMLElement>('.choices, .preview-note').forEach(el => el.hidden = false);
+    choose(root.dataset.mode!);
+  }
+  document.querySelectorAll<HTMLElement>('[data-guide-demo]').forEach(mountGuide);
+</script>
+
+<style>
+  .guide-page .guide-body{margin-top:28px;grid-template-columns:minmax(0,1fr) minmax(300px,34%);gap:28px clamp(36px,6vw,90px);align-items:start}
+  .guide-body header{margin:0}
+  .guide-body .eyebrow{color:var(--accent);margin-bottom:12px}
+  h1 span{display:inline-block}
+  .guide-body .intro{margin-top:16px;max-width:38em}
+  .guide-page .guide-body figure{position:sticky;top:22px;grid-area:1/2/3/3;min-width:0;width:100%;max-width:366px;margin:0 auto;text-align:center}
+  [hidden]{display:none!important}
+  button{cursor:pointer;font:inherit;color:inherit;background:none;border:0;padding:0;touch-action:manipulation}
+  button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .choices{display:flex;align-items:stretch;gap:3px;background:var(--panel);padding:4px;border-radius:14px;margin:0 auto 15px}
+  .choices button{flex:1 1 auto;min-height:44px;font-size:14px;font-weight:600;line-height:1.35;border-radius:10px;padding:5px 8px;color:var(--muted)}
+  .choices button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+  .viewfinder{position:relative;margin:auto;overflow:hidden;width:clamp(204px,32svh,302px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:21px}
+  .guide-page .guide-body .viewfinder [data-frame]{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;border-radius:0}
+  /* One timeline, two 9:16 crops. Switching layouts preserves the exact frame. */
+  .guide-page .guide-body .viewfinder [data-frame="layout"]{height:200%}
+  [data-mode="split"] [data-frame="layout"]{transform:translateY(-50%)}
+  [data-shutter]{position:absolute;top:76.82%;left:50%;transform:translate(-50%,-50%);width:max(44px,20%);aspect-ratio:1;border-radius:50%}
+  .guide-page .guide-body figcaption{font-size:12px;margin-top:8px;line-height:1.6}
+  .preview-note{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px;color:var(--fg);min-height:44px;margin:0 0 6px}
+  .motion{display:grid;place-items:center;flex:0 0 44px;min-height:44px;border-radius:50%;background:var(--panel);color:var(--accent)}
+  .motion:not(.playing) .pause,.motion.playing .play{display:none}
+  .guide-example{margin:12px 0 20px;padding:24px 0;border-block:1px solid var(--line)}
+  .guide-example h2{font-size:1.25rem}
+  .guide-example p{margin:10px 0}
+  .guide-example a{display:block;width:fit-content;padding:10px 0}
+  @media(max-width:790px){
+    .guide-page .guide-body{grid-template-columns:1fr;gap:22px}
+    .guide-page .guide-body figure{position:static;grid-area:auto}
+    .viewfinder{width:clamp(188px,28svh,260px)}
+    .choices button{font-size:13px;padding-inline:6px}
+    .guide-body .intro{font-size:16px}
+    .guide-page .steps li{gap:14px;padding:20px 0}
+    .steps p{margin-top:8px;line-height:1.8}
+  }
+</style>

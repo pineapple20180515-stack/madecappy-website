@@ -130,44 +130,52 @@
     "guideSteps": [
       [
         [
-          "Check compatibility and permissions",
-          "Install DualCam from the App Store. Allow camera access; allow microphone access if you want sound. Dual-camera recording requires supported iPhone hardware."
+          "Choose Video and look for Together",
+          "On an iPhone that supports both cameras at once, open DualCam and allow camera and microphone access. Hold the phone upright and tap Video at the bottom. If the switch to the left of Record says Together, leave it there. If it says Sequential, tap it once."
         ],
         [
-          "Choose Video",
-          "Open video mode. Check that both front and rear views are visible, then choose a layout that keeps your subject clear."
+          "Find Picture-in-Picture under the six dots",
+          "Tap the six dots to the right of Record, then Layout → Picture-in-Picture. Aim the rear camera at your subject. If you’re in the large view, tap the swap button at the bottom right. Drag your inset clear of their face and hands. Both of you can wave to check that both views are live."
         ],
         [
-          "Record a short test",
-          "Record a few seconds, stop, and save. Review framing and sound in Photos before filming a longer moment."
+          "Tap the red circle to start",
+          "Tap just before the action. When the circle turns into a square, say a few words and record for five seconds. Wait for both reactions, then tap the red square to stop."
         ],
         [
-          "Record and review",
-          "Keep both lenses clear. After recording, review the saved video. Pro options and watermark-free export are shown in the app."
+          "Review the clip in DualCam",
+          "Tap the thumbnail at the bottom left and open the latest video. Listen for your voice and check the inset didn’t cover the action. With Photos access, the Save content setting lets you send the combined video alone or all three files, including both originals, to Apple Photos."
+        ],
+        [
+          "Fix an inset that covered a face",
+          "For a regular dual recording in DualCam 2.6, keep both original clips in your library. Open the recording, tap Edit at the top right, move the inset or trim the clip, then tap Save as New. The combined video alone can’t reveal what was behind the inset."
         ]
       ],
       [
         [
-          "Picture-in-picture for reactions",
-          "Use the rear view for the scene and the smaller front view for your face. Move the window away from important details."
+          "Find the three layout buttons",
+          "Hold your iPhone upright, open DualCam and choose Video. If you see Together to the left of Record, leave it selected. Tap the six dots on the right, then Layout. The top row shows Picture-in-Picture, Top / Bottom and Left / Right. Some layouts require Pro."
         ],
         [
-          "Top-bottom for two equal subjects",
-          "Give each view a clear part of the frame. Check faces and horizons near the split."
+          "Picture-in-Picture keeps the whole scene in view",
+          "At a concert, use the rear camera for the stage and the small front view for your reaction. Drag the inset clear of the lyrics and the singer’s path. If your face fills the screen, tap the swap button at the bottom right."
         ],
         [
-          "Side-by-side for comparison",
-          "Choose this layout when both views matter equally. Frame each subject so it stays visible after the split."
+          "Top / Bottom gives each view room",
+          "When a friend shapes a bowl, frame their hands and the rim in one half and your face in the other. Check the divider doesn’t cut off their fingertips or your chin. Tap the swap button to trade places."
         ],
         [
-          "Check the result before sharing",
-          "Record a short test in your chosen orientation. Review both views in the exported file. Some layouts require Pro."
+          "Left / Right puts two faces side by side",
+          "Try tilting your heads at the same time to see who moves first. Each side gets narrower, so center each face in its own half. Lean both ways before filming to check that ears and hair stay in view."
+        ],
+        [
+          "Test the framing and save a new cut",
+          "Record five seconds in your intended orientation. Tap the bottom-left thumbnail to review. For a regular dual video in DualCam 2.6, keep both originals in the app. Open the recording, tap Edit, switch layouts and select Save as New. A combined video alone can’t be split back into two camera views."
         ]
       ]
     ],
     "guideSummary": [
-      "Record both views, then review one saved video.",
-      "Choose the layout that keeps your main subject clear."
+      "Try a five-second test. Check that both views move, then play back the clip and listen for your voice.",
+      "Pick the detail you can’t afford to cover. Switch between two layouts on the same clip, then try one on your iPhone."
     ],
     "updateTitle": "What is new in 2.3",
     "updates": [
@@ -320,44 +328,52 @@
     "guideSteps": [
       [
         [
-          "ตรวจสอบอุปกรณ์และสิทธิ์การเข้าถึง",
-          "ติดตั้ง DualCam จาก App Store อนุญาตให้ใช้กล้อง และอนุญาตไมโครโฟนหากต้องการบันทึกเสียง การใช้สองกล้องพร้อมกันต้องอาศัย iPhone ที่รองรับ"
+          "เลือก “วิดีโอ” แล้วมองหาคำว่า Together",
+          "เปิด DualCam บน iPhone ที่ใช้กล้องหน้าและหลังพร้อมกันได้ อนุญาตให้ใช้กล้องและไมโครโฟน ถือเครื่องแนวตั้งแล้วแตะ “วิดีโอ” ด้านล่าง ถ้าสวิตช์ซ้ายมือของปุ่มอัดขึ้นว่า Together ก็พร้อมแล้ว ถ้าขึ้นว่า Sequential ให้แตะสวิตช์หนึ่งครั้ง"
         ],
         [
-          "เลือกโหมดวิดีโอ",
-          "เปิดโหมดวิดีโอ ตรวจสอบว่าเห็นภาพจากกล้องหน้าและหลัง แล้วเลือกรูปแบบที่ทำให้เห็นสิ่งที่ต้องการถ่ายชัดเจน"
+          "แตะปุ่มหกจุดเพื่อเลือกภาพซ้อนภาพ",
+          "แตะปุ่มหกจุดทางขวาของปุ่มอัด เลือก “เลย์เอาต์” → “ภาพซ้อนภาพ” ให้กล้องหลังเห็นคนตรงหน้า ถ้าภาพใหญ่เป็นหน้าคุณให้แตะปุ่มสลับกล้องที่มุมขวาล่าง ลากกรอบเล็กให้พ้นหน้าและมือของอีกคน แล้วลองโบกมือทั้งคู่เพื่อเช็กว่าภาพขยับทั้งสองมุม"
         ],
         [
-          "ทดลองบันทึกคลิปสั้น",
-          "บันทึกสักสองสามวินาที หยุดและบันทึกไฟล์ ตรวจสอบภาพและเสียงในแอปรูปภาพก่อนถ่ายคลิปยาว"
+          "แตะวงกลมสีแดงเพื่อเริ่มอัด",
+          "แตะก่อนถึงจังหวะสำคัญนิดหนึ่ง พอวงกลมเปลี่ยนเป็นสี่เหลี่ยม ลองพูดสักประโยคแล้วอัดไว้ห้าวินาที รอให้เห็นสีหน้าของทั้งคู่ก่อนแตะสี่เหลี่ยมสีแดงเพื่อหยุด"
         ],
         [
-          "บันทึกและตรวจสอบผลงาน",
-          "ระวังไม่ให้นิ้วบังเลนส์ทั้งสอง หลังถ่ายให้เปิดดูวิดีโอที่บันทึก ตัวเลือก Pro และการส่งออกไม่มีลายน้ำแสดงอยู่ในแอป"
+          "เปิดคลิปจากมุมซ้ายล่าง",
+          "แตะรูปย่อมุมซ้ายล่างใน DualCam แล้วเปิดคลิปล่าสุด ลองฟังเสียงพูดและดูว่ากรอบเล็กบังมือใครไหม ถ้าให้สิทธิ์เข้าถึงแอปรูปภาพแล้ว เมนู “บันทึกไฟล์” ให้เลือกเก็บเฉพาะคลิปที่รวมแล้ว หรือเก็บทั้งสามไฟล์รวมต้นฉบับจากสองกล้องด้วย"
+        ],
+        [
+          "ถ้ากรอบเล็กบังหน้า จะแก้ยังไง?",
+          "สำหรับวิดีโอสองกล้องแบบปกติใน DualCam 2.6 ให้เก็บคลิปต้นฉบับทั้งสองไว้ในแอป เปิดผลงาน แตะ “แก้ไข” ที่มุมขวาบน ย้ายกรอบหรือตัดคลิป แล้วเลือก “บันทึกเป็นงานใหม่” ถ้าเหลือแค่คลิปที่รวมแล้ว จะกู้ภาพส่วนที่ถูกบังไม่ได้"
         ]
       ],
       [
         [
-          "ใช้ภาพซ้อนภาพเพื่อเก็บปฏิกิริยา",
-          "ใช้ภาพจากกล้องหลังแสดงฉาก และหน้าต่างเล็กจากกล้องหน้าแสดงใบหน้า ย้ายหน้าต่างให้พ้นรายละเอียดสำคัญ"
+          "เปิดเมนูเลย์เอาต์",
+          "ถือ iPhone แนวตั้ง เปิด DualCam เลือก “วิดีโอ” ถ้าด้านซ้ายของปุ่มอัดขึ้นว่า Together ก็ไม่ต้องแตะสวิตช์อีก แตะปุ่มหกจุดทางขวาแล้วเลือก “เลย์เอาต์” แถวบนมี “ภาพซ้อนภาพ” “บน / ล่าง” และ “ซ้าย / ขวา” บางแบบต้องใช้ Pro"
         ],
         [
-          "แบ่งบนและล่างเมื่อทั้งสองภาพสำคัญ",
-          "แบ่งพื้นที่ให้แต่ละมุมมอง ตรวจสอบใบหน้าและเส้นขอบฟ้าที่อยู่ใกล้รอยแบ่ง"
+          "เลือก “ภาพซ้อนภาพ” ถ้าอยากเห็นฉากเต็ม ๆ",
+          "ถ่ายคอนเสิร์ตให้กล้องหลังเห็นทั้งเวที ส่วนกล้องหน้าเก็บตอนคุณร้องตาม ลากกรอบเล็กให้พ้นเนื้อเพลงกับทางเดินของศิลปิน ถ้าหน้าคุณอยู่ในภาพใหญ่ ให้แตะปุ่มสลับกล้องมุมขวาล่าง"
         ],
         [
-          "แบ่งซ้ายและขวาเพื่อแสดงคู่กัน",
-          "เลือกรูปแบบนี้เมื่อทั้งสองมุมมองมีความสำคัญ จัดตำแหน่งให้ตัวแบบยังอยู่ในกรอบหลังแบ่งภาพ"
+          "เลือก “บน / ล่าง” เพื่อดูสองจังหวะพร้อมกัน",
+          "ตอนเพื่อนปั้นถ้วย ลองให้ครึ่งหนึ่งเห็นมือกับขอบถ้วย อีกครึ่งเห็นหน้าคุณ ดูว่าเส้นแบ่งไม่ตัดปลายนิ้วเพื่อนหรือคางคุณ ถ้าอยากย้ายภาพบนลงล่าง ให้แตะปุ่มสลับกล้อง"
         ],
         [
-          "ตรวจสอบก่อนแชร์",
-          "ทดลองบันทึกตามแนวหน้าจอที่ต้องการ แล้วตรวจสอบทั้งสองมุมมองในไฟล์ที่ส่งออก บางรูปแบบต้องใช้ Pro"
+          "เลือก “ซ้าย / ขวา” เพื่อเทียบสีหน้ากัน",
+          "ลองเอียงคอพร้อมกันแล้วดูว่าใครขยับก่อน แต่ละครึ่งของจอจะแคบลง ให้ใบหน้าทั้งสองอยู่กลางกรอบของตัวเอง ลองเอียงไปทั้งสองข้างก่อนอัด ดูว่าหูกับผมยังอยู่ในภาพไหม"
+        ],
+        [
+          "ลองอัดแล้วเปิดดูอีกครั้ง",
+          "อัดห้าวินาทีในแนวที่จะถ่ายจริง แตะรูปย่อซ้ายล่างเพื่อดูคลิป สำหรับวิดีโอสองกล้องแบบปกติใน DualCam 2.6 ถ้าเก็บต้นฉบับทั้งคู่ไว้ในแอป ให้เปิดผลงาน แตะ “แก้ไข” เปลี่ยนเลย์เอาต์แล้วเลือก “บันทึกเป็นงานใหม่” ถ้าเหลือแต่คลิปที่รวมแล้ว จะแยกสองมุมกลับมาไม่ได้"
         ]
       ]
     ],
     "guideSummary": [
-      "บันทึกสองมุมมอง แล้วตรวจสอบวิดีโอที่บันทึกไว้",
-      "เลือกรูปแบบที่ทำให้เห็นสิ่งสำคัญได้ชัดเจน"
+      "ลองอัดสักห้าวินาที เช็กว่าภาพจากทั้งสองกล้องขยับ แล้วเปิดคลิปฟังว่ามีเสียงเราด้วยไหม",
+      "ลองสลับระหว่างภาพซ้อนภาพกับแบ่งจอบนล่างในคลิปเดียวกัน ดูว่ารูปแบบไหนยังเก็บรายละเอียดที่อยากเห็นไว้ได้ครบ"
     ],
     "updateTitle": "มีอะไรใหม่ในเวอร์ชัน 2.3",
     "updates": [
@@ -510,44 +526,52 @@
     "guideSteps": [
       [
         [
-          "确认设备和权限",
-          "从 App Store 安装 DualCam，允许使用相机；需要录音时允许麦克风。前后同时录制需要手机支持多摄。"
+          "选「视频」，看左边的拍摄方式",
+          "在支持前后双摄同时工作的 iPhone 上打开 DualCam，允许使用相机和麦克风。竖握手机，点底部「视频」。红键左边显示「同时拍」就可以了。如果显示「先后拍」，点一下切回「同时拍」。"
         ],
         [
-          "切换到视频模式",
-          "确认前后两路画面都显示出来，选择不会遮挡主体的布局。"
+          "在六个点里选「画中画」",
+          "点红键右边的六个点，选「布局」→「画中画」。让后摄拍眼前的人，前摄小窗拍自己。画面反了就点右下角的换镜头按钮。拖动小窗避开对方的脸和手，两个人都挥挥手，确认两路都在动。"
         ],
         [
-          "先录一段短视频",
-          "录制几秒后停止并保存，在照片 App 里检查画面和声音，再开始长时间拍摄。"
+          "按红圆键开始，按红方块停止",
+          "在对方开始动作前点一下红圆键。看到它变成方块，就说一句话，录上五秒。等两个人的反应都结束，再点一下红方块。"
         ],
         [
-          "录制并检查结果",
-          "保持两侧镜头无遮挡。录制结束后检查保存的视频；Pro 功能与无水印导出以 App 内说明为准。"
+          "从左下角打开刚录的视频",
+          "点左下角的缩略图，在 DualCam 作品库打开刚录的那条，听听刚才那句话，看看小窗有没有挡住动作。系统「照片」里保存的是一份合成视频还是连同两路原片共三份，取决于相册权限和「保存内容」设置。"
+        ],
+        [
+          "小窗挡脸了，怎么补救？",
+          "在 DualCam 2.6 里，普通双摄录像只要还保留着前、后两路原片，就能打开作品，点右上角「编辑」，移动小窗或裁剪片段，再选「存为新作品」。只剩合成视频时，无法找回被小窗挡住的画面。"
         ]
       ],
       [
         [
-          "画中画：突出场景，保留反应",
-          "让后置画面展示场景，小窗展示自己。移动小窗，避开人物、字幕或其他重要细节。"
+          "先找到三个布局按钮",
+          "竖握 iPhone，打开 DualCam，选「视频」。红键左边显示「同时拍」就不用再点。点右边的六个点，进「布局」，第一排依次是「画中画」「上下」「左右」。部分布局需要 Pro。"
         ],
         [
-          "上下分屏：让两个主体都有空间",
-          "分别安排上下两个视角，留意靠近分界线的脸部和地平线。"
+          "要看全场景，选「画中画」",
+          "比如拍演唱会，让后摄拍全舞台，前摄小窗留住自己跟唱的表情。把小窗拖到没有歌词和人物经过的角落。若自己占了大画面，点右下角切换镜头。"
         ],
         [
-          "左右分屏：并列展示两个视角",
-          "当两个视角同样重要时使用，检查分屏之后主体是否仍完整。"
+          "想同时看清两个动作，选「上下」",
+          "竖屏拍朋友做陶艺时，让一半拍手和陶碗，另一半拍你的表情。先看手指会不会被分界线截断，再看另一半能否拍全下巴。需要对调时点换镜头按钮。"
         ],
         [
-          "分享前检查导出结果",
-          "用计划使用的方向录一段短视频，检查保存文件中的两个画面。部分布局需要 Pro。"
+          "要并排看两个人，选「左右」",
+          "两个人同时歪头，左右并排就容易看出谁先动。每边的画面都会变窄，先让两张脸各在一侧中央，再试着往两边歪头，确认头发和耳朵还在画面里。"
+        ],
+        [
+          "试录五秒，再决定要不要换",
+          "按实际拍摄方向录一小段，点左下角缩略图回看。DualCam 2.6 的普通双摄录像保留两路原片后，可在作品里点「编辑」，更换布局再「存为新作品」。只有合成视频时，无法拆回两个机位重新排版。"
         ]
       ]
     ],
     "guideSummary": [
-      "同时录下两个视角，再检查保存的视频。",
-      "选择让主体更清楚的布局。"
+      "先用五秒钟试拍。看看两路画面有没有一起动，再回放听听声音。",
+      "先想清楚哪一处不能被挡住。用同一段画面试试画中画和上下分屏，再到手机上选布局。"
     ],
     "updateTitle": "2.3 版本更新",
     "updates": [

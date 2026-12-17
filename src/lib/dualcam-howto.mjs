@@ -1,0 +1,34 @@
+import zh from '../data/dualcam-howto/zh-Hans.json';
+import en from '../data/dualcam-howto/en-US.json';
+import th from '../data/dualcam-howto/th.json';
+import cards from '../data/dualcam-howto/other.json';
+
+const photos = new Set(['christmas-photo-card','summit-clouds-and-selfie','wedding-aisle-reaction','dual-camera-live-photo']);
+const byLanguage = { 'zh-Hans': zh, 'en-US': en, th };
+export const howLabel = (locale, slug) => ({
+  'zh-Hans': photos.has(slug) ? '这张怎么拍' : '这段怎么拍', 'en-US': 'How to shoot it', th: 'ดูวิธีถ่าย'
+}[locale] ?? cards[locale]?.link);
+export function shotGuide(locale, slug) {
+  return byLanguage[locale]?.[slug] ?? (slug === 'christmas-photo-card' ? cards[locale] : undefined);
+}
+
+// Positions in each original edit, not shared timestamps across languages.
+// Each strip shows the same sequence: where the phone is, camera state, result.
+export const shotCues = {
+  'mom-in-the-shot': {
+    lang: 'zh-Hans', intro: '点画面，从这一秒看原片', back: '回到拍法',
+    clips: [[20,'面对面站'], [22.75,'看录像键'], [25.5,'等她招手']]
+  },
+  'who-opens-monday': {
+    lang: 'en-US', intro: 'Play each moment in the film', back: 'Back to the steps',
+    clips: [[22.9,'Phone position'],[24.3,'Record button'],[26.5,'The key goes up']]
+  },
+  'moms-first-day-off': {
+    lang: 'th', intro: 'แตะภาพเพื่อดูฉากนี้ในคลิป', back: 'กลับไปดูวิธีถ่าย',
+    clips: [[21,'นั่งตรงข้ามแม่'],[23.15,'เริ่มอัดวิดีโอ'],[30,'ยิ้มพร้อมกัน']]
+  },
+  'next-wednesday': {
+    lang: 'th', intro: 'แตะภาพเพื่อดูฉากนี้ในคลิป', back: 'กลับไปดูวิธีถ่าย',
+    clips: [[69,'ตำแหน่งมือถือ'],[74.24,'ปุ่มบันทึก'],[76.2,'แม่เลื่อนจาน']]
+  }
+};

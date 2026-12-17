@@ -1,9 +1,14 @@
 ---
 import {locales} from '../../lib/dualcam-showcase/locales.mjs';
-const {locale, date}=Astro.props;
+import { howLabel } from '../../lib/dualcam-howto.mjs';
+const {locale, date, hasGuide, slug}=Astro.props;
 const published = new Intl.DateTimeFormat(locales[locale].format,{dateStyle:'long',timeZone:'UTC'}).format(new Date(date));
 ---
-<div class="byline"><bdi>DualCam</bdi> <span aria-hidden="true">·</span> <time datetime={date}>{published}</time></div>
+<div class="byline"><bdi>DualCam</bdi> <span aria-hidden="true">·</span> <time datetime={date}>{published}</time>
+  {hasGuide && <a href="#how-to" data-howto-link>{howLabel(locale, slug)} <span aria-hidden="true">↓</span></a>}
+</div>
 <style>
   .byline{display:flex;align-items:center;gap:.6em;flex-wrap:wrap;color:#bcc1c0;font-size:.88rem;line-height:1.6;margin-block:12px 18px}
+  .byline a { display:inline-flex; align-items:center; min-height:40px; padding:.4em .9em; font-weight:650; border-radius:9px; background:#29271e; color:#ffdb87; gap:7px; margin-inline-start:.2em; }
+  .byline a:hover { background:#3c3625; }
 </style>

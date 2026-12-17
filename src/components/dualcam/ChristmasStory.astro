@@ -5,6 +5,8 @@ import { blogLabels, dualcamBlogPath } from '../../lib/dualcam-blog.mjs';
 import { release24Editorial } from '../../data/dualcam-24-editorial.mjs';
 import { release24Path } from '../../lib/dualcam-release-24.mjs';
 import { locales, showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
+import { shotGuide } from '../../lib/dualcam-howto.mjs';
+import ShotGuide from './ShotGuide.astro';
 import StoryDate from './StoryDate.astro';
 import StoryLinks from './StoryLinks.astro';
 import Attribution from './Attribution.astro';
@@ -31,6 +33,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting', headline: story.title, description: story.description, datePublished: christmasStoryDate,
   video:{'@type':'VideoObject',name:story.title,description:story.description,thumbnailUrl:poster,uploadDate:christmasStoryDate,embedUrl:'https://www.youtube-nocookie.com/embed/'+short.id},
+  hasPart:{'@type':'WebPageElement',url:url+'#how-to',name:shotGuide(locale,'christmas-photo-card').title},
   url, isPartOf:{'@type':'Blog',url:new URL(dualcamBlogPath(locale),Astro.site).href},
   inLanguage: locale, mainEntityOfPage: url, author, image: images.map(image),
 };
@@ -77,7 +80,7 @@ const schema = {
             <a class="release-link" href={release24Path(locale)}>DualCam 2.4</a>
           </nav>
           <h1>{story.title}</h1>
-          <StoryDate {locale} date={christmasStoryDate}/>
+          <StoryDate {locale} slug="christmas-photo-card" date={christmasStoryDate} hasGuide/>
         </div>
         <figure class="short" id="short">
           <div class="short-player">
@@ -119,6 +122,7 @@ const schema = {
           <img class="capture" src={media(images[index])} alt={section.alt} width="1086" height="1448" loading="lazy" decoding="async"/>
         </section>
       ))}
+      <ShotGuide {locale} slug="christmas-photo-card" />
       <footer class="story-footer">
         <a class="button primary" href="https://apps.apple.com/app/id6774681432" data-store-link data-placement="christmas-story" data-store-campaign={"dc_christmas_"+locale}>{story.store}</a>
         <a href={release24Path(locale)}>{story.release}</a>

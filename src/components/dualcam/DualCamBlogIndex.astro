@@ -1,5 +1,6 @@
 ---
 import Attribution from './Attribution.astro';
+import { howLabel, shotGuide } from '../../lib/dualcam-howto.mjs';
 import { storyTopics } from '../../lib/dualcam-topics.mjs';
 import indexCopy from '../../data/dualcam-blog-index.json';
 import { release24Path } from '../../lib/dualcam-release-24.mjs';
@@ -30,13 +31,13 @@ const cards = sceneArticles.flatMap(entry => {
   return [{
     code, title: content.title, description: content.description, date: entry.date,
     cover: content.cover ?? entry.cover, href: scenePath(code, entry.slug), technique: copy[storyTopics[entry.slug]?.[0]],
-    preserveFrame: Boolean(entry.mp4),
+    slug:entry.slug, hasGuide: Boolean(shotGuide(code,entry.slug) || content.steps), preserveFrame: Boolean(entry.mp4),
   }];
 });
 cards.push({
   code: locale, title: stories[locale].title, description: stories[locale].description,
   date: christmasStoryDate, cover: christmasStoryCover, href: christmasStoryPath(locale),
-  technique: copy.sequential, preserveFrame: false,
+  technique: copy.sequential, slug:"christmas-photo-card", hasGuide: true, preserveFrame: false,
 });
 cards.sort((a, b) => b.date.localeCompare(a.date));
 const [latest, ...archive] = cards;
@@ -106,6 +107,7 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         {link.label}{showLanguage(link.code) && <small lang={link.code}>{locales[link.code].name}</small>}
       </a></li>)}</ul>
     </nav>
+    <div class="lead">
     <article class="feature">
       <a href={latest.href} hreflang={latest.code}>
         <img src={latest.cover} width="720" height="540" alt="" class:list={{ contain: latest.preserveFrame }} fetchpriority="high" />
@@ -116,6 +118,8 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         </div>
       </a>
     </article>
+    {latest.hasGuide && <a class="shoot" href={latest.href+'#how-to'} hreflang={latest.code} aria-label={howLabel(locale,latest.slug)+' · '+latest.title}>{howLabel(locale,latest.slug)} <span aria-hidden="true">→</span></a>}
+    </div>
     {faq && <section class="questions" aria-labelledby="questions-heading">
       <h2 id="questions-heading">{faq.heading}</h2>
       {faq.items.map((item,i) => <details open={i===0} id={item.id}>
@@ -126,7 +130,7 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
     </section>}
     <section class="archive" aria-labelledby="archive-title">
       <h2 id="archive-title">{copy.more}</h2>
-      <div class="grid">{archive.map(card => <article>
+      <div class="grid">{archive.map(card => <div class="entry"><article>
         <a href={card.href} hreflang={card.code}>
           <img src={card.cover} width="160" height="120" alt="" class:list={{ contain: card.preserveFrame }} loading="lazy" decoding="async" />
           <div>
@@ -135,7 +139,9 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
             <p class="summary" lang={card.code} dir={locales[card.code].dir || 'ltr'}>{card.description}</p>
           </div>
         </a>
-      </article>)}</div>
+      </article>
+      {card.hasGuide && <a class="shoot" href={card.href+'#how-to'} hreflang={card.code} aria-label={howLabel(locale,card.slug)+' · '+card.title}>{howLabel(locale,card.slug)} <span aria-hidden="true">→</span></a>}
+      </div>)}</div>
     </section>
     <div class="blog-download">
       <a class="button primary" data-store-link data-placement="blog-index" href="https://apps.apple.com/app/id6774681432">{stories[locale].store} <span aria-hidden="true">↗</span></a>
@@ -159,7 +165,17 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   article a:hover :is(h2,h3) { text-decoration:underline; text-underline-offset:.17em; }
   article img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; background:#171c18; }
   article img.contain { object-fit:contain; }
-  .feature { background:#171d19; border:1px solid #39443b; border-radius:16px; overflow:hidden; }
+  .lead { background:#171d19; border:1px solid #39443b; border-radius:16px; overflow:hidden; }
+  .entry { --space:16px; --thumb:clamp(92px,10vw,134px); }
+  .shoot { color:#ffdb87; display:flex; align-items:center; gap:.48em; width:fit-content; min-height:44px; font-weight:600; font-size:.92rem; line-height:1.45; }
+  .shoot:hover { text-decoration:underline; text-underline-offset:4px; }
+  .entry .shoot { margin-inline-start:calc(var(--thumb) + var(--space)); margin-block-end:9px; }
+  .lead { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); grid-template-rows:1fr auto; }
+  .lead .feature, .lead .feature a {display:contents}
+  .lead .feature img {grid-area:1/1/3/2;align-self:center}
+  .lead .feature-copy {grid-area:1/2;align-self:end;padding-block-end:0}
+  .lead .shoot {grid-area:2/2; margin:8px clamp(20px,3vw,36px) clamp(16px,2.5vw,30px)}
+  .lead:has(.feature a:focus-visible) {outline:2px solid #ffdb87;outline-offset:4px}
   .feature a { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
   .feature-copy { padding:clamp(20px,3vw,36px); }
   .feature h2 { font-size:clamp(1.65rem,3vw,2.4rem); line-height:1.28; margin-block:10px 12px; }
@@ -178,8 +194,8 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   .archive { margin-top:36px; }
   .archive > h2 { font-size:1.45rem; margin-bottom:14px; }
   .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px; }
-  .grid article { border-top:1px solid #343b32; }
-  .grid a { grid-template-columns:clamp(92px,10vw,134px) minmax(0,1fr); gap:16px; padding-block:18px; }
+  .grid .entry { border-top:1px solid #343b32; }
+  .grid article a { grid-template-columns:var(--thumb) minmax(0,1fr); gap:var(--space); padding:18px 0 2px; }
   .grid img { border-radius:7px; }
   .grid h3 { font-size:1.16rem; line-height:1.4; margin:5px 0; }
   .grid .summary { font-size:.92rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
@@ -189,10 +205,12 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
   .language-menu .languages a { font-size: .85rem; padding: 6px; overflow-wrap: anywhere; }
   @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
   @media (max-width: 580px) {
-    .feature a { grid-template-columns: 1fr; }
+    .lead { display:block; }
+    .lead .feature, .lead .feature a { display:block; }
+    .lead .shoot { margin:6px 18px 12px; }
     .feature-copy { padding:18px; }
     .techniques { margin:20px 0; }
-    .grid a { gap:12px; }
+    .entry { --space:12px; }
     .intro-copy { font-size:1rem; }
   }
 </style>
