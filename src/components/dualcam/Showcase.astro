@@ -4,6 +4,8 @@ import { getCopy } from '../../lib/dualcam-showcase/copy.js';
 import { actualCnyCents, goalCnyCents } from '../../lib/dualcam-showcase/cash-values.js';
 import { salesSnapshot } from '../../lib/dualcam-showcase/revenue-data.js';
 import '../../lib/dualcam-showcase/showcase.css';
+import { discover } from '../../lib/dualcam-discovery.mjs';
+import ShotIdeas from './ShotIdeas.astro';
 import Attribution from './Attribution.astro';
 import SelfieWindowDemos from './SelfieWindowDemos.astro';
 import FeedbackCampaign from './FeedbackCampaign.astro';
@@ -16,6 +18,7 @@ import { getDeviceWords } from '../../lib/dualcam-showcase/device-words.js';
 
 const {locale=defaultLocale}=Astro.props;
 const entry=locales[locale];
+const d=discover[locale];
 const copy=getCopy(locale);
 const release24=release24Copy[locale];
 const deviceWords=getDeviceWords(locale);
@@ -76,7 +79,7 @@ const structured={
       <p class="kicker" data-text="kicker">{copy.ui.kicker}</p>
       <h1 id="hero-title"><span data-text="heroLineOne">{copy.ui.heroLineOne}</span><span data-text="heroLineTwo">{copy.ui.heroLineTwo}</span></h1>
       <p class="hero-description" data-text="heroDescription">{copy.ui.heroDescription}</p>
-      <FeedbackCampaign locale={locale} />
+      {d ? <div class="camera-start"><a href="#ideas">{d.examples} ↓</a><a href={guideHome+'record-front-back/'}>{d.start} →</a></div> : <FeedbackCampaign locale={locale} />}
     </div>
     <figure class="optics" aria-labelledby="scene-title">
       <div id="device-controls" class="view-controls device-controls" role="group" aria-label={deviceWords[0]}>
@@ -112,6 +115,8 @@ const structured={
       </figcaption>
     </figure>
   </section>
+  {d && <div class="frame"><FeedbackCampaign locale={locale} /></div>}
+  <ShotIdeas locale={locale}/>
   <aside class="frame christmas-story-entry">
     <a class="text-link" href={christmasStoryPath(locale)}>{christmasStories[locale].title} <span aria-hidden="true">↗</span></a>
   </aside>

@@ -2,6 +2,7 @@
 import { blogLabels, dualcamBlogPath } from '../../lib/dualcam-blog.mjs';
 import { scenePath } from '../../lib/dualcam-scenes.mjs';
 import { locales, showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
+import StoryLinks from './StoryLinks.astro';
 import Attribution from './Attribution.astro';
 import '../../styles/dualcam-marketing.css';
 
@@ -22,16 +23,33 @@ const short = article.shorts?.[videoLocale];
 const videoVersions = Object.entries(article.mp4 ?? {}) as [string, string][];
 const mp4 = article.mp4?.[locale] ?? article.mp4?.['en-US'];
 const download = 'https://apps.apple.com/app/id6774681432';
-const downloadCampaign = article.downloadCampaigns?.[locale];
+const downloadCampaign = article.downloadCampaigns?.[locale] || ('dc_'+locale.split('-')[0]+'_'+article.slug.replaceAll('-','_')).slice(0,40);
 const useHosted = Boolean(article.preferHosted && mp4);
 const shortUrl = short ? 'https://www.youtube.com/shorts/' + short : undefined;
 const embedUrl = short ? 'https://www.youtube-nocookie.com/embed/' + short + '?autoplay=1&playsinline=1&rel=0' : undefined;
 const playLabel = copy.video;
 const title = copy.searchTitle;
+const player = mp4 && (useHosted || !short) ? {contentUrl:new URL(mp4,Astro.site).href} : short ? {embedUrl:'https://www.youtube-nocookie.com/embed/'+short} : null;
+const richSources = import.meta.glob('../../data/dualcam-stories/*/*.mdx',{query:'?raw',import:'default'});
+const source=RichBody ? String(await richSources[`../../data/dualcam-stories/${article.slug}/${locale}.mdx`]()) : '';
+const examples = article.samples?.map((item,i)=>({...item,label:copy.examples[i][0],detail:copy.examples[i][1]})) ?? Array.from(source.matchAll(/<video\b[^>]+>/g),([tag])=>{
+  const attrs=Object.fromEntries(Array.from(tag.matchAll(/([\w-]+)="([^"]+)"/g),([,key,value])=>[key,value]));
+  return {src:attrs.src,poster:attrs.poster,label:attrs['aria-label'],detail:copy.description};
+});
+const clips=examples.filter(item=>item.src&&item.poster).map(item=>({
+  '@type':'VideoObject',name:copy.title+' · '+item.label,description:item.detail,
+  thumbnailUrl:new URL(item.poster,Astro.site).href,uploadDate:article.date,contentUrl:new URL(item.src,Astro.site).href
+}));
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: copy.title,
+  ...(clips.length ? {video:clips} : {}),
+  ...(player && poster && !RichBody ? {video:{
+    '@type':'VideoObject',name:copy.title,description:copy.description,
+    thumbnailUrl:new URL(poster,Astro.site).href, uploadDate:article.date,
+    url:canonical,...player
+  }} : {}),
   description: copy.description,
   datePublished: article.date,
   inLanguage: locale,
@@ -96,7 +114,7 @@ const schema = {
         <figcaption><a href={shortUrl} target="_blank" rel="noopener noreferrer">YouTube Shorts · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a></figcaption>
       </figure>}
       {mp4 && <figure class="short hosted" data-hosted-scene>
-        <video controls playsinline preload={article.preload ?? 'metadata'} src={mp4} poster={poster} aria-label={copy.video} />
+        <video data-demo-id={article.slug} controls playsinline preload={article.preload ?? 'metadata'} src={mp4} poster={poster} aria-label={copy.video} />
         {!useHosted && <div class="video-languages" role="group" aria-label={copy.videoLanguage}>
           {videoVersions.map(([code, source]) => <button type="button" lang={code} data-video-source={source} aria-pressed={source === mp4 ? 'true' : 'false'}>{locales[code].name}</button>)}
         </div>}
@@ -113,7 +131,7 @@ const schema = {
           {article.samples.map(({ src, poster }, index) => {
             const [label, caption] = copy.examples[index];
             return <figure>
-              <video controls playsinline muted preload="none" src={src} poster={poster} aria-label={label} />
+              <video data-demo-id={article.slug+"-"+index} controls playsinline muted preload="none" src={src} poster={poster} aria-label={label} />
               <figcaption><h2>{label}</h2>{caption}</figcaption>
             </figure>;
           })}
@@ -133,6 +151,7 @@ const schema = {
         {article.relatedSlug && <p class="related"><a class="back" href={scenePath(locale, article.relatedSlug)}>{copy.related} <span aria-hidden="true">→</span></a></p>}
       </div>
     </article>}
+    <StoryLinks locale={locale}/>
   </main>
   <Attribution />
   <script>

@@ -1,0 +1,26 @@
+---
+import { discover } from '../../lib/dualcam-discovery.mjs';
+import { sceneArticles, scenePath } from '../../lib/dualcam-scenes.mjs';
+import { dualcamBlogPath } from '../../lib/dualcam-blog.mjs';
+const {locale}=Astro.props;
+const d=discover[locale];
+---
+{d && <section id="ideas" class="frame ideas" aria-labelledby="ideas-title">
+<header><h2 id="ideas-title">{d.heading}</h2><a href={dualcamBlogPath(locale)}>{d.all} →</a></header>
+<div class="ideas-grid">{d.shots.map(([slug,tag,line])=>{
+const article=sceneArticles.find(a=>a.slug===slug);
+return <a class="idea" href={scenePath(locale,slug)}>
+<img width="512" height="640" loading="lazy" decoding="async" src={article.translations[locale].cover??article.cover} alt=""/>
+<div><small>{tag}</small><h3>{line}</h3></div></a>
+})}</div>
+</section>}
+<style>
+.ideas{padding-top:clamp(40px,6vw,80px);scroll-margin-top:65px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+header a{font-weight:600;color:#245cd3}h2{font-size:clamp(28px,3.5vw,48px);letter-spacing:-.035em;line-height:1.3}
+.ideas-grid{display:grid;grid-template-columns:0.8fr 0.5625fr 1.33333fr;gap:clamp(16px,2vw,28px)}
+.idea img{display:block;border-radius:20px;aspect-ratio:4/5;width:100%;height:auto;object-fit:cover;object-position:center 35%;background:#eee}
+.idea:nth-child(2) img{aspect-ratio:9/16}.idea:nth-child(3) img{aspect-ratio:4/3}
+small{display:block;font-size:.92rem;color:#64646b;margin:16px 0 5px}h3{font-weight:620;font-size:clamp(19px,1.65vw,25px);line-height:1.35;letter-spacing:-.02em;text-wrap:pretty}.idea:hover h3{color:#245cd3}
+@media(max-width:700px){.ideas-grid{grid-template-columns:1fr;gap:18px}.idea{display:grid;grid-template-columns:30% 1fr;gap:18px;align-items:center}.idea img{border-radius:12px}.idea:nth-child(2) img{aspect-ratio:3/4;object-fit:contain;background:#17171b}small{margin-top:0}}
+</style>

@@ -232,3 +232,8 @@ html[lang=vi] .hero h1{font-size:clamp(35px,5.55vw,76px)}
   .lineup-stage .scene-hint{inset-inline-end:10px;}
   .lineup-controls{margin-top:10px;}
 }
+
+.camera-start{display:flex;justify-content:center;align-items:center;gap:12px 22px;flex-wrap:wrap;margin:22px auto 8px;font-size:16px;font-weight:600;color:var(--accent)}
+.camera-start a:first-child{color:white;background:var(--accent);padding:11px 22px;border-radius:99px}
+.camera-start a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){.camera-start{font-size:14px;gap:14px}.camera-start a:first-child{padding:10px 14px}}

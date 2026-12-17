@@ -22,9 +22,17 @@ if(/^\d+$/.test(config.providerToken||'')) {
 }
 el.addEventListener('click',()=>{try {track('dualcam_download_click',{language:document.documentElement.lang,source:attribution.source,campaign:articleCampaign||attribution.campaign,placement:el.dataset.placement||'body'});}catch{}});
 }
+const article=location.pathname.split('/').filter(Boolean).at(-1);
+for(const link of document.querySelectorAll<HTMLAnchorElement>('a[href*="/guides/"],a[href*="youtube.com/shorts/"],a[href*="/blog/"]')) {
+  link.addEventListener('click',()=>{try{track('dualcam_read_next',{language:document.documentElement.lang,from:article,to:link.pathname});}catch{}});
+}
+for(const play of document.querySelectorAll('[data-scene-play],[data-short-play]')) {
+  play.addEventListener('click',()=>{try{track('dualcam_embed_request',{language:document.documentElement.lang,article});}catch{}},{once:true});
+}
 const videos=[...document.querySelectorAll<HTMLVideoElement>('video')];
 for (const video of videos) {
-video.addEventListener('play',()=>{for(const other of videos)if(other!==video&&!other.paused)other.pause();});
+video.addEventListener('ended',()=>{if(video.dataset.demoId)try{track('dualcam_demo_end',{language:document.documentElement.lang,video:video.dataset.demoId});}catch{}},{once:true});
+  video.addEventListener('play',()=>{for(const other of videos)if(other!==video&&!other.paused)other.pause();});
 video.addEventListener('play',()=>{try{track('dualcam_demo_play',{language:document.documentElement.lang,source:attribution.source,video:video.dataset.demoId||'layout-simulator'});}catch{}},{once:true});
 }
 </script>

@@ -1,3 +1,4 @@
+import { discover } from '../dualcam-discovery.mjs';
 import { locales } from './locales.mjs';
 import { translations } from './translated-copy.js';
 
@@ -93,7 +94,9 @@ const labels = {
 };
 
 export function getCopy(locale) {
-  if (translations[locale]) return translations[locale];
+  const d=discover[locale];
+  if (translations[locale] && !d) return translations[locale];
   const {base}=locales[locale];
-  return {ui:words[base], cash:cashWords[base], editorial:content[base], sales:labels[base]};
+  const original=translations[locale] ?? {ui:words[base], cash:cashWords[base], editorial:content[base], sales:labels[base]};
+  return d ? {...original,ui:{...original.ui,title:d.title,description:d.lead,heroDescription:d.lead}} : original;
 }

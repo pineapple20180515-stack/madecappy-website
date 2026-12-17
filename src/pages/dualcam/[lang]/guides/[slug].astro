@@ -1,10 +1,17 @@
 ---
+import { discover } from '../../../../lib/dualcam-discovery.mjs';
+import { scenePath } from '../../../../lib/dualcam-scenes.mjs';
 import Layout from '../../../../layouts/DualCamMarketingLayout.astro';
 import copy from '../../../../data/dualcam-marketing.json';
 export function getStaticPaths(){return ['en','th','zh'].flatMap(lang=>['record-front-back','choose-a-layout'].map((slug,index)=>({params:{lang,slug},props:{locale:lang,index,slug}})));}
 const {locale,index,slug}=Astro.props;
+const code=({zh:'zh-Hans',en:'en-US',th:'th'})[locale];
+const learn=discover[code];
+const example=learn.shots[index];
 const d=copy[locale as keyof typeof copy];const home=locale==='zh'?'/dualcam/':`/dualcam/${locale}/`;
 ---
 <Layout locale={locale} guide={slug} title={`${d.guides[index][0]} | DualCam`} description={d.guides[index][1]}>
-<article class="guide-page wrap"><a class="text-link" href={home}>← {d.guideBack}</a><header><p class="eyebrow">DUALCAM</p><h1>{locale==='zh' ? (index===0?['如何同时录制','前后摄像头']:['如何选择','双摄布局']).map(t=><span style="display:inline-block">{t}</span>) : d.guides[index][0]}</h1><p class="intro">{d.guideSummary[index]}</p></header><div class="guide-body"><div><ol class="steps">{d.guideSteps[index].map(([title,text],i)=><li><span class="step-number">{i+1}</span><div><h2>{title}</h2><p>{text}</p></div></li>)}</ol><p class="small-note">{d.guideDisclaimer}</p><a class="button primary" href="https://apps.apple.com/app/id6774681432" data-store-link data-placement="guide">{d.download} ↗</a></div><figure><img src={`/dualcam/media/ui29-${locale}-${index===0?'video':'layouts'}.webp`} width="720" height="1561" alt={index===0?d.shots[2]:d.shots[3]}/><figcaption>{d.imageNote}</figcaption></figure></div></article>
+<article class="guide-page wrap"><a class="text-link" href={home}>← {d.guideBack}</a><header><p class="eyebrow">DUALCAM</p><h1>{locale==='zh' ? (index===0?['如何同时录制','前后摄像头']:['如何选择','双摄布局']).map(t=><span style="display:inline-block">{t}</span>) : d.guides[index][0]}</h1><p class="intro">{d.guideSummary[index]}</p></header><div class="guide-body"><div><ol class="steps">{d.guideSteps[index].map(([title,text],i)=><li><span class="step-number">{i+1}</span><div><h2>{title}</h2><p>{text}</p></div></li>)}</ol><section class="guide-example"><h2>{learn.try}</h2><p>{index===0 ? learn.tip : learn.why}</p><a class="text-link" href={scenePath(code,example[0])}>{example[2]} →</a></section><p class="small-note">{d.guideDisclaimer}</p><a class="button primary" href="https://apps.apple.com/app/id6774681432" data-store-link data-placement="guide">{d.download} ↗</a></div><figure><img src={`/dualcam/media/ui29-${locale}-${index===0?'video':'layouts'}.webp`} width="720" height="1561" alt={index===0?d.shots[2]:d.shots[3]}/><figcaption>{d.imageNote}</figcaption></figure></div></article>
 </Layout>
+
+<style>.guide-example{margin:28px 0;padding:22px 0;border-block:1px solid #8886}.guide-example h2{font-size:1.2rem}.guide-example p{line-height:1.7;margin:10px 0}.guide-example a{display:inline-block;padding:8px 0}</style>
