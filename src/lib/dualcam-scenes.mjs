@@ -1,3 +1,5 @@
+import dc20261218zh from '../data/dualcam-liang-wan-ting-zai-zhou.json';
+import dc20261218th from '../data/dualcam-where-did-my-eyes-go.json';
 import nextWednesday from '../data/dualcam-next-wednesday.json';
 import dcDec15zh from '../data/dualcam-mom-in-the-shot.json';
 import dcDec15en from '../data/dualcam-who-opens-monday.json';
@@ -24,6 +26,6 @@ import { catStory, liveStory } from '../data/dualcam-cats-and-live.mjs';
 import wedding from '../data/dualcam-wedding-story.json';
 import { dualcamBlogPath } from './dualcam-blog.mjs';
 
-export const sceneArticles = [nextWednesday, dcDec15zh, dcDec15en, dcDec15th, dcDec14zh, dcDec14en, dcDec14th, aroundTheCorner, reedsAndHeron, firstPanFlip, handmadeGift, firstNameAtHome, birthday, concert, flowers, skate, selfieWindows, riverDad, pottery, market, summit, marathon, catStory, liveStory, wedding];
+export const sceneArticles = [dc20261218zh, dc20261218th, nextWednesday, dcDec15zh, dcDec15en, dcDec15th, dcDec14zh, dcDec14en, dcDec14th, aroundTheCorner, reedsAndHeron, firstPanFlip, handmadeGift, firstNameAtHome, birthday, concert, flowers, skate, selfieWindows, riverDad, pottery, market, summit, marathon, catStory, liveStory, wedding];
 export const scenePath = (locale, slug) => dualcamBlogPath(locale) + slug + '/';
 export const sceneLocale = (article, locale) => Object.hasOwn(article.translations, locale) ? locale : (article.localeFallbacks?.[locale] ?? 'en-US');

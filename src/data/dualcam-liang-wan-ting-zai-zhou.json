@@ -1,0 +1,46 @@
+{
+  "slug": "liang-wan-ting-zai-zhou",
+  "date": "2026-12-18",
+  "series": "2026-12-18",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "translations": {
+    "zh-Hans": {
+      "title": "三年没跑堂，姐一喊单，我又应了一声",
+      "searchTitle": "用 iPhone 前后双摄同录，把喊单和我那声「哎」拍进一条视频",
+      "description": "我在石湾卖出第一只蓝边碗。姐姐只想录给粥店的熟客看，结果我在画中画小窗里，露了三年前的老底。",
+      "paragraphs": [
+        "今天第一单是我姐。她挑了那只蓝边碗，我把牛皮纸往中间一拢，她一把给按住了。",
+        "「别包！给我拍条片。」我低头一看，空的。还不如明早盛上热粥，撒把葱，再拍呢。",
+        "她说明早开档前，就想让老街坊先看看这个碗。碗能带走，做碗的得留下来看摊。上次她跟林叔说我现在做陶了，林叔还当她唬人。",
+        "我在她店里跑堂那几年，林叔隔老远就能认出我的背影。都走了三年了，碰见我，头一句还是叫我加葱。",
+        "那就露个脸吧。我用 DualCam 开了「同时拍」，双手把手机举起来，后摄对着她和碗。左上角那个小窗里，我等着点个头，等她把话说完。",
+        "她问完街坊换碗行不行，眼睛往我肩膀后头一瞟，扯开嗓门来了一句，「两碗艇仔粥——」",
+        "「哎！」",
+        "我肩膀都跟着提了一下。面前明明就一只空碗，我已经想往里跑了。她憋不住笑，我看看屏幕。得，刚才我这张脸也在里面。",
+        "就用这条吧。林叔，加葱不加？"
+      ],
+      "stepsTitle": "我怎么把喊单的人和接单的人一起录下来？",
+      "steps": "我站在柜台里面，后摄拍姐姐和碗，前摄留给自己。双手握稳，等两个画面都动起来，在她喊之前就按下录像键。",
+      "result": "只拍姐姐，能听见我应声。留下前摄小窗，就连我那一下想转身的动作也看得见。",
+      "cta": "下载 DualCam 画中画相机",
+      "note": "本片为 AI 创作的虚构故事。演示使用模拟器中的 DualCam 原生界面和预制素材，前后同录需兼容设备。",
+      "video": "播放《两碗艇仔粥》",
+      "videoNote": "听到那声「哎」，看看左上角的我。",
+      "cover": "/dualcam/media/liang-wan-ting-zai-zhou/zh-cover.jpg",
+      "poster": "/dualcam/media/liang-wan-ting-zai-zhou/zh-poster.jpg",
+      "output": "/dualcam/media/liang-wan-ting-zai-zhou/zh-preview.jpg"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "zh-Hans": "/dualcam/media/liang-wan-ting-zai-zhou/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_liang_wan_ting_zai_zhou_zh"
+  },
+  "cover": "/dualcam/media/liang-wan-ting-zai-zhou/zh-cover.jpg",
+  "preload": "none"
+}
