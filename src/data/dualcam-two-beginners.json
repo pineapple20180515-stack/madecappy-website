@@ -1,0 +1,50 @@
+{
+  "slug": "two-beginners",
+  "date": "2026-12-19",
+  "series": "2026-12-19",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "translations": {
+    "zh-Hans": {
+      "title": "我喊了声「教练」，对面也喊了声「教练」",
+      "searchTitle": "怎么用 iPhone 前后双摄录下两个人同时开口的反应｜DualCam",
+      "description": "我和满满去滑雪，出门前都指望对方当教练。闺蜜群问谁带谁，我用 iPhone 前后双摄录下了答案。这里有 DualCam 画中画的摆位、按键和成片回看。",
+      "paragraphs": [
+        "「教练好！」",
+        "满满冲我这边喊了一声。我还扭头找了一下，心想，教练来了？",
+        "她朋友圈里有张滑雪照。雪板往身边一立，护目镜推到头顶，特别像那么回事。我看完就跟她约了西岭。这下好了，有人带我，教练钱也省了。",
+        "周六早上六点爬起来，到了雪场还得坐着等通知。闺蜜群又在催视频了。满满说，她们想知道，今天到底哪个带哪个？",
+        "「来，咱俩一起答。」",
+        "我打开 DualCam，把手机竖在我俩中间。大画面里她刚理好领子，左上角的小窗里，我还在憋笑。",
+        "「三、二、一！」",
+        "「教练！」",
+        "怎么有两声？",
+        "我俩一下都笑不出来了。「你也不会啊？」",
+        "她说，板子是借来拍照的。又反过来问我，乔乔，你去年不都去了三趟吗？",
+        "嗯。陪人拍照，去了三趟。",
+        "后来满满冲那边喊了声「老师，您好！」这回我没再回头找。我赶紧比了个二。对，两个人，都是头一回，能一起学吗？"
+      ],
+      "stepsTitle": "两个人一起喊出答案，怎么把两张脸都拍进去？",
+      "steps": "等两个画面都动起来，按一下红色录像键。看到红方块，就可以数「三、二、一」。答完再等两秒，等对面那个人听明白了再停。我们这条最好笑的地方，就在喊完「教练」之后。",
+      "result": "满满刚才还在笑，忽然就愣住了。我把目光挪到左上角，才发现自己也一模一样。",
+      "cta": "下载 DualCam 画中画相机",
+      "note": "本片是 DualCam 的 AI 虚构短剧。演示使用模拟器中的原生界面和预制画面，前后同录需兼容设备。",
+      "video": "播放《教练坐哪边？》",
+      "videoNote": "倒数结束，看看我俩嘴角的变化。",
+      "cover": "/dualcam/media/two-beginners/zh-cover.jpg",
+      "poster": "/dualcam/media/two-beginners/zh-poster.jpg",
+      "output": "/dualcam/media/two-beginners/zh-preview.jpg"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "zh-Hans": "/dualcam/media/two-beginners/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_two_beginners_zh"
+  },
+  "cover": "/dualcam/media/two-beginners/zh-cover.jpg",
+  "preload": "none"
+}
