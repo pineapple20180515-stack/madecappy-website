@@ -15,6 +15,7 @@ export function shotGuide(locale, slug) {
 // Positions in each original edit, not shared timestamps across languages.
 // Each strip shows the same sequence: where the phone is, camera state, result.
 export const shotCues = {
+  'six-is-for-humans': {"lang": "th", "intro": "แตะภาพเพื่อดูฉากนี้ในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[25.7, "นั่งหันหาน้อง"], [28.96, "ปุ่มบันทึก"], [31.63, "หันกลับมา"]]},
   'liang-wan-ting-zai-zhou': {"lang": "zh-Hans", "intro": "点画面，从这一秒看原片", "back": "回到拍法", "clips": [[28.8, "隔着柜台"], [34.72, "按下录像"], [38.93, "我应了一声"]]},
   'where-did-my-eyes-go': {"lang": "th", "intro": "แตะภาพเพื่อดูฉากนี้ในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[23.1, "นั่งตรงข้ามคนวาด"], [32.05, "ปุ่มบันทึก"], [36.65, "หัวเราะตามรูป"]]},
   'mom-in-the-shot': {

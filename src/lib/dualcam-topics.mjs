@@ -1,6 +1,7 @@
 // Explicit by slug so an unfamiliar shooting mode never inherits recording advice.
 // The second item points to a related story, only when the translation exists.
 export const storyTopics = {
+  'six-is-for-humans': ['pip', 'first-name-at-home'],
   'liang-wan-ting-zai-zhou': ['pip', 'mom-in-the-shot'],
   'where-did-my-eyes-go': ['pip', 'next-wednesday'],
   'christmas-photo-card': ['sequential', 'wedding-aisle-reaction'],
