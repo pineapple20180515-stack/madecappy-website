@@ -1,0 +1,45 @@
+{
+  "slug": "save-my-spot",
+  "date": "2026-12-19",
+  "series": "2026-12-19",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "translations": {
+    "en-US": {
+      "title": "He had one rule about the foster cat",
+      "searchTitle": "How to film a foster cat and your reaction on iPhone | DualCam",
+      "description": "I owed the rescue a quick update. Our foster cat was asleep in the one chair she wasn’t allowed on. Then my husband told me where he was sleeping.",
+      "paragraphs": [
+        "“No cats on my chair.” Ben had exactly one rule before we brought our first foster home.",
+        "By eight that night, my husband had his hand up like a crossing guard in our living room. I stopped short of the squeaky floorboard. He looked down. There she was, fast asleep on his lap.",
+        "I offered to move her. He whispered that it had taken her an hour to fall asleep. Fair enough. I still owed the rescue a video, so I asked if he’d say hi with me.",
+        "I opened DualCam on my iPhone. Ben and the cat filled the rear view. There I was in the little window at the top left, trying to sound like a responsible adult. “Hey, y’all. She’s settled in.”",
+        "“I’ll sleep here.”",
+        "I tried to swallow a laugh. You can see exactly how well that went in the little window. When I put the phone down, I reminded him what that chair did to his neck last time. He asked me to bring him the flat pillow. The blue one. He meant it.",
+        "“Thought that was your chair.”",
+        "“It’s hers till Monday.”"
+      ],
+      "stepsTitle": "How do I keep a sleeping cat and my own reaction in one video?",
+      "steps": "Record with both iPhone cameras at once in DualCam’s Video mode on a compatible device. Leave a little space above the chair for the front camera window. If I’d turned the phone around to catch my reaction, I’d have missed Ben saying it with a straight face.",
+      "result": "The big picture explains why he whispered. The little one caught me trying not to wake her up.",
+      "cta": "Get DualCam – Front & Back for iPhone",
+      "note": "A fictional AI short by DualCam. The demo uses the native app in a simulator with prerecorded scenes. Simultaneous capture requires a compatible device.",
+      "video": "Play Save My Spot",
+      "videoNote": "AI short with a DualCam simulator demo. Watch the corner when Ben decides where he’s sleeping.",
+      "cover": "/dualcam/media/save-my-spot/en-cover.jpg",
+      "poster": "/dualcam/media/save-my-spot/en-poster.jpg",
+      "output": "/dualcam/media/save-my-spot/en-preview.jpg"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/save-my-spot/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_save_my_spot_en"
+  },
+  "cover": "/dualcam/media/save-my-spot/en-cover.jpg",
+  "preload": "none"
+}

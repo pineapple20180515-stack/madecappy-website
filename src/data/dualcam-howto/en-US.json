@@ -418,5 +418,26 @@
       "Should I tilt down to follow the key?",
       "Frame the speaker’s hands and eyes together before you start. Holding that angle lets you watch the key rise while the front camera keeps your own expression in view."
     ]
+  },
+  "save-my-spot": {
+    "title": "How do I keep a sleeping cat and my own reaction in one video?",
+    "steps": [
+      [
+        "Frame the chair without getting closer",
+        "Stand where the floor won’t creak. Hold the phone upright with both hands. In the rear view, frame the chair from his head to his knees. Leave room in the top left for your face."
+      ],
+      [
+        "Check both views and tap Record",
+        "In DualCam, choose Video and check for Together. Tap the six dots beside Record, then Layout → Picture-in-Picture. Move your selfie window clear of both faces and the cat. Tap Record and look for the red square."
+      ],
+      [
+        "Wait for the laugh",
+        "Hold the phone steady through the reply. Let the laugh finish, then tap Stop. This short cuts straight to the recorded view and skips the stop tap. The captions were added in editing."
+      ]
+    ],
+    "faq": [
+      "What if the little window covers the cat?",
+      "Move the window to the wall above the chair before recording. If the cat stretches, keep the phone still and let her settle. There’s no need to move her for the shot."
+    ]
   }
 }
