@@ -1,6 +1,7 @@
 // Explicit by slug so an unfamiliar shooting mode never inherits recording advice.
 // The second item points to a related story, only when the translation exists.
 export const storyTopics = {
+  'save-the-crooked-one': ['pip', 'liang-wan-ting-zai-zhou'],
   'one-last-stamp': ['pip', 'handmade-gift-reveal'],
   'no-sulking': ['pip', 'six-is-for-humans'],
   'save-my-spot': ['pip', 'first-name-at-home'],

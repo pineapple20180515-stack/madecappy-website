@@ -1,0 +1,47 @@
+{
+  "slug": "save-the-crooked-one",
+  "date": "2026-12-20",
+  "series": "2026-12-20",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "translations": {
+    "zh-Hans": {
+      "title": "那只歪的，给我留着",
+      "searchTitle": "怎么用 iPhone 前后双摄拍包饺子和朋友的反应｜DualCam",
+      "description": "冬至快到了，我和室友提前试包饺子。她想把那只歪得像拖鞋的拆了，我偏要留着。拿 DualCam 拍给她看，这回我的笑脸也录了进去。",
+      "paragraphs": [
+        "「哎，别拆！」",
+        "今年冬至我又得上晚班，周末难得有空，和岚姐在家提前试包饺子。案板上两个没下锅的饺子挺漂亮的，旁边小碟子里，还有一只歪的。",
+        "她嫌歪，非要重包。我一眼就认出来了。去年冬至我下晚班，她给我留的就长这样。",
+        "那时候我拍了张照，笑了她半天。她以为我在笑她手艺差。",
+        "「你以为我笑你啊？来，这回把我也拍进去。」我打开 DualCam，把手机竖起来。大画面能看到她和小碟子，左上角的小窗里是我自己。",
+        "我说，冬至我又上晚班，今天先录个视频点菜。让她把碟子转过来一点。",
+        "「像不像只拖鞋？」",
+        "认出来了，就是它！我笑得眼睛都眯住了。我把手机往下放了些，岚姐问我是不是真没嫌它丑。",
+        "去年那么晚回家，我本来还以为得泡面。结果一掀锅盖，里头躺着只拖鞋。",
+        "岚姐说，行，今年冬至给我包一双。我赶紧补了一句，得分左右脚哦。"
+      ],
+      "stepsTitle": "拍朋友做的小手工，怎么把东西和两个人的反应一起录下来？",
+      "steps": "先确认两个画面都在动，点一下红色录像键，看到红方块后再请朋友转碟。别急着停，等她看见你笑、把话说完，再点停止。这段短剧剪辑跳过了停止录像操作，直接切到了预制成片；字幕为后期添加。",
+      "result": "大画面里的碟子刚转过来，小窗里的我已经忍不住笑了。两个画面一起看，才知道我为什么坚持要那一只。",
+      "cta": "下载 DualCam 画中画相机",
+      "note": "本片是 DualCam 产品推广用的 AI 虚构短剧。演示使用模拟器中的应用原生界面和预制画面，剪辑省略了停止录像操作，前后同录需兼容设备。",
+      "video": "播放《那只歪的，给我留着》",
+      "videoNote": "阿岚转过小碟的时候，看看左上角的小唐。",
+      "cover": "/dualcam/media/save-the-crooked-one/zh-cover.jpg",
+      "poster": "/dualcam/media/save-the-crooked-one/zh-poster.jpg",
+      "output": "/dualcam/media/save-the-crooked-one/zh-preview.jpg"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "zh-Hans": "/dualcam/media/save-the-crooked-one/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_save_the_crooked_one_zh"
+  },
+  "cover": "/dualcam/media/save-the-crooked-one/zh-cover.jpg",
+  "preload": "none"
+}
