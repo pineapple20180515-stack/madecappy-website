@@ -15,6 +15,7 @@ export function shotGuide(locale, slug) {
 // Positions in each original edit, not shared timestamps across languages.
 // Each strip shows the same sequence: where the phone is, camera state, result.
 export const shotCues = {
+  'no-sulking': {"lang": "th", "intro": "แตะภาพเพื่อดูฉากนี้ในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[25.7, "จัดมุมให้เห็นกระดาน"], [27.6, "ปุ่มบันทึก"], [30.6, "สีหน้าตอนแพ้"]]},
   'save-my-spot': {"lang": "en-US", "intro": "Play each moment in the film", "back": "Back to the steps", "clips": [[19.36, "Frame the chair"], [21.98, "Record button"], [26.96, "My reaction"]]},
   'two-beginners': {"lang": "zh-Hans", "intro": "点画面，从这一秒看原片", "back": "回到拍法", "clips": [[14.87, "面对面坐"], [18.83, "按下录像"], [20.27, "同时喊教练"]]},
   'six-is-for-humans': {"lang": "th", "intro": "แตะภาพเพื่อดูฉากนี้ในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[25.7, "นั่งหันหาน้อง"], [28.96, "ปุ่มบันทึก"], [31.63, "หันกลับมา"]]},
