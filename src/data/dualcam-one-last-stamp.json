@@ -1,0 +1,45 @@
+{
+  "slug": "one-last-stamp",
+  "date": "2026-12-20",
+  "series": "2026-12-20",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "translations": {
+    "en-US": {
+      "title": "She got one last stamp",
+      "searchTitle": "How to film a DIY gift-wrap reveal with both iPhone cameras | DualCam",
+      "description": "I gave my friend Dani one shot at finishing our homemade wrapping paper. The flamingo came out upside down. The little camera window caught me changing my mind.",
+      "paragraphs": [
+        "Last year, Dani got handprints all over the wrapping paper for our friend Jules. So this year, she was on tape duty.",
+        "We had ten minutes till we had to leave. I had one good sheet of paper, three pink flamingos stamped in a row, and one last blank spot. Dani reached for the stamp.",
+        "“One flamingo, Bea. I’ve got this.” She even showed me her clean hands. Fine. One flamingo.",
+        "I opened DualCam to film the making-of for Jules. I held my iPhone so the rear view had Dani and the sheet of paper, with my face tucked into the little window at the top left.",
+        "She pressed down the stamp and lifted it. “He’s upside down!”",
+        "“He’s diving.” She kept such a straight face that I completely lost it.",
+        "Once I lowered the phone, Dani offered to cut that part off. Absolutely not. He was going right on top of the box. Jules was gonna love him.",
+        "Next year I’m on tape duty."
+      ],
+      "stepsTitle": "How do I film a craft reveal and my own reaction at the same time?",
+      "steps": "Check that both previews move, tap Record, and look for the red square. Give your friend the go-ahead. Hold the phone still through the lift, the reply, and the laugh, then tap Stop. The short cuts to the prepared recorded view and skips the stop tap; captions are added in editing.",
+      "result": "The big view shows Dani with her upside-down flamingo; the little window catches me laughing before she even finishes her explanation.",
+      "cta": "Get DualCam – Front & Back for iPhone",
+      "note": "A fictional AI short promoting DualCam. The demo uses the native app in a simulator with prerecorded scenes. Editing cuts to the prepared view and skips tapping Stop. Simultaneous capture requires a compatible device.",
+      "video": "Play One Last Stamp",
+      "videoNote": "Watch the corner when Dani lifts the stamp. Fictional AI short with a DualCam simulator demo.",
+      "cover": "/dualcam/media/one-last-stamp/en-cover.jpg",
+      "poster": "/dualcam/media/one-last-stamp/en-poster.jpg",
+      "output": "/dualcam/media/one-last-stamp/en-preview.jpg"
+    }
+  },
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/one-last-stamp/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_one_last_stamp_en"
+  },
+  "cover": "/dualcam/media/one-last-stamp/en-cover.jpg",
+  "preload": "none"
+}
