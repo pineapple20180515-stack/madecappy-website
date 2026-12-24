@@ -30,6 +30,7 @@ const cards = sceneArticles.flatMap(entry => {
   if (!content) return [];
   return [{
     code, title: content.title, description: content.description, date: entry.date,
+    example: content.guideExample,
     cover: content.cover ?? entry.cover, href: scenePath(code, entry.slug), technique: copy[storyTopics[entry.slug]?.[0]],
     slug:entry.slug, hasGuide: Boolean(shotGuide(code,entry.slug) || content.steps), preserveFrame: Boolean(entry.mp4),
   }];
@@ -118,7 +119,7 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
         </div>
       </a>
     </article>
-    {latest.hasGuide && <a class="shoot" href={latest.href+'#how-to'} hreflang={latest.code} aria-label={howLabel(locale,latest.slug)+' · '+latest.title}>{howLabel(locale,latest.slug)} <span aria-hidden="true">→</span></a>}
+    {latest.hasGuide && <a class="shoot" href={latest.href+'#how-to'} hreflang={latest.code} aria-label={(latest.example || howLabel(locale,latest.slug))+' · '+latest.title}>{latest.example || howLabel(locale,latest.slug)} <span aria-hidden="true">→</span></a>}
     </div>
     {faq && <section class="questions" aria-labelledby="questions-heading">
       <h2 id="questions-heading">{faq.heading}</h2>
@@ -140,7 +141,7 @@ const showLanguage = (code: string) => code !== locale && !(locale === 'en-GB' &
           </div>
         </a>
       </article>
-      {card.hasGuide && <a class="shoot" href={card.href+'#how-to'} hreflang={card.code} aria-label={howLabel(locale,card.slug)+' · '+card.title}>{howLabel(locale,card.slug)} <span aria-hidden="true">→</span></a>}
+      {card.hasGuide && <a class="shoot" href={card.href+'#how-to'} hreflang={card.code} aria-label={(card.example || howLabel(locale,card.slug))+' · '+card.title}>{card.example || howLabel(locale,card.slug)} <span aria-hidden="true">→</span></a>}
       </div>)}</div>
     </section>
     <div class="blog-download">

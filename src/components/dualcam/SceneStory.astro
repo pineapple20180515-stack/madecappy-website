@@ -36,6 +36,12 @@ const embedUrl = short ? 'https://www.youtube-nocookie.com/embed/' + short + '?a
 const playLabel = copy.video;
 const shortLabel = locale==='th' && videoLocale==='en-US' ? 'ดูคลิปภาษาอังกฤษบน YouTube Shorts' : 'YouTube Shorts';
 const title = copy.searchTitle;
+// Standalone stories can pair a reader's question with a short, visible answer.
+// Earlier editions keep their original headings, reading order and player.
+const hasAnswer = Boolean(copy.question && copy.directAnswer);
+const headline = hasAnswer ? copy.question : copy.title;
+const duration = article.mp4?.[locale] && Number.isFinite(copy.durationSeconds) && copy.durationSeconds > 0
+  ? `PT${copy.durationSeconds}S` : undefined;
 const player = mp4 && (useHosted || !short) ? {contentUrl:new URL(mp4,Astro.site).href} : short ? {embedUrl:'https://www.youtube-nocookie.com/embed/'+short} : null;
 const richSources = import.meta.glob('../../data/dualcam-stories/*/*.mdx',{query:'?raw',import:'default'});
 const source=RichBody ? String(await richSources[`../../data/dualcam-stories/${article.slug}/${locale}.mdx`]()) : '';
@@ -50,13 +56,15 @@ const clips=examples.filter(item=>item.src&&item.poster).map(item=>({
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
-  headline: copy.title,
+  headline,
+  ...(hasAnswer ? {abstract:copy.directAnswer} : {}),
   url:canonical,
   isPartOf: {'@type':'Blog',url:new URL(dualcamBlogPath(locale),Astro.site).href},
   ...(clips.length ? {video:clips} : {}),
   ...(player && poster && !RichBody ? {video:{
     '@type':'VideoObject',name:copy.title,description:copy.description,
     thumbnailUrl:new URL(poster,Astro.site).href, uploadDate:article.date,
+    ...(duration && 'contentUrl' in player ? {duration,inLanguage:locale} : {}),
     url:canonical,...player
   }} : {}),
   description: copy.description,
@@ -80,7 +88,7 @@ const schema = {
   <link rel="alternate" hreflang="x-default" href={new URL(scenePath(variants.includes('en-US') ? 'en-US' : variants.includes('th') ? 'th' : variants[0], article.slug), Astro.site).href} />
   <link rel="icon" href="/dualcam/icon.png" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content={copy.title} />
+  <meta property="og:title" content={headline} />
   <meta property="og:description" content={copy.description} />
   <meta property="og:image" content={new URL(cover, Astro.site).href} />
   <meta property="og:url" content={canonical} />
@@ -107,10 +115,11 @@ const schema = {
         <StoryDate {locale} slug={article.slug} date={article.date} hasGuide={Boolean(how || copy.steps)}/>
       </header>
       <RichBody />
-    </article> : <article class:list={{'has-short': Boolean(short || mp4), 'has-samples': Boolean(article.samples)}}>
+    </article> : <article class:list={{'has-short': Boolean(short || mp4), 'has-samples': Boolean(article.samples), 'has-answer': hasAnswer}} data-story={article.slug}>
       <header class="story-heading">
         <a class="back" href={dualcamBlogPath(locale)}>{blogLabels[locale]}</a>
-        <h1>{copy.title}</h1>
+        <h1>{headline}</h1>
+        {hasAnswer && <p class="direct-answer">{copy.directAnswer}</p>}
         <StoryDate {locale} slug={article.slug} date={article.date} hasGuide={Boolean(how || copy.steps)}/>
       </header>
       {short && !useHosted && <figure class="short">
@@ -132,10 +141,11 @@ const schema = {
         </div>}
         <figcaption>{useHosted && shortUrl ? <a href={shortUrl} target="_blank" rel="noopener noreferrer">{shortLabel} · <bdi lang={videoLocale}>{locales[videoLocale].name}</bdi> <span aria-hidden="true">↗</span></a> : copy.videoNote}</figcaption>
         {cues && <a class="back-to-guide" href="#how-to" hidden>{cues.back} ↓</a>}
-        {downloadCampaign && <a class="button primary scene-download" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={article.slug}>{copy.cta}</a>}
+        {downloadCampaign && <a class="button primary scene-download" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={hasAnswer ? 'story-player' : article.slug}>{copy.cta}</a>}
       </figure>}
       <div class="story-copy">
-        {copy.paragraphs.map(paragraph => <p>{paragraph}</p>)}
+        {hasAnswer && <h2 class="story-title">{copy.title}</h2>}
+        {copy.paragraphs.filter(p => !hasAnswer || p !== copy.directAnswer).map(paragraph => <p>{paragraph}</p>)}
         {output && <figure class="result">
           <img src={output} width={article.outputWidth ?? 720} height={article.outputHeight ?? 960} alt={copy.result} loading="lazy" decoding="async" />
           <figcaption>{copy.result}</figcaption>
@@ -151,7 +161,7 @@ const schema = {
         </div>}
         {copy.note && <p class="note">{copy.note}</p>}
         {how ? <ShotGuide {locale} slug={article.slug} video={mp4} /> : copy.steps && <section id="how-to" class="steps"><h2>{copy.stepsTitle}</h2><p>{copy.steps}</p></section>}
-        {!(downloadCampaign && mp4) && <a class="button primary" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={article.slug}>{copy.cta}</a>}
+        {(hasAnswer || !(downloadCampaign && mp4)) && <a class="button primary" href={download} data-store-link data-store-campaign={downloadCampaign} data-placement={hasAnswer ? 'story-steps' : article.slug}>{copy.cta}</a>}
         {copy.offerTitle && <section class="offer">
           <h2>{copy.offerTitle}</h2>
           <p>{copy.offerIntro}</p>
@@ -164,7 +174,7 @@ const schema = {
         {article.relatedSlug && <p class="related"><a class="back" href={scenePath(locale, article.relatedSlug)}>{copy.related} <span aria-hidden="true">→</span></a></p>}
       </div>
     </article>}
-    <StoryLinks {locale} slug={article.slug}/>
+    <StoryLinks {locale} slug={article.slug} showLayout={hasAnswer}/>
   </main>
   <Attribution />
   <script>
@@ -202,6 +212,11 @@ const schema = {
   .story-heading { grid-area: title; }
   .story-copy { grid-area: copy; }
   h1 { margin-block: 16px 0; font-size: clamp(2rem, 4.9vw, 3.8rem); line-height: 1.14; text-wrap: balance; overflow-wrap: anywhere; }
+  .has-answer h1 { font-size: clamp(1.65rem, 4.1vw, 2.65rem); line-height: 1.24; }
+  .has-answer:lang(th) h1 { line-height: 1.42; }
+  .direct-answer { color: #deebc2; font-size: 1.08rem; line-height: 1.7; margin-block: 16px 0; text-wrap: pretty; }
+  .story-title { font-size: 1.45rem; line-height: 1.5; margin-block: 10px 14px; }
+  .has-answer .button { max-width: 100%; white-space: normal; text-align: center; }
   p { margin-block: 0 1.05rem; font-size: 1.04rem; line-height: 1.85; }
   .back, .short a { color: #ebce86; text-decoration: underline; text-underline-offset: .2em; }
   .result { width: min(100%, 410px); margin: 28px auto; }
@@ -243,6 +258,10 @@ const schema = {
   @media (max-width: 700px) {
     article.has-short { grid-template-columns: minmax(0,1fr); grid-template-areas: "title" "player" "copy"; }
     .short { width: min(100%,310px); margin-block-end: 24px; }
+    .has-answer .short { width: min(100%,310px, max(230px,32svh)); }
+    .has-answer .direct-answer { font-size: 1rem; margin-block-start: 12px; }
+    .has-answer .story-heading :global(.byline) { font-size: .81rem; gap: .45em; margin-block: 8px 14px; }
+    .has-answer .scene-download { font-size: .94rem; padding-inline: 14px; }
   }
   article.rich-story { max-width: none; }
   .rich-story :global(p), .rich-story :global(li) { font-size: 1.08rem; line-height: 1.85; margin-block: .8rem; }

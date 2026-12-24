@@ -5,7 +5,7 @@ import { release24Path } from '../../lib/dualcam-release-24.mjs';
 import { showcasePath } from '../../lib/dualcam-showcase/locales.mjs';
 import { storyTopics } from '../../lib/dualcam-topics.mjs';
 import indexCopy from '../../data/dualcam-blog-index.json';
-const {locale, slug}=Astro.props;
+const {locale, slug, showLayout = false}=Astro.props;
 const d=discover[locale];
 const [mode, nextSlug] = storyTopics[slug] ?? [];
 const related = sceneArticles.find(entry => entry.slug === nextSlug)?.translations?.[locale];
@@ -20,6 +20,7 @@ const primary = mode === 'sequential' ? [release24Path(locale)+'#demo', copy.seq
 {(primary || related) && <aside class="shot-links">
   <h2>{related ? copy.more : copy.choose}</h2>
   {primary && <a href={primary[0]}>{primary[1]} <span aria-hidden="true">→</span></a>}
+  {showLayout && d && mode === 'pip' && <a href={'/dualcam/'+d.code+'/guides/choose-a-layout/'}>{d.layout} <span aria-hidden="true">→</span></a>}
   {related && <a href={scenePath(locale,nextSlug)}>{related.title} <span aria-hidden="true">→</span></a>}
 </aside>}
 <style>

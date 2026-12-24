@@ -20,9 +20,23 @@ if(/^\d+$/.test(config.providerToken||'')) {
   url.searchParams.set('mt','8');
   el.href=url.href;
 }
-el.addEventListener('click',()=>{try {track('dualcam_download_click',{language:document.documentElement.lang,source:attribution.source,campaign:articleCampaign||attribution.campaign,placement:el.dataset.placement||'body'});}catch{}});
+const story = el.closest<HTMLElement>('[data-story]')?.dataset.story;
+el.addEventListener('click',()=>{try {track('dualcam_download_click',{
+  language:document.documentElement.lang, source:attribution.source,
+  campaign:articleCampaign||attribution.campaign, placement:el.dataset.placement||'body',
+  ...(story ? {article:story} : {})
+});}catch{}});
 }
 const article=location.pathname.split('/').filter(Boolean).at(-1);
+for(const link of document.querySelectorAll<HTMLAnchorElement>('[data-story] [data-howto-link],[data-story] [data-shot-seek]')) {
+  link.addEventListener('click',()=>{
+    const seconds = link.dataset.shotSeek;
+    try{track('dualcam_story_step_click',{
+      language:document.documentElement.lang,article,
+      action:seconds ? 'chapter' : 'how-to', ...(seconds ? {seconds:Number(seconds)} : {})
+    });}catch{}
+  });
+}
 for(const link of document.querySelectorAll<HTMLAnchorElement>('a[href*="/guides/"],a[href*="youtube.com/shorts/"],a[href*="/blog/"]')) {
   link.addEventListener('click',()=>{try{track('dualcam_read_next',{language:document.documentElement.lang,from:article,to:link.pathname});}catch{}});
 }
