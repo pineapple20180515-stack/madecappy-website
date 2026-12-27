@@ -1,0 +1,43 @@
+{
+  "slug": "dumplings-in-two-halves",
+  "date": "2026-12-27",
+  "series": "2026-12-27",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "shorts": {},
+  "mp4": {
+    "zh-Hans": "/dualcam/media/dumplings-in-two-halves/zh.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "zh-Hans": "dc_blog_dumplings_in_two_halves_zh"
+  },
+  "cover": "/dualcam/media/dumplings-in-two-halves/zh-cover.jpg",
+  "preload": "metadata",
+  "translations": {
+    "zh-Hans": {
+      "title": "给那只露馅的饺子留个位置",
+      "searchTitle": "iPhone 前后双摄时，小窗挡住食物怎么办？ | DualCam",
+      "description": "用一盘饺子演示 DualCam 同时拍的上下布局。看清左下角白点、六点菜单和 Pro 标识，拍前确认盘沿和表情都在画面里。",
+      "paragraphs": [
+        "我包的那只最好认，封口没捏紧，露了一点馅。举起手机一看，四只都在，偏偏那点馅让左上角的我挡住了。",
+        "我把盘子放在上半格，自己留在下面。这样一来，能看清是哪只饺子，也能看见我忍不住笑的样子。"
+      ],
+      "stepsTitle": "怎么把盘子放上面、表情放下面？",
+      "steps": "右下角的六点按钮会打开布局面板。本片选的是第一排中间的「上下」，带 Pro 标识。选完先看上格的盘沿，再看下格的脸。",
+      "result": "同一次录制的导出画面，上格四只饺子，下格是我的表情。",
+      "cta": "下载 DualCam 画中画相机",
+      "note": "DualCam 2.6（138）应用界面录自 iPhone Duo 模拟器。食物和人物为动态测试图，使用 Pro 测试权限，配音和音乐由 AI 生成。后移是构图建议，片中没有演示真机镜头效果。",
+      "video": "播放上下分屏教程",
+      "videoNote": "28 秒操作演示 · 粉点表示手指轻点的位置",
+      "cover": "/dualcam/media/dumplings-in-two-halves/zh-cover.jpg",
+      "poster": "/dualcam/media/dumplings-in-two-halves/zh-poster.jpg",
+      "output": "/dualcam/media/dumplings-in-two-halves/zh-preview.jpg",
+      "question": "iPhone 前后双摄时，小窗挡住食物怎么办？",
+      "directAnswer": "在 DualCam 的「视频」模式里，确认左下角显示「同时拍」。点右下角六个点，打开「布局」，选带 Pro 标识的「上下」。这样食物和人脸各占一格，小窗就不会盖住盘子。",
+      "guideExample": "怎样让自拍小窗不挡住食物？",
+      "durationSeconds": 28.5
+    }
+  }
+}

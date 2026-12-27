@@ -2,6 +2,7 @@
 // The second item points to a related story, only when the translation exists.
 export const storyTopics = {
   'swap-the-tasting-window': ['pip', 'no-sulking'],
+  'dumplings-in-two-halves': ['split', 'save-the-crooked-one'],
   'save-the-crooked-one': ['pip', 'liang-wan-ting-zai-zhou'],
   'one-last-stamp': ['pip', 'handmade-gift-reveal'],
   'no-sulking': ['pip', 'six-is-for-humans'],

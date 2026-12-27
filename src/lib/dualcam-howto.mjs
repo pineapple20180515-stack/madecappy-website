@@ -16,6 +16,7 @@ export function shotGuide(locale, slug) {
 // Each strip shows the same sequence: where the phone is, camera state, result.
 export const shotCues = {
   'swap-the-tasting-window': {"lang": "th", "intro": "แตะภาพเพื่อดูขั้นตอนในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[6.5, "เลือกภาพซ้อนภาพ"], [13.2, "แตะรูปเล็กสองครั้ง"], [17.1, "สลับกลับไปที่ขนม"]]},
+  'dumplings-in-two-halves': {"lang": "zh-Hans", "intro": "点一张图，跳到对应操作", "back": "回到步骤", "clips": [[5.0, "看「同时拍」的位置"], [9.8, "选上下布局"], [21.3, "确认开始录像"]]},
   'save-the-crooked-one': {"lang": "zh-Hans", "intro": "点画面，从这一秒看原片", "back": "回到拍法", "clips": [[26.1, "对准碟子和室友"], [28.1, "按下录像"], [32.4, "转碟认出饺子"]]},
   'one-last-stamp': {"lang": "en-US", "intro": "Play each moment in the film", "back": "Back to the steps", "clips": [[21.3, "Frame the paper"], [23.233, "Record button"], [26.6, "The upside-down flamingo"]]},
   'no-sulking': {"lang": "th", "intro": "แตะภาพเพื่อดูฉากนี้ในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[25.7, "จัดมุมให้เห็นกระดาน"], [27.6, "ปุ่มบันทึก"], [30.6, "สีหน้าตอนแพ้"]]},
