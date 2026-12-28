@@ -1,0 +1,43 @@
+{
+  "slug": "three-seconds-for-cocoa",
+  "date": "2026-12-28",
+  "series": "2026-12-28",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/three-seconds-for-cocoa/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_three_seconds_for_cocoa_en"
+  },
+  "cover": "/dualcam/media/three-seconds-for-cocoa/en-cover.jpg",
+  "preload": "metadata",
+  "translations": {
+    "en-US": {
+      "title": "When can I say “cheers” with a 3-second timer?",
+      "searchTitle": "How do I set a 3-second timer for front and back video on iPhone in DualCam? | DualCam",
+      "description": "Set a 3-second video timer in DualCam on iPhone. See the countdown turn into a recording clock and check what actually makes it into the saved clip.",
+      "paragraphs": [
+        "I got my cocoa in the shot and my face in the corner. Then I said “cheers” while the big 3 was still on the screen. That was the bit I wanted to keep.",
+        "Now I use those three seconds to get a hand around the mug. I watch the top of the screen for the little red dot beside 00:00. That’s my cue."
+      ],
+      "stepsTitle": "Give yourself time to get ready",
+      "steps": "Choose 3 s. Check that the 3 is highlighted, then tap the preview above the panel to return. Frame both the mug and your face.",
+      "result": "The saved clip keeps the mug and the selfie together. The large countdown numbers are gone.",
+      "cta": "Download DualCam for iPhone",
+      "note": "Recorded in DualCam 2.6 (138) on an iPhone simulator. Animated test images stand in for the two camera feeds. The voices and original music are AI-generated.",
+      "video": "Watch the 3-second video timer in DualCam",
+      "videoNote": "Pink dots show where to tap. Watch the clock at the top.",
+      "cover": "/dualcam/media/three-seconds-for-cocoa/en-cover.jpg",
+      "poster": "/dualcam/media/three-seconds-for-cocoa/en-poster.jpg",
+      "output": "/dualcam/media/three-seconds-for-cocoa/en-preview.jpg",
+      "question": "How do I set a 3-second timer for front and back video on iPhone in DualCam?",
+      "directAnswer": "In DualCam, choose Video and check that Together is selected. Tap the six dots beside Record, open Camera, choose Timer, then tap 3 s. Close the panel and tap Record once. Wait for the red dot and the recording clock before you say “cheers.”",
+      "guideExample": "How do I start both cameras after a short delay?",
+      "durationSeconds": 29.3
+    }
+  }
+}

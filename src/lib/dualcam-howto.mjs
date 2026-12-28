@@ -15,6 +15,8 @@ export function shotGuide(locale, slug) {
 // Positions in each original edit, not shared timestamps across languages.
 // Each strip shows the same sequence: where the phone is, camera state, result.
 export const shotCues = {
+  'three-seconds-for-cocoa': {"lang": "en-US", "intro": "Tap a frame to jump to that step.", "back": "Back to the steps", "clips": [[5.81, "Open Camera and tap Timer"], [7.32, "Choose 3 s"], [18.05, "Wait for the recording clock"]]},
+  'pinch-the-basket-window': {"lang": "th", "intro": "แตะภาพเพื่อดูจังหวะนั้นในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[5.618, "ดูก่อนว่ากรอบบังอะไร"], [14.94, "จีบสองนิ้วในกรอบเล็ก"], [26.9, "ดูผลหลังอัด"]]},
   'swap-the-tasting-window': {"lang": "th", "intro": "แตะภาพเพื่อดูขั้นตอนในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[6.5, "เลือกภาพซ้อนภาพ"], [13.2, "แตะรูปเล็กสองครั้ง"], [17.1, "สลับกลับไปที่ขนม"]]},
   'dumplings-in-two-halves': {"lang": "zh-Hans", "intro": "点一张图，跳到对应操作", "back": "回到步骤", "clips": [[5.0, "看「同时拍」的位置"], [9.8, "选上下布局"], [21.3, "确认开始录像"]]},
   'save-the-crooked-one': {"lang": "zh-Hans", "intro": "点画面，从这一秒看原片", "back": "回到拍法", "clips": [[26.1, "对准碟子和室友"], [28.1, "按下录像"], [32.4, "转碟认出饺子"]]},

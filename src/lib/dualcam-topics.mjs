@@ -1,6 +1,8 @@
 // Explicit by slug so an unfamiliar shooting mode never inherits recording advice.
 // The second item points to a related story, only when the translation exists.
 export const storyTopics = {
+  'three-seconds-for-cocoa': ['pip', 'one-last-stamp'],
+  'pinch-the-basket-window': ['pip', 'swap-the-tasting-window'],
   'swap-the-tasting-window': ['pip', 'no-sulking'],
   'dumplings-in-two-halves': ['split', 'save-the-crooked-one'],
   'save-the-crooked-one': ['pip', 'liang-wan-ting-zai-zhou'],

@@ -1,4 +1,25 @@
 {
+  "three-seconds-for-cocoa": {
+    "title": "Give yourself time to get ready",
+    "steps": [
+      [
+        "Find the timer",
+        "Start in Video with Together at the lower left. Tap the six dots to the right of the red button. If the panel opens on Layout, switch to Camera and tap Timer."
+      ],
+      [
+        "Set the delay to 3 s",
+        "Choose 3 s. Check that the 3 is highlighted, then tap the preview above the panel to return. Frame both the mug and your face."
+      ],
+      [
+        "Wait for the clock",
+        "Tap Record once. Use the large 3, 2, 1 to get ready. When the little red dot and 00:00 appear at the top, make your toast. Tap the square to stop, then check the clip in the app."
+      ]
+    ],
+    "faq": [
+      "Is the camera already recording while I see 3, 2, 1?",
+      "The large numbers show the delay. Wait for the recording clock and the square stop button. If you miss the toast, repeat it after the clock starts. There’s no need to tap Record a second time to start."
+    ]
+  },
   "around-the-corner": {
     "title": "How to catch both smiles as a friend comes into view",
     "steps": [
