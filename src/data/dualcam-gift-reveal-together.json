@@ -1,0 +1,44 @@
+{
+  "slug": "gift-reveal-together",
+  "date": "2026-12-29",
+  "series": "2026-12-29",
+  "outputWidth": 540,
+  "outputHeight": 960,
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/gift-reveal-together/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_gift_reveal_together_en"
+  },
+  "cover": "/dualcam/media/gift-reveal-together/en-cover.jpg",
+  "preload": "metadata",
+  "translations": {
+    "en-US": {
+      "title": "Together or Sequential? How to film both sides of a gift reveal",
+      "searchTitle": "Together or Sequential on iPhone? Which mode records both reactions at once? | DualCam",
+      "description": "Use DualCam’s front and rear cameras together on iPhone. See where to frame the gift, how to tell recording has started and when to use Together instead of Sequential.",
+      "paragraphs": [
+        "I can keep a secret for weeks. The second my sister starts untying the ribbon, my face gives it away. That’s the part I always missed when I filmed her opening a gift.",
+        "I used to frame the box so tightly that when she looked up, all I got was tissue paper. Now I ask her to leave the ribbon alone for a second. I check the lid has room to lift, her eyes are in the shot and my little window isn’t covering her face.",
+        "Try a dry run with an empty box. Play it back once. If the lid hides her smile, I’ve found it helps to move a little to the side. And keep rolling until she looks up at you."
+      ],
+      "stepsTitle": "Start before the ribbon comes off",
+      "steps": "With the timer off, tap the red circle once. Wait for the red square and running clock before giving the go-ahead to open the box.",
+      "result": "The same saved video shows the lid opening and the gift giver smiling in the top left.",
+      "cta": "Download DualCam for iPhone",
+      "note": "Fictional example. The recording shows DualCam 2.6 (138) in a simulator with illustrated camera inputs, programmatic taps and AI narration and music. It shows app controls and the in-app result. Physical camera quality and microphone performance are not tested.",
+      "video": "How to film a gift reveal with both iPhone cameras",
+      "videoNote": "Pink dots mark simulated taps. The recording clock starts before the box opens.",
+      "cover": "/dualcam/media/gift-reveal-together/en-cover.jpg",
+      "poster": "/dualcam/media/gift-reveal-together/en-poster.jpg",
+      "output": "/dualcam/media/gift-reveal-together/en-preview.jpg",
+      "question": "Together or Sequential on iPhone? Which mode records both reactions at once?",
+      "directAnswer": "Choose Together in DualCam’s Video mode to record both views at once. Sequential captures one view after the other. Frame the recipient and the gift in the large rear view and check your face in the small selfie window. Start recording before the lid comes off.",
+      "guideExample": "How do I film both reactions during a gift reveal?",
+      "durationSeconds": 38
+    }
+  }
+}

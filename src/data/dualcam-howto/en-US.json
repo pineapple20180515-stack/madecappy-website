@@ -1,4 +1,25 @@
 {
+  "gift-reveal-together": {
+    "title": "Start before the ribbon comes off",
+    "steps": [
+      [
+        "Check the mode",
+        "In Video, look at the lower left. Read the label, not the switch color. If it says Together, leave it alone. If you see Sequential, tap once to switch to Together. Check both faces in the preview."
+      ],
+      [
+        "Wait for the red square",
+        "With the timer off, tap the red circle once. Wait for the red square and running clock before giving the go-ahead to open the box."
+      ],
+      [
+        "Keep the look back",
+        "Tap the red square after the recipient looks up. Let the app finish composing, then replay the saved clip. Look for your expression in the small window at the same instant the lid lifts."
+      ]
+    ],
+    "faq": [
+      "Why did I capture two separate moments?",
+      "Sequential takes the shots one after the other. It works well for a close-up of the wrapping followed by a second view of what was inside. Choose Together before recording if you want both expressions at once. Switching later can’t recover a reaction you missed."
+    ]
+  },
   "three-seconds-for-cocoa": {
     "title": "Give yourself time to get ready",
     "steps": [
