@@ -15,6 +15,7 @@ export function shotGuide(locale, slug) {
 // Positions in each original edit, not shared timestamps across languages.
 // Each strip shows the same sequence: where the phone is, camera state, result.
 export const shotCues = {
+  'countdown-sign-selfie-window': {"lang": "en-US", "intro": "Jump to the blocked sign, the fix or the saved clip.", "back": "Back to the countdown guide", "clips": [[9.9, "Find the hidden number"], [12.8, "Lower the sign"], [36.2, "Check the saved clip"]]},
   'gift-reveal-together': {"lang": "en-US", "intro": "Jump to the mode, record button or replay.", "back": "Back to the steps", "clips": [[3, "Check Together"], [9, "Start recording"], [26, "Replay both views"]]},
   'three-seconds-for-cocoa': {"lang": "en-US", "intro": "Tap a frame to jump to that step.", "back": "Back to the steps", "clips": [[5.81, "Open Camera and tap Timer"], [7.32, "Choose 3 s"], [18.05, "Wait for the recording clock"]]},
   'pinch-the-basket-window': {"lang": "th", "intro": "แตะภาพเพื่อดูจังหวะนั้นในคลิป", "back": "กลับไปดูวิธีถ่าย", "clips": [[5.618, "ดูก่อนว่ากรอบบังอะไร"], [14.94, "จีบสองนิ้วในกรอบเล็ก"], [26.9, "ดูผลหลังอัด"]]},

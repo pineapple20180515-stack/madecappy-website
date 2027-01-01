@@ -1,4 +1,31 @@
 {
+  "countdown-sign-selfie-window": {
+    "title": "Rehearse with the first number",
+    "steps": [
+      [
+        "Check the corners",
+        "Watch the preview as your friend lowers the card. Stop when you can see the whole number without covering their face."
+      ],
+      [
+        "Start before three",
+        "Choose Video and read the label at the lower left. If it already says Together, leave the switch alone. With the timer off, tap the red circle once. Wait for the red square and the running clock before starting the countdown."
+      ],
+      [
+        "Keep the reaction",
+        "Give it a moment after zero, then tap the square. Let DualCam finish composing. Replay the saved clip to check both expressions and the numbers."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I use Sequential for a live countdown?",
+        "Sequential captures the two views at different times. Use Together to keep your expression at zero in sync with the sign."
+      ],
+      [
+        "What if the sign is fixed?",
+        "Shift your framing until the sign clears the selfie window. Check through the preview before you record."
+      ]
+    ]
+  },
   "gift-reveal-together": {
     "title": "Start before the ribbon comes off",
     "steps": [

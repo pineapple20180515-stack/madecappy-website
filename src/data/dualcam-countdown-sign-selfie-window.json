@@ -1,0 +1,43 @@
+{
+  "slug": "countdown-sign-selfie-window",
+  "date": "2027-01-01",
+  "series": "2027-01-01",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/countdown-sign-selfie-window/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_countdown_sign_selfie_window_en"
+  },
+  "cover": "/dualcam/media/countdown-sign-selfie-window/en-cover.jpg",
+  "preload": "metadata",
+  "translations": {
+    "en-US": {
+      "title": "I hid the countdown behind my own face",
+      "searchTitle": "How do I keep a countdown visible while filming my reaction on iPhone? | DualCam",
+      "description": "Record a countdown and your own reaction together on iPhone. See how a small change in sign height keeps every number visible in DualCam.",
+      "paragraphs": [
+        "I could see her face. I could see mine. But when I asked her to show me the three, all I saw was the bottom of the card peeking out under my chin.",
+        "We tried it again with the card just below her face. This time I could read the number and see her grin. That was the framing I wanted to keep for midnight."
+      ],
+      "stepsTitle": "Rehearse with the first number",
+      "steps": "Choose Video and read the label at the lower left. If it already says Together, leave the switch alone. With the timer off, tap the red circle once. Wait for the red square and the running clock before starting the countdown.",
+      "result": "The saved clip shows the number changing and the smile in the corner at the same time.",
+      "cta": "Try the framing check in DualCam for iPhone",
+      "note": "Illustrated simulation. DualCam 2.6 (138) runs in an iPhone simulator with automated taps. Preview timing is adjusted for teaching. The saved result comes from that recording. AI narration and music. No live event footage or camera performance test.",
+      "video": "Watch the 42-second demo",
+      "videoNote": "Illustrated inputs, simulator recording and AI audio.",
+      "cover": "/dualcam/media/countdown-sign-selfie-window/en-cover.jpg",
+      "poster": "/dualcam/media/countdown-sign-selfie-window/en-poster.jpg",
+      "output": "/dualcam/media/countdown-sign-selfie-window/en-preview.jpg",
+      "question": "How do I keep a countdown visible while filming my reaction on iPhone?",
+      "directAnswer": "In DualCam, choose Video and Together. Before recording, have your friend hold up the biggest sign. Check the top-left selfie window. If the number disappears behind it, lower the sign until its top edge clears the window.",
+      "guideExample": "How do I keep a countdown out of the selfie window?",
+      "durationSeconds": 42
+    }
+  }
+}
