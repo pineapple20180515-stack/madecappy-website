@@ -1,6 +1,7 @@
 // Explicit by slug so an unfamiliar shooting mode never inherits recording advice.
 // The second item points to a related story, only when the translation exists.
 export const storyTopics = {
+  'rainbow-and-reaction': ['pip', 'rainbow-and-reaction'],
   'countdown-sign-selfie-window': ['pip', 'countdown-sign'],
   'gift-reveal-together': ['pip', 'handmade-gift-reveal'],
   'three-seconds-for-cocoa': ['pip', 'one-last-stamp'],

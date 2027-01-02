@@ -1,4 +1,31 @@
 {
+  "rainbow-and-reaction": {
+    "title": "Keep the sky in frame",
+    "steps": [
+      [
+        "Leave room for the arc",
+        "Aim the main view at the sky. Leave a strip of rooftops along the bottom to show scale. Check that the selfie window is clear of the part of the sky you want to keep."
+      ],
+      [
+        "Start both views",
+        "Check Video and Together. Read the label even if the switch looks gray. With the timer off, tap the red circle once and look for the square and the running clock."
+      ],
+      [
+        "Give the reaction a second",
+        "Resist the urge to flip cameras. When the moment passes, tap the square once. Wait for the video to finish composing, then replay the clip to see when your expression changed."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I record the view now and add my reaction later?",
+        "Sequential lets you record the two views at different times. Choose Together when you want the exact instant you noticed the rainbow."
+      ],
+      [
+        "Why is the red circle still visible?",
+        "A live preview alone does not mean recording has started. Check for a countdown if the timer is enabled. In this demo it is off, and the button changes to a square once recording begins."
+      ]
+    ]
+  },
   "countdown-sign-selfie-window": {
     "title": "Rehearse with the first number",
     "steps": [

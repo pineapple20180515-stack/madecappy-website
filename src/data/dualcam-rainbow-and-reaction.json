@@ -1,0 +1,43 @@
+{
+  "slug": "rainbow-and-reaction",
+  "date": "2027-01-02",
+  "series": "2027-01-02",
+  "outputWidth": 720,
+  "outputHeight": 1280,
+  "shorts": {},
+  "mp4": {
+    "en-US": "/dualcam/media/rainbow-and-reaction/en.mp4"
+  },
+  "preferHosted": true,
+  "localeFallbacks": {},
+  "downloadCampaigns": {
+    "en-US": "dc_blog_rainbow_and_reaction_en"
+  },
+  "cover": "/dualcam/media/rainbow-and-reaction/en-cover.jpg",
+  "preload": "metadata",
+  "translations": {
+    "en-US": {
+      "title": "The rainbow only lasted a moment. I wanted my reaction, too.",
+      "searchTitle": "How can I film a rainbow and my reaction at the same time on iPhone? | DualCam",
+      "description": "Keep a fleeting view and your expression in the same iPhone video. See how to check Together mode, spot the recording indicator and replay both views.",
+      "paragraphs": [
+        "I was watching the rain from the window when the light changed. My first instinct was to flip the camera so my sister could see my face. By the time I flipped back, would there still be a rainbow?",
+        "That’s the reason I like checking both views before anything happens. When the color comes through, I can just watch."
+      ],
+      "stepsTitle": "Keep the sky in frame",
+      "steps": "Check Video and Together. Read the label even if the switch looks gray. With the timer off, tap the red circle once and look for the square and the running clock.",
+      "result": "In the saved video, the arc appears over the roofs and my expression changes in the corner.",
+      "cta": "Try Together in DualCam for iPhone",
+      "note": "Fictional rainy-day example with illustrated camera inputs and automated taps in an English iPhone simulator running DualCam 2.6 (138). Timing is adjusted for teaching. The replay is the app’s own export. AI voice and music. This is not a test of outdoor exposure or real camera performance.",
+      "video": "Watch the 42-second tutorial",
+      "videoNote": "Simulator demo with illustrations, automated taps and AI audio.",
+      "cover": "/dualcam/media/rainbow-and-reaction/en-cover.jpg",
+      "poster": "/dualcam/media/rainbow-and-reaction/en-poster.jpg",
+      "output": "/dualcam/media/rainbow-and-reaction/en-preview.jpg",
+      "question": "How can I film a rainbow and my reaction at the same time on iPhone?",
+      "directAnswer": "In DualCam, select Video and check that the lower-left label reads Together. Frame the sky in the main view and your face in the small window. Tap the red circle once. When it becomes a square and the timer starts, both views are recording.",
+      "guideExample": "Can I record a view and my reaction without switching cameras?",
+      "durationSeconds": 42
+    }
+  }
+}
